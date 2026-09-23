@@ -1,4 +1,4 @@
-# Desiata časť — Kolektívne pracovnoprávne vzťahy, I. (§ 229 – § 250b)
+# Desiata a jedenásta časť — Kolektívne pracovnoprávne vzťahy; osobitné ustanovenia v čase krízovej situácie (§ 229 – § 250ba)
 
 > **Téma kapitoly:** Táto časť upravuje účasť zamestnancov na rozhodovaní zamestnávateľa a postavenie ich zástupcov — odborovej organizácie, zamestnaneckej rady a zamestnaneckého dôverníka, vrátane ich vzniku, volieb, práv (spolurozhodovanie, prerokovanie, informácie, kontrola) a ochrany. Ďalej rieši kolektívnu zmluvu a kolektívne vyjednávanie ako nástroj úpravy pracovných podmienok nad rámec zákona, ako aj cezhraničné vzťahy v rámci Európskej únie prostredníctvom európskej zamestnaneckej rady.
 
@@ -666,4 +666,52 @@ Toto ustanovenie rieši kontinuitu fungovania európskej zamestnaneckej rady pri
 
 Ak však platná dohoda takéto ustanovenia neobsahuje, alebo ak pri zlúčení viacerých predtým samostatných rád vznikne rozpor medzi ich dohodami, nastupuje opäť vyjednávací proces podľa § 244 — s tým rozdielom, že zloženie nového osobitného vyjednávacieho orgánu musí popri riadne zvolených či vymenovaných členoch zahŕňať aj aspoň troch členov (za) doterajšej rady, resp. každej z dovtedajších rád, ak ich bolo viac (odsek 3) — čo má zabezpečiť kontinuitu skúseností a legitimity pri prechode na nové usporiadanie. Počas prebiehajúceho vyjednávania pôvodná rada (alebo rady) naďalej funguje, avšak v podmienkach medzičasom prispôsobených dohodou medzi jej členmi a ústredným vedením (odsek 4) — ide teda o preklenovací režim, ktorý zabraňuje vzniku medzery v participačných právach zamestnancov počas reorganizácie.
 
-**Poznámka k § 250b:** Text ustanovenia § 250b sa podľa zdrojového dokumentu nachádza už v Jedenástej časti zákona (Osobitné ustanovenia v čase mimoriadnej situácie, núdzového stavu alebo výnimočného stavu), nie v Desiatej časti o kolektívnych pracovnoprávnych vzťahoch — v tomto zdrojovom výrezu je uvedené len záhlavie paragrafu bez normatívneho textu, ktorý nasleduje až v ďalšej časti komentára.
+## Jedenásta časť — Osobitné ustanovenia v čase mimoriadnej situácie, núdzového stavu alebo výnimočného stavu (§ 250b – § 250ba)
+
+> **Téma kapitoly:** Táto krátka, no prakticky mimoriadne významná časť zákona reaguje na skúsenosť s pandémiou ochorenia COVID-19 a s ňou spojeným vyhlásením mimoriadnej situácie a núdzového stavu na území Slovenskej republiky. Zavádza dočasné odchýlky od štandardnej úpravy pracovného času, dovolenky, prekážok v práci a home office pre obdobie krízových situácií podľa osobitných predpisov (najmä ústavného zákona č. 227/2002 Z. z. o bezpečnosti štátu v čase vojny, vojnového stavu, výnimočného stavu a núdzového stavu a zákona č. 42/1994 Z. z. o civilnej ochrane obyvateľstva), a to bez toho, aby bolo potrebné meniť samotný text základných ustanovení Zákonníka práce pri každej budúcej krízovej udalosti.
+
+### § 250b — Osobitné ustanovenia v čase mimoriadnej situácie, núdzového stavu alebo výnimočného stavu
+
+> **§ 250b**
+>
+> *(1) V čase mimoriadnej situácie, núdzového stavu alebo výnimočného stavu a počas dvoch mesiacov po ich odvolaní platia ustanovenia prvej časti až desiatej časti s odchýlkami uvedenými v odsekoch 2 až 9.*
+>
+> *(2) Počas účinnosti opatrenia na predchádzanie vzniku a šíreniu prenosných ochorení alebo opatrenia pri ohrození verejného zdravia nariadených príslušným orgánom podľa osobitného predpisu*
+> *a) zamestnávateľ je oprávnený nariadiť výkon práce z domácnosti zamestnanca, ak to dohodnutý druh práce umožňuje,*
+> *b) zamestnanec má právo na vykonávanie práce zo svojej domácnosti, ak to dohodnutý druh práce umožňuje a na strane zamestnávateľa nie sú vážne prevádzkové dôvody, ktoré neumožňujú výkon práce z domácnosti.*
+>
+> *(3) Rozvrhnutie pracovného času je zamestnávateľ povinný zamestnancovi oznámiť najmenej dva dni vopred, ak sa so zamestnancom nedohodne na kratšej dobe, a s platnosťou najmenej na týždeň.*
+>
+> *(4) Čerpanie dovolenky je zamestnávateľ povinný oznámiť zamestnancovi najmenej sedem dní vopred, a ak ide o nevyčerpanú dovolenku podľa § 113 ods. 2, najmenej dva dni vopred. Toto obdobie môže byť skrátené so súhlasom zamestnanca.*
+>
+> *(5) Zamestnávateľ ospravedlní neprítomnosť zamestnanca v práci aj počas jeho dôležitej osobnej prekážky v práci, ktorou je karanténne opatrenie alebo izolácia; za tento čas nepatrí zamestnancovi náhrada mzdy, ak osobitný predpis neustanovuje inak. Zamestnanec, ktorý má dôležitú osobnú prekážku v práci z dôvodu karanténneho opatrenia, izolácie, osobného a celodenného ošetrovania chorého člena rodiny podľa osobitného predpisu alebo osobnej a celodennej starostlivosti o fyzickú osobu podľa osobitného predpisu, sa na účely § 64 posudzuje ako zamestnanec, ktorý je uznaný dočasne za práceneschopného. Zamestnanec, ktorý sa vráti do práce po skončení izolácie, osobného a celodenného ošetrovania chorého člena rodiny podľa osobitného predpisu alebo osobnej a celodennej starostlivosti o fyzickú osobu podľa osobitného predpisu, sa na účely § 157 ods. 3 posudzuje ako zamestnanec, ktorý sa vráti do práce po skončení dočasnej pracovnej neschopnosti.*
+>
+> *(6) Ak počas účinnosti opatrenia na predchádzanie vzniku a šíreniu prenosných ochorení alebo opatrenia pri ohrození verejného zdravia nariadených príslušným orgánom verejného zdravotníctva vydaných na základe osobitného predpisu, ktorým sa pre zamestnávateľa upravuje dočasné podmieňovanie vstupu na pracovisko príslušným dokladom, zamestnanec nepredložil zamestnávateľovi príslušný doklad preukazujúci skutočnosti podľa osobitného predpisu alebo zamestnanec, ktorý nepredložil tento doklad, odmietol možnosť bezplatného otestovania ponúknutú zamestnávateľom a zamestnávateľ mu z tohto dôvodu neumožnil vstup na pracovisko a výkon práce, ide o prekážku v práci na strane zamestnanca bez náhrady mzdy, ak sa zamestnávateľ nedohodne so zamestnancom inak.*
+>
+> *(7) Ak nebol vydaný osobitný predpis podľa odseku 6, zamestnávateľ môže postupovať podľa odseku 6, ak je to nevyhnutné na účely zabezpečenia ochrany zdravia pri práci podľa osobitných predpisov vrátane takého spôsobu organizácie práce, ktorý vylúči alebo zníži nebezpečenstvo šírenia prenosného ochorenia; v tomto prípade nejde o prekážku v práci na strane zamestnanca.*
+>
+> *(8) Ak zamestnanec nemôže vykonávať prácu celkom alebo sčasti pre zastavenie alebo obmedzenie činnosti zamestnávateľa na základe rozhodnutia príslušného orgánu alebo pre zastavenie alebo obmedzenie činnosti zamestnávateľa ako dôsledku vyhlásenia mimoriadnej situácie, núdzového stavu alebo výnimočného stavu, ide o prekážku v práci na strane zamestnávateľa, pri ktorej patrí zamestnancovi náhrada mzdy v sume 80 % jeho priemerného zárobku, najmenej však v sume minimálnej mzdy; ustanovenia § 142 ods. 4 a 5 tým nie sú dotknuté.*
+>
+> *(9) Ustanovenie odseku 8 sa nevzťahuje na zamestnancov subjektov hospodárskej mobilizácie, v ktorých bola uložená pracovná povinnosť.*
+
+**Výklad:**
+
+Ustanovenie § 250b bolo do Zákonníka práce vložené v reakcii na pandémiu ochorenia COVID-19 a v priebehu rokov 2020 až 2022 bolo opakovane novelizované, aby postihlo praktické problémy, ktoré priniesla aplikácia krízovej legislatívy (vyhlasovanie a rušenie mimoriadnej situácie a núdzového stavu podľa zákona č. 42/1994 Z. z. o civilnej ochrane obyvateľstva a podľa ústavného zákona č. 227/2002 Z. z.) na pracovnoprávne vzťahy. Odsek 1 vymedzuje časovú a vecnú pôsobnosť celej jedenástej časti: odchýlky sa uplatňujú počas trvania mimoriadnej situácie, núdzového stavu alebo výnimočného stavu a ešte dva mesiace po ich odvolaní, pričom mimo výslovne uvedených odchýlok (odseky 2 až 9) naďalej platí štandardná úprava prvej až desiatej časti Zákonníka práce. Ide teda o techniku "vloženej" osobitnej úpravy, ktorá sa automaticky aktivuje vyhlásením krízového stavu bez potreby ad hoc novelizácie zákona.
+
+Odsek 2 zakotvuje obojstranné právo (nie povinnosť) súvisiace s prácou z domácnosti počas účinnosti proti­epidemických opatrení: zamestnávateľ môže jednostranne nariadiť home office, ak to povaha dohodnutej práce umožňuje, a symetricky má aj zamestnanec právo pracovať z domu, ak to umožňuje druh práce a ak tomu nebránia vážne prevádzkové dôvody na strane zamestnávateľa. Táto úprava je výnimkou zo všeobecného pravidla, že miesto výkonu práce (vrátane home office) sa spravidla dohaduje (porov. § 52 o domáckej práci a telepráci) — v krízovom režime sa pripúšťa jednostranné nariadenie zo strany zamestnávateľa.
+
+Odseky 3 a 4 skracujú štandardné oznamovacie lehoty: rozvrh pracovného času stačí oznámiť najmenej dva dni vopred (namiesto všeobecnej lehoty jeden týždeň podľa § 90 ods. 4) a čerpanie dovolenky najmenej sedem dní vopred, resp. dva dni vopred pri nevyčerpanej dovolenke z predchádzajúceho roka podľa § 113 ods. 2 (namiesto štandardných 14 dní podľa § 111 ods. 1) — cieľom je umožniť zamestnávateľovi pružnejšie reagovať na náhle zmeny prevádzkových podmienok vyvolané krízovou situáciou, pri zachovaní možnosti dohody na ešte kratšej lehote.
+
+Odsek 5 rieši postavenie zamestnanca v karanténe alebo izolácii: prekážka v práci sa ospravedlní vždy, náhrada mzdy však spravidla nepatrí (nahrádza ju dávka nemocenského poistenia podľa osobitného predpisu, ak naň zamestnanec spĺňa podmienky), a pre účely priemerného zárobku (§ 64) a návratu do práce po dlhodobej neprítomnosti (§ 157 ods. 3) sa s takýmto zamestnancom zaobchádza rovnako, ako keby bol uznaný dočasne práceneschopným. Odseky 6 a 7 upravujú tzv. testovaciu povinnosť — ak zamestnanec odmietne preukázať sa požadovaným dokladom (napríklad potvrdením o negatívnom teste alebo o očkovaní) alebo odmietne bezplatné otestovanie ponúknuté zamestnávateľom, a zamestnávateľ mu preto neumožní vstup na pracovisko, ide o prekážku v práci na strane zamestnanca bez náhrady mzdy; rovnaký postup je prípustný aj bez osobitného predpisu, ak je nevyhnutný na ochranu zdravia pri práci.
+
+Odsek 8 je hospodársky najvýznamnejším pravidlom celého ustanovenia: ak zamestnanec nemôže pracovať pre zastavenie alebo obmedzenie činnosti zamestnávateľa na základe rozhodnutia orgánu verejnej moci alebo priamo v dôsledku vyhlásenia krízového stavu (typicky tzv. "lockdown"), ide o prekážku v práci na strane zamestnávateľa s garantovanou náhradou mzdy vo výške 80 % priemerného zárobku, najmenej vo výške minimálnej mzdy — teda o osobitný, zákonom pevne stanovený štandard, ktorý sa odlišuje od všeobecnej úpravy prekážok na strane zamestnávateľa podľa § 142 (kde je pri iných prekážkach možné dohodou znížiť náhradu až na 60 %) a nedotýka sa ním ani osobitných pravidiel § 142 ods. 4 a 5 (napr. o čiastočnej nezamestnanosti). Odsek 9 z tohto zvýhodneného režimu vylučuje zamestnancov subjektov hospodárskej mobilizácie, ktorým bola uložená pracovná povinnosť — u nich sa uplatní iný, osobitný režim odmeňovania podľa predpisov o hospodárskej mobilizácii.
+
+### § 250ba — Bezplatné testy
+
+> **§ 250ba**
+>
+> *Podmienky zabezpečenia bezplatného dodania testov podľa § 250b ods. 6 určí vláda Slovenskej republiky.*
+
+**Výklad:**
+
+Ide o krátke splnomocňovacie ustanovenie, ktoré nadväzuje na odsek 6 predchádzajúceho paragrafu — ak má zamestnávateľ voči zamestnancovi právo viazať vstup na pracovisko na predloženie dokladu (typicky výsledku testu) a súčasne je zamestnancovi povinný ponúknuť možnosť bezplatného otestovania, potom je logistickým a finančným predpokladom fungovania tohto mechanizmu, aby bolo zabezpečené samotné dodanie testov. Zákon preto priamo neupravuje technické a organizačné podmienky tohto zabezpečenia (napríklad spôsob distribúcie, financovanie, okruh oprávnených dodávateľov), ale zveruje ich úpravu vláde Slovenskej republiky formou nariadenia vlády — ide teda o typickú kombináciu zákonného rámca (právo/povinnosť testovania) s podzákonnou vykonávacou úpravou (logistika zabezpečenia testov), ktorá umožňuje pružne reagovať na meniacu sa epidemiologickú situáciu bez potreby novelizácie samotného zákona.

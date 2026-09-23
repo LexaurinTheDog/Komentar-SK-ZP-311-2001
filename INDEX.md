@@ -11,5 +11,5 @@
 - [07-siedma-cast-socialna-politika.md](07-siedma-cast-socialna-politika.md) — Siedma časť — Sociálna politika zamestnávateľa (§ 151 – § 176)
 - [08-osma-cast-nahrada-skody.md](08-osma-cast-nahrada-skody.md) — Ôsma časť — Náhrada škody (§ 177 – § 222)
 - [09-deviata-cast-dohody-mimo-pomer.md](09-deviata-cast-dohody-mimo-pomer.md) — Deviata časť — Dohody o prácach vykonávaných mimo pracovného pomeru (§ 223 – § 228a)
-- [10a-desiata-cast-kolektivne-vztahy-a.md](10a-desiata-cast-kolektivne-vztahy-a.md) — Desiata časť — Kolektívne pracovnoprávne vzťahy, I. (§ 229 – § 250b)
+- [10a-desiata-cast-kolektivne-vztahy-a.md](10a-desiata-cast-kolektivne-vztahy-a.md) — Desiata a jedenásta časť — Kolektívne pracovnoprávne vzťahy; osobitné ustanovenia v čase krízovej situácie (§ 229 – § 250ba)
 - [10b-desiata-cast-kolektivne-vztahy-b.md](10b-desiata-cast-kolektivne-vztahy-b.md) — Desiata časť — Kolektívne pracovnoprávne vzťahy, II. (§ 251 – § 256)
