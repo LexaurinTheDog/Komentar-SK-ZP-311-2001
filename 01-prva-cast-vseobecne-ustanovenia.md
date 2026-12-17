@@ -20,6 +20,11 @@
 >
 > *(6) V pracovnoprávnych vzťahoch možno upraviť podmienky zamestnania a pracovné podmienky zamestnanca výhodnejšie ako to upravuje tento zákon alebo iný pracovnoprávny predpis, ak to tento zákon alebo iný pracovnoprávny predpis výslovne nezakazuje alebo ak z povahy ich ustanovení nevyplýva, že sa od nich nemožno odchýliť.*
 
+**Judikatúra (z miestnych zdrojov) — § 1**
+
+- <a name="jud-sk-163386"></a>*NS SR* [6Cdo/449/2013](https://www.nsud.sk/data/att/692/611895.b5f3bd.pdf#page=11) — 2015-09-29, PDF, s. 11 · [karta rozhodnutia](judikatura/NS-SR-6Cdo-449-2013.md)
+  > „Za nesprávny, odporujúci ustanoveniu § 1 ods. 4 Zákonníka práce treba považovať aj právny názor odvolacieho súdu, podľa ktorého právny úkon vyplývajúci z pracovnoprávnych vzťahov urobený v rozpore s dobrými mravmi nie je neplatný, keďže Zákonník práce takýto právny úkon nepostihuje neplatnosťou.“
+
 **Výklad:**
 
 Ustanovenie § 1 je kľúčové pre celé pracovné právo, pretože definuje jeho predmet úpravy prostredníctvom pojmu závislej práce. Odsek 2 stanovuje tri definičné znaky závislej práce: vzťah nadriadenosti a podriadenosti, osobný výkon práce zamestnancom a výkon podľa pokynov zamestnávateľa v jeho mene. Tieto znaky slúžia ako kritérium na odlíšenie pracovnoprávneho vzťahu od iných zmluvných vzťahov, najmä od občianskoprávnych a obchodnoprávnych zmlúv o dielo alebo príkazných zmlúv.

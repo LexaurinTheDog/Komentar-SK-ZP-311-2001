@@ -1,5 +1,7 @@
 # INDEX — Komentár k zákonu č. 311/2001 Z. z., Zákonník práce
 
+[Výber z judikatúry NS SR](judikatura/README.md)
+
 - [00-uvod.md](00-uvod.md) — Komentár k zákonu č. 311/2001 Z. z., Zákonník práce
 - [01-prva-cast-vseobecne-ustanovenia.md](01-prva-cast-vseobecne-ustanovenia.md) — Prvá časť — Všeobecné ustanovenia (§ 1 – § 40)
 - [02a-druha-cast-pracovny-pomer-a.md](02a-druha-cast-pracovny-pomer-a.md) — Druhá časť — Pracovný pomer, I. (§ 41 – § 58b)
