@@ -1,10 +1,12 @@
 # Komentár k zákonu č. 311/2001 Z. z., Zákonník práce
 
+[Výber z judikatúry NS SR](judikatura/README.md)
+
 > **Téma kapitoly:** Tento komentár vykladá **Zákonník práce (ZP)** — základný kódex slovenského pracovného práva, ktorý upravuje individuálne aj kolektívne pracovnoprávne vzťahy. Zákon má desať častí: **Všeobecné ustanovenia** (§ 1 – § 40), **Pracovný pomer** (§ 41 – § 84 — vznik, zmena, skončenie), **Pracovný čas a doba odpočinku** (§ 85 – § 117), **Mzda a priemerný zárobok** (§ 118 – § 135), **Prekážky v práci** (§ 136 – § 145), **Ochrana práce** (§ 146 – § 150), **Sociálna politika zamestnávateľa** (§ 151 – § 176), **Náhrada škody** (§ 177 – § 222), **Dohody o prácach vykonávaných mimo pracovného pomeru** (§ 223 – § 228a) a **Kolektívne pracovnoprávne vzťahy** (§ 229 – § 256).
 
 ## O tomto komentári
 
-Komentár vznikol **výhradne z miestne dostupných materiálov** — konsolidovaného znenia zo štátneho portálu [Slov-Lex](https://www.slov-lex.sk/) (znenie účinné od **1. 9. 2026**). Nevyužíva žiadnu živú právnu databázu. Táto prvá verzia obsahuje doslovné znenie a vecný výklad každého ustanovenia; judikatúra a kazuistika budú doplnené neskôr, rovnako ako u sesterských komentárov [Komentar-SK-TZ-300-2005](https://github.com/LexaurinTheDog/Komentar-SK-TZ-300-2005) a [Komentar-SK-SSP-162-2015](https://github.com/LexaurinTheDog/Komentar-SK-SSP-162-2015).
+Komentár vznikol **výhradne z miestne dostupných materiálov** — konsolidovaného znenia zo štátneho portálu [Slov-Lex](https://www.slov-lex.sk/) (znenie účinné od **1. 9. 2026**). Nevyužíva žiadnu živú právnu databázu. Táto prvá verzia obsahuje doslovné znenie a vecný výklad každého ustanovenia.
 
 ## Základné údaje
 
