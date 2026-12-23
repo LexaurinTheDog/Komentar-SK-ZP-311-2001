@@ -4,7 +4,7 @@
 
 Odborný komentár k slovenskému Zákonníku práce — **291 paragrafových jednotiek** (§ 1 – § 256 vrátane písmenných vsuviek) s doslovným znením a vecným výkladom.
 
-Konsolidované znenie k **1. 9. 2026**, zdroj [slov-lex.sk](https://www.slov-lex.sk/static/SK/ZZ/2001/311/20260901.html).
+Konsolidované znenie k **2. 12. 2026**, zdroj [slov-lex.sk](https://static.slov-lex.sk/static/SK/ZZ/2001/311/20261202.html). Komentár bol aktualizovaný na znenie účinné od 2. 12. 2026; prepracované boli ustanovenia § 3. Budúce (ešte neúčinné) znenia neboli k 23. 12. 2026 na Slov-Lexe evidované.
 
 ## Obsah
 

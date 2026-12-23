@@ -6,12 +6,12 @@
 
 ## O tomto komentári
 
-Komentár vznikol **výhradne z miestne dostupných materiálov** — konsolidovaného znenia zo štátneho portálu [Slov-Lex](https://www.slov-lex.sk/) (znenie účinné od **1. 9. 2026**). Nevyužíva žiadnu živú právnu databázu. Táto prvá verzia obsahuje doslovné znenie a vecný výklad každého ustanovenia.
+Komentár vznikol **výhradne z miestne dostupných materiálov** — konsolidovaného znenia zo štátneho portálu [Slov-Lex](https://www.slov-lex.sk/) (znenie účinné od **2. 12. 2026**). Komentár bol aktualizovaný na znenie účinné od 2. 12. 2026; prepracované boli ustanovenia § 3. Budúce (ešte neúčinné) znenia neboli k 23. 12. 2026 na Slov-Lexe evidované. Nevyužíva žiadnu živú právnu databázu. Táto prvá verzia obsahuje doslovné znenie a vecný výklad každého ustanovenia.
 
 ## Základné údaje
 
 - **Číslo:** 311/2001 Z. z., **Názov:** Zákonník práce, **Prijatý:** 2. júla 2001, **Účinnosť od:** 1. apríla 2002
-- **Konsolidované znenie k:** 1. 9. 2026, **Zdroj:** [slov-lex.sk](https://www.slov-lex.sk/static/SK/ZZ/2001/311/20260901.html)
+- **Konsolidované znenie k:** 2. 12. 2026, **Zdroj:** [slov-lex.sk](https://static.slov-lex.sk/static/SK/ZZ/2001/311/20261202.html)
 
 ## Systematika a členenie komentára
 
