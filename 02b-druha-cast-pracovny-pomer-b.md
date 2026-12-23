@@ -148,6 +148,13 @@ Odsek 8 rieši situáciu, keď zamestnanec svojvoľne prestane počas výpovedne
 >
 > *(6) Ak zamestnávateľ chce dať zamestnancovi výpoveď pre porušenie pracovnej disciplíny, je povinný oboznámiť zamestnanca s dôvodom výpovede a umožniť mu vyjadriť sa k nemu.*
 
+**Judikatúra (z miestnych zdrojov) — § 63**
+
+- <a name="jud-sk-127660"></a>*NS SR* [4Cdo/224/2019](https://www.nsud.sk/data/att/d9b/516367.79d14f.pdf#page=5) — 2020-01-29, PDF, s. 5 · [karta rozhodnutia](judikatura/NS-SR-4Cdo-224-2019.md) · Historická citácia, [znenie ku dňu rozhodnutia](https://static.slov-lex.sk/static/SK/ZZ/2001/311/20200101.html#paragraf-63) sa líši od znenia v komentári.
+  > „Ponuka inej vhodnej práce v zmysle § 63 ods. 2 Zákonníka práce je však hmotnoprávnou podmienkou platnosti výpovede danej zamestnávateľom, čo znamená, že z hľadiska času sa musí uskutočniť ešte pred tým, než zamestnávateľ dá zamestnancovi výpoveď.“
+- <a name="jud-sk-142926"></a>*NS SR* [3Cdo/211/2016](https://www.nsud.sk/data/att/b5a/563028.38c472.pdf#page=4) — 2017-10-26, PDF, s. 4 · [karta rozhodnutia](judikatura/NS-SR-3Cdo-211-2016.md) · Historická citácia, [znenie ku dňu rozhodnutia](https://static.slov-lex.sk/static/SK/ZZ/2001/311/20170601.html#paragraf-63) sa líši od znenia v komentári.
+  > „Ďalšou hmotnoprávnou podmienkou platnosti skončenia pracovného pomeru z uvedeného dôvodu je splnenie tzv. ponukovej povinnosti vyplývajúcej pre zamestnávateľa z § 63 ods. 2 Zákonníka práce, ktorý stanovuje tzv. ponukovú povinnosť zamestnávateľa.“
+
 **Výklad:**
 
 Ustanovenie taxatívne vymenúva jediné prípustné dôvody, pre ktoré môže zamestnávateľ dať zamestnancovi výpoveď — ide o uzavretý výpočet, mimo ktorého výpoveď zo strany zamestnávateľa nie je možná. Dôvody možno rozdeliť do troch skupín: organizačné dôvody (zrušenie, premiestnenie zamestnávateľa, nadbytočnosť podľa písm. a) a b)), zdravotné dôvody (dlhodobá strata spôsobilosti, choroba z povolania podľa písm. c)) a dôvody spočívajúce v osobe alebo správaní zamestnanca (nespĺňanie predpokladov, neuspokojivé plnenie úloh podľa písm. d), dôvody na okamžité skončenie alebo porušenie disciplíny podľa písm. e)).
