@@ -26,6 +26,13 @@ Odsek 2 vymedzuje pojem mzdy negatívne, teda taxatívnym (uvádzacím slovom �
 
 Odsek 3 rozširuje pojem mzdy o plnenia poskytované pri pracovnom alebo životnom výročí zamestnanca, pokiaľ nejde o plnenie zo zisku po zdanení alebo zo sociálneho fondu — v takom prípade sa totiž posudzujú mimo mzdového rámca. Odsek 4 obdobne priraďuje charakter mzdy k fakultatívnym peňažným plneniam poskytovaným pri príležitosti letných dovoleniek alebo vianočných sviatkov; ich poskytnutie závisí od rozhodnutia zamestnávateľa, no ak sa poskytnú, posudzujú sa ako mzda (s osobitným režimom splatnosti podľa § 130 ods. 2).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Ssk/26/2025](https://obcan.justice.sk/content/public/item/04240237-7391-46cd-b9ac-1ef9ff8e93cc) — 15. 8. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-26-2025.md)
+  > „K tomu kasačný súd dodáva, že z § 118 ods. 1 Zákonníka práce vyplýva, že mzda sa poskytuje až vtedy, ak bola práca zo strany zamestnanca už vykonaná, inak by nebol naplnený definičný znak mzdy, že ide o mzdu „za vykonanú prácu". Pri neplatnom skončení pracovného pomeru sú nároky z neho vyplývajúce iné ako mzda.“
+  >
+  > „Za mzdu pritom podľa § 118 ods. 2 Zákonníka práce nemožno považovať náhradu mzdy. Mzda tak nie je nárokom vyplývajúcim z neplatného skončenia pracovného pomeru. Pokiaľ by žalobkyňa začala opätovne vykonávať prácu, už by jej neprináležala náhrada mzdy, ale priamo mzda a nešlo by o nárok z neplatného skončenia pracovného pomeru.“
+
 ### § 119 — Mzda a jej dohodovanie
 
 > **§ 119**
@@ -497,6 +504,11 @@ Odsek 4 stanovuje techniku výpočtu — priemerný zárobok sa primárne zisťu
 Odsek 6 upravuje pomerné rozpočítanie mzdových zložiek vyplácaných za obdobie dlhšie ako kalendárny štvrťrok (napr. ročné odmeny) do jednotlivých rozhodujúcich období — s výslovným pravidlom, že jubilejné plnenia podľa § 118 ods. 3 sa považujú za mzdu poskytnutú za štyri kalendárne štvrťroky. Odsek 7 rieši súbeh viacerých pracovných vzťahov u toho istého zamestnávateľa — mzda sa posudzuje samostatne v každom z nich, teda sa nesčítava do jedného priemerného zárobku.
 
 Odsek 8 upravuje odvodenie priemerného mesačného čistého zárobku (používaného pri niektorých peňažných plneniach podľa osobitných predpisov) odpočítaním poistných odvodov a preddavku na daň z príjmov od priemerného mesačného (hrubého) zárobku. Odsek 9 rozširuje celý tento výpočtový mechanizmus primerane aj na zisťovanie pravdepodobného zárobku podľa odseku 3, a odsek 10 ponecháva priestor na dohodnutie podrobností výpočtu so zástupcami zamestnancov, čím sa pripúšťa určitá flexibilita nad rámec zákonného minima.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4CdoPr/3/2025](https://obcan.justice.sk/content/public/item/37435143-92a9-4853-94f8-8d0488ce825f) — 25. 2. 2026, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4CdoPr-3-2025.md)
+  > „Najvyšší súd je názoru, že odvolací súd správne vychádzal zo skutočnosti, že práve oznámenie zamestnanca, že trvá na ďalšom zamestnávaní je determinantom rozhodujúceho obdobia v zmysle § 134 ods. 2 Zákonníka práce.“
 
 ### § 135 — Prechodné ustanovenie k zisťovaniu priemerného zárobku
 

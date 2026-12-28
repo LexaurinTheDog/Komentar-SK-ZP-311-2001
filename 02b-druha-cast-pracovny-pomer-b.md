@@ -85,6 +85,12 @@ Výpoveď možno odvolať, ale len so súhlasom druhej strany, ktorej bola doru�
 
 ---
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8CdoPr/6/2024](https://obcan.justice.sk/content/public/item/c0f2034c-067e-4dc9-bedc-46f5462c840a) — 27. 2. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8CdoPr-6-2024.md)
+  > „Splnenie povinnosti zamestnávateľa vopred prerokovať so zástupcami zamestnancov výpoveď v zmysle § 74 Zákonníka práce nastane len vtedy, ak žiadosť zamestnávateľa o prerokovanie skončenia pracovného pomeru výpoveďou alebo priložený návrh na skončenie pracovného pomeru výpoveďou obsahujú náležitosti výpovede určené v § 61 ods. 2 Zákonníka práce.“
+  *Poznámka:* Pasáž je právnou vetou rozsudku Najvyššieho súdu SR sp. zn. 1Cdo/72/2006 (ZSP 84/2007), ktorú rozhodnutie uvádza ako súvisiacu judikatúru.
+
 ### § 62 — Výpovedná doba
 
 > **§ 62**
@@ -203,6 +209,12 @@ Odsek 3 vymedzuje výnimky, kedy sa zákaz výpovede v ochrannej dobe neuplatní
 
 ---
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Cdo/29/2017](https://obcan.justice.sk/content/public/item/1802b0a9-02d2-4c6a-bdd0-6dc2adeaa12c) — 22. 3. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Cdo-29-2017.md)
+  > „Skutočnosť, že sa zamestnanec nachádza v ochrannej dobe, môže mať právne následky len z hľadiska výpovednej doby (§ 64 ods. 2 Zákonníka práce), nie však z hľadiska prekluzívnej lehoty v zmysle § 77 Zákonníka práce. Účelom právnej úpravy ochrannej doby je chrániť zamestnanca pred nepriaznivými dopadmi určitých okolností a situácií, v ktorých sa nachádza (napríklad vtedy, keď je uznaný dočasne za práceneschopného pre ním nevyvolanú chorobu alebo úraz, keď je uvoľnený na výkon dobrovoľnej vojenskej prípravy, resp. keď je zamestnankyňa na materskej dovolenke). Účelom ochrannej doby rozhodne nie je vytvoriť zamestnancovi širší časový priestor na podanie žaloby o určenie neplatnosti skončenia pracovného pomeru.“
+  *Poznámka:* Vzťah ochrannej doby k lehote podľa § 77 upravuje dnes výslovne § 77 druhá a tretia veta (osobitná lehota pri predĺžení z dôvodu ochrannej doby podľa § 64 ods. 1 písm. a)); záver o lehote preto treba čítať s týmto znením.
+
 ### § 66 — Výpoveď zamestnancovi so zdravotným postihnutím
 
 > **§ 66**
@@ -301,6 +313,13 @@ Ustanovenie zjednocuje formálne požiadavky na okamžité skončenie pracovnéh
 Zákaz dodatočnej zmeny dôvodu je totožný s úpravou pri výpovedi a sleduje rovnaký účel — zabrániť účelovému dopĺňaniu alebo nahrádzaniu pôvodne uvedeného dôvodu iným, silnejším dôvodom až v priebehu prípadného súdneho sporu o platnosť skončenia pracovného pomeru.
 
 ---
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Cdo/1033/2015](https://www.nsud.sk/data/att/b59/575248.6bfd22.pdf) — 27. 4. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Cdo-1033-2015.md)
+  > „Okamžité skončenie pracovného pomeru je jednostranný právny úkon účastníka pracovného pomeru adresovaný druhému účastníkovi tohto pomeru, ktorý smeruje k skončeniu pracovného pomeru. Zákon pre platnosť tohto právneho úkonu predpisuje formálne a obsahové náležitosti.“
+  >
+  > „Dôvod okamžitého skončenia pracovného pomeru musí byť v písomnom okamžitom skončení pracovného pomeru uvedený tak, aby bolo zrejmé, aké sú skutočné dôvody, ktoré vedú druhého účastníka pracovnoprávneho vzťahu k tomu, že rozväzuje pracovný pomer, aby nevznikli pochybnosti o tom, čo chcel účastník prejaviť, t. j. ktorý zákonný dôvod okamžitého skončenia pracovného pomeru uplatňuje, a aby bolo zabezpečené, že uplatnený dôvod nebude možné dodatočne meniť.“
 
 ### § 71 — Skončenie pracovného pomeru dohodnutého na určitú dobu
 
@@ -417,6 +436,13 @@ Zákon zároveň stanovuje lehoty, v ktorých má zástupca zamestnancov povinno
 Prerokovanie je potrebné odlíšiť od súhlasu — zástupcovia zamestnancov nemajú právo veta, ich stanovisko nie je pre zamestnávateľa záväzné; zákon vyžaduje len to, aby sa im vec skutočne predložila na vyjadrenie predtým, než výpoveď alebo okamžité skončenie nadobudnú účinky voči zamestnancovi.
 
 ---
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Cdo/271/2022](https://obcan.justice.sk/content/public/item/95e13554-0632-48b1-a3b1-41d11596ae29) — 28. 6. 2023, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Cdo-271-2022.md)
+  > „Z rozhodnutia najvyššieho súdu sp. zn. 1Cdo/72/2006 vyplýva záver, že ustanovenie § 74 Zákonníka práce určuje povinnosť zamestnávateľa vopred prerokovať s príslušným odborovým orgánom (ako zástupcom zamestnancov) výpoveď, ako hmotnoprávnu podmienku platnosti takéhoto právneho úkonu zo strany zamestnávateľa a nesplnenie tejto podmienky spôsobuje v zmysle ustanovenia § 17 ods. 2 Zákonníka práce jeho neplatnosť. Účinky splnenia tejto povinnosti zamestnávateľa nastanú len vtedy, ak žiadosť zamestnávateľa o prerokovanie skončenia pracovného pomeru alebo priložený návrh výpovede k žiadosti o prerokovanie adresovanej príslušnému odborovému orgánu obsahoval náležitosti určené ustanovením § 61 ods. 2 Zákonníka práce, to znamená, že dôvod výpovede musel byť vymedzený tak, aby ho nebolo možné zameniť s iným dôvodom, keďže tento nemožno dodatočne meniť.“
+  >
+  > „Z uvedeného možno vyvodiť, že účinky splnenia povinnosti zamestnávateľa vopred prerokovať so zástupcami zamestnancov výpoveď v zmysle § 74 ZP nastanú bez ohľadu na prejav vôle zástupcov zamestnancov, ktorým je uvedeným ustanovením poskytnutá iba možnosť vyjadriť sa k výpovedi toho ktorého zamestnanca v rámci zabezpečenia ochrany ich práv“
 
 ### § 75 — Pracovný posudok a potvrdenie o zamestnaní
 
@@ -538,6 +564,15 @@ Osobitné pravidlo sa uplatní pri predĺžení trvania pracovného pomeru podľ
 
 ---
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2CdoPr/13/2025](https://obcan.justice.sk/content/public/item/bfe8761f-fdda-4e8e-8d07-748bf5b275eb) — 27. 5. 2026, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2CdoPr-13-2025.md)
+  > „Zhodne s uvedenou doktrínou je aj súdna prax (napr. R 40/1969, R 75/1977, R 56/2009) s ustáleným záverom, že ak nedošlo k určeniu neplatnosti skončenia pracovného pomeru podľa § 77 Zákonníka práce, platí domnienka, že pracovný pomer bol skončený platne. Ak chce zamestnanec alebo zamestnávateľ zabrániť tomu, aby nastali účinky vyplývajúce z rozviazania pracovného pomeru, v lehote dvoch mesiacov (§ 64 ZP; teraz § 77 ZP) musí podať na súde žalobu o určenie, že právny úkon o rozviazaní pracovného pomeru je neplatný. Ak takáto žaloba nebola podaná, pracovný pomer medzi účastníkmi sa skončil podľa tohto právneho úkonu, aj keby išlo o neplatné rozviazanie pracovného pomeru. Po uplynutí dvojmesačnej lehoty sa súd už otázkou platnosti rozväzovacieho úkonu nemôže zaoberať, a to ani ako predbežnou otázkou. Platí to aj v konaní o žalobe na určenie, že pracovný pomer trvá.“
+- *NS SR* [3CdoPr/9/2024](https://obcan.justice.sk/content/public/item/c6da277a-1959-4cc7-bf5e-4548c4dbe951) — 29. 1. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3CdoPr-9-2024.md)
+  > „Ustanovenie § 77 Zákonníka práce sa však vzťahuje len na vymenované prípady, t. j. ak ku skončeniu pracovného pomeru malo dôjsť niektorým zo spôsobov vypočítaných v § 59 ods. 1 Zákonníka práce, (ak ide o skončenie pracovného pomeru dohodou, výpoveďou, okamžitým skončením, skončením v skúšobnej dobe). Z ustanovenia § 77 Zákonníka práce totiž vyplýva, že ak zamestnanec alebo zamestnávateľ chce dosiahnuť, aby nenastali právne účinky vyplývajúce zo skončenia pracovného pomeru niektorým z týchto vypočítaných spôsobov, musí v lehote dvoch mesiacov podať na súde žalobu na určenie, že právny úkon smerujúci k skončeniu pracovného pomeru je neplatný.“
+  >
+  > „Z uvedeného teda jednoznačne vyplýva, že naliehavý právny záujem je daný z povahy veci v konaní o neplatné skončenie pracovného pomeru.“
+
 ### § 78 — Neplatné skončenie pracovného pomeru zamestnancom
 
 > **§ 78**
@@ -586,6 +621,15 @@ Počas obdobia, keď pracovný pomer formálne trvá, ale zamestnanec fakticky n
 Ak naopak zamestnanec netrvá na ďalšom zamestnávaní, nastupuje obdobná fikcia skončenia dohodou ako pri § 78 ods. 3, s rozdielom, že v prípade neplatného okamžitého skončenia alebo skončenia v skúšobnej dobe má zamestnanec navyše nárok na náhradu mzdy vo výške priemerného zárobku za fiktívnu dvojmesačnú výpovednú dobu (odseky 4 a 5) — táto náhrada kompenzuje to, že zamestnanec prišiel o štandardnú výpovednú dobu v dôsledku protiprávneho postupu zamestnávateľa.
 
 ---
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4CdoPr/3/2025](https://obcan.justice.sk/content/public/item/37435143-92a9-4853-94f8-8d0488ce825f) — 25. 2. 2026, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4CdoPr-3-2025.md)
+  > „Okolnosť, že zamestnancovi môže byť náhrada mzdy pri neplatnom skončení pracovného pomeru prisúdená, len ak bola neplatnosť skončenia pracovného pomeru právoplatne určená súdnym rozhodnutím, nevylučuje možnosť, že by zamestnávateľ nemohol (dobrovoľne) poskytnúť zamestnancovi náhradu mzdy ešte skôr, ako bude o neplatnosti skončenia pracovného pomeru rozhodnuté. Ak by bolo neskôr skončenie pracovného pomeru určené ako platné, je zamestnanec povinný vyplatenú náhradu mzdy zamestnávateľovi z dôvodu vydania bezdôvodného obohatenia vrátiť.“
+  >
+  > „Z uvedeného je preto zrejmé, že rozsah náhrady mzdy sa odvíja od oznámenia zamestnanca, že aj naďalej trvá na ďalšom zamestnávaní.“
+- *NS SR* [8CdoPr/1/2026](https://obcan.justice.sk/content/public/item/f4aed3ca-c842-4353-a4af-c659f2cbdeed) — 26. 5. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8CdoPr-1-2026.md)
+  > „Dovolací súd poukazuje na to, že právny záver, ktorý urobili súdy v zmysle § 79 ods.1 Zákonníka práce, že: „nemožno od zamestnávateľa spravodlivo požadovať, aby zamestnanca naďalej zamestnával“ musí vyplývať z konkrétnych skutkových okolností. Tieto skutkové okolnosti majú výrazne individuálny charakter.“
 
 ### § 80 — Neplatná dohoda o skončení pracovného pomeru
 

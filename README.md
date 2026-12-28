@@ -14,6 +14,10 @@ Viz [INDEX.md](INDEX.md) — kompletný prehľad kapitol podľa systematiky zák
 
 Komentár vznikol **výhradne z miestne dostupných materiálov** (konsolidované znenie zo Slov-Lex), bez využitia živej právnej databázy.
 
+## Judikatúra
+
+Ku komentovaným ustanoveniam je doplnený výber judikatúry z miestnych zdrojov (rozhodnutia Najvyššieho súdu SR a Najvyššieho správneho súdu SR): spisová značka, dátum, odkaz na plný text a doslovná citácia z odôvodnenia. Prehľad všetkých citovaných rozhodnutí: [judikatura/README.md](judikatura/README.md). Právne zásady a judikatúrne tézy podľa ustanovení: [ZASADY.md](ZASADY.md).
+
 ## Licencia
 
 Tento komentár je licencovaný pod **Apache License 2.0** — pozri [LICENSE](LICENSE). Výkladový text je © 2026 Vojtěch Říha. Doslovné znenia zákona sú úradným dielom vylúčeným z autorskoprávnej ochrany. Komentár je poskytovaný „tak, ako je", bez záruky správnosti či úplnosti.

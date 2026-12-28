@@ -32,6 +32,17 @@ Odsek 3 predstavuje transpozičný mechanizmus, ktorým sa pri prekročení prie
 
 Odsek 4 chráni mladistvých zamestnancov osobitnou podmienkou neohrozenia ich zdravého vývoja, bezpečnosti, mravnosti alebo výchovy na povolanie, čo koniec koncov len rozvíja všeobecnú ochranu mladistvých v Zákonníku práce. Odsek 5 vylučuje uzatváranie týchto dohôd na činnosti chránené autorským zákonom — tým sa predchádza obchádzaniu osobitného režimu autorskoprávnych vzťahov prostredníctvom pracovnoprávnych dohôd. Odsek 6 postavuje riešenie sporov z dohôd naroveň sporom z pracovného pomeru (teda vrátane príslušnosti súdov a procesných pravidiel v pracovnoprávnych veciach), a odsek 7 ukladá zamestnávateľovi pri skončení dohody informačnú povinnosť o zrážkach z odmeny, analogickú potvrdeniu o zamestnaní pri skončení pracovného pomeru.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [2Stk/3/2024](https://obcan.justice.sk/content/public/item/aff55803-ced9-45ed-9866-ddefbacda1ff) — 26. 9. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-2Stk-3-2024.md)
+  > „Tak ako predpokladá § 223 ods. 1 Zákonníka práce, táto forma účasti zamestnanca na práci má byť výnimočná. Dôvodom tohto záveru je skutočnosť, že zamestnanci pracujúci na základe dohôd požívajú nižšiu mieru ochrany (absencia nároku na stravu, náhrady mzdy pri prekážkach v práci, odstupného, ochrannej doby, nižšia úroveň sociálneho a zdravotného zabezpečenia a pod.). Preto, ak sa nevyužívajú v súlade so zákonnou normou, ba čo viac, nadužívajú sa, dochádza k obchádzaniu zákonom sledovanej vyššej miery ochrany zamestnanca. Konkrétne, pri dohodách o pracovnej činnosti, ktoré sú predmetom prejednávanej veci, je výnimočnosť prejavená v príležitostnom výkone takej práce. Príležitostný výkon pritom neznamená pravidelnosť. Táto práca tak má byť krátkodobá, časovo ohraničená a slúžiť špecifickým, nie bežne uspokojeným potrebám zamestnávateľa.“
+  >
+  > „Bolo tak na žalobcovi ako zamestnávateľovi, aby preukázal dôvodnosť uzatvárania dohôd o pracovnej činnosti v kontrolovanom čase, ktorá sa mala opierať aj o to, prečo táto práca nemohla byť vykonávaná v pracovnom pomere.“
+- *NS SR* [2Asan/1/2019](https://obcan.justice.sk/content/public/item/76891364-d5f2-4c74-a350-aa00183e741a) — 26. 5. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Asan-1-2019.md)
+  > „V tejto súvislosti sa žiada bližšie vysvetliť, že zákonným dôvodom výnimočnosti, ako zákonným predpokladom pre uzatvorenie dohody o prácach vykonávaných mimo pracovného pomeru je potrebné rozumieť prípady potreby vykonania úloh malého rozsahu alebo charakteristických ojedinelosťou pracovných úloh.“
+  >
+  > „Ako už bolo spomenuté, dohody o prácach vykonávaných mimo pracovného pomeru v zmysle § 223 zákonníka práce majú byť ojedinelým spôsobom, akým zamestnávateľ reaguje na potrebu pracovnej sily. Navyše v citovanom ustanovení zákonodarca zdôrazňuje, že dohody slúžia na zabezpečenie „svojich“ potrieb a plnenie „svojich“ úloh zamestnávateľa. Preto spravidla nie je legitímny dôvod na to, aby zamestnávateľ dočasne prideľoval zamestnancov na základe dohôd o prácach vykonávaných mimo pracovného pomeru k užívateľskému zamestnávateľovi.“
+
 ### § 223a — Minimálna predvídateľnosť práce
 
 > **§ 223a**
@@ -141,6 +152,15 @@ Odsek 2 vyžaduje písomnú formu pod sankciou neplatnosti a stanovuje povinné 
 Odsek 3 upravuje osobitný mechanizmus odstúpenia od dohody, ktorý sa svojou povahou líši od výpovede v pracovnom pomere — zamestnávateľ môže odstúpiť, ak úloha nebola vykonaná v dohodnutej dobe, zatiaľ čo zamestnanec môže odstúpiť, ak mu zamestnávateľ neutvoril dohodnuté pracovné podmienky potrebné na vykonanie úlohy; v takom prípade má zamestnanec navyše nárok na náhradu škody, ktorá mu tým vznikla. Odsek 4 rieši splatnosť odmeny, ktorá je viazaná na dokončenie a odovzdanie práce (s možnosťou dohodnúť čiastkovú splatnosť pri čiastočnom vykonaní úlohy), a súčasne dáva zamestnávateľovi možnosť primerane znížiť odmenu, ak vykonaná práca nezodpovedá dohodnutým podmienkam — vždy však až po prerokovaní so zamestnancom, čo je procesná záruka proti svojvoľnému kráteniu odmeny.
 
 Napokon odsek 5 rieši osobitnú situáciu smrti zamestnanca pred splnením úlohy — ak zamestnávateľ môže využiť čo aj len čiastočné výsledky práce, nárok na primeranú odmenu a náhradu účelne vynaložených nákladov nezaniká, ale prechádza do dedičstva. Ide o výnimku zo všeobecnej zásady, že nároky viazané na osobný výkon práce smrťou zamestnanca zanikajú, odôvodnenú tým, že zamestnávateľ sa už obohatil využiteľným výsledkom práce.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [10Asan/4/2017](https://www.nsud.sk/data/att/017/552284.a8ca56.pdf) — 28. 2. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-10Asan-4-2017.md)
+  > „Kasačný súd dáva do pozornosti, že zo Zákonníka práce vyplýva, že zamestnávateľ má možnosť uzatvárať s fyzickými osobami dohody o vykonaní práce len pri splnení rigorózne stanovených podmienok uvedených v § 223 a § 226 Zákonníka práce.“
+  >
+  > „Jedným z predpokladov uzavretia dohody o vykonaní práce je vymedzenie práce jej výsledkom. Pojmom „výsledok práce" možno na tieto účely rozumieť záverečný produkt pracovnej aktivity fyzickej osoby, ktorý je kvalitatívne alebo kvantitatívne identifikovateľný (napr. vypracovanie projektu, spísanie podania, zhotovenie istého počtu produktov istej kvality a pod.).“
+- *NSS SR* [3Stk/5/2021](https://obcan.justice.sk/content/public/item/356f7309-0c7b-492c-956f-84436b15d2df) — 29. 3. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-3Stk-5-2021.md)
+  > „Pokiaľ ide o porušenie povinnosti podľa § 226 ods. 2 Zákonníka práce, kasačný súd uvádza, že formu dohôd o prácach vykonávaných mimo pracovného pomeru môže zamestnávateľ využívať iba za predpokladu splnenia Zákonníkom práce ustanovených kritérií. Kasačný súd dáva do pozornosti rozsudok Najvyššieho súdu SR 5Asan/4/2016, podľa ktorého … za pracovnú úlohu sa nepovažuje opakujúca sa činnosť, ale iba začatie, plnenie a ukončenie konkrétnej úlohy.“
 
 ### § 227 — Dohoda o brigádnickej práci študentov — vymedzenie okruhu osôb a rozsahu práce
 

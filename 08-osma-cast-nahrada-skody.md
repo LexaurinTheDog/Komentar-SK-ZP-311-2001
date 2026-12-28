@@ -305,6 +305,15 @@ Odsek 4 upravuje obdobnú zodpovednosť za škodu spôsobenú chorobou z povolan
 
 Kľúčovým princípom je odsek 6 — zodpovednosť zamestnávateľa je objektívna v tom zmysle, že sa uplatní aj vtedy, ak zamestnávateľ dodržal všetky povinnosti na zaistenie bezpečnosti a ochrany zdravia pri práci; zbaviť sa jej môže len z dôvodov taxatívne uvedených v nasledujúcom § 196. Ide teda o zodpovednosť bez ohľadu na zavinenie zamestnávateľa, ktorú možno vylúčiť len na základe zákonom vymedzených liberačných dôvodov. Zdroj neobsahuje odsek 5 tohto ustanovenia — číslovanie odsekov v citovanom texte pokračuje priamo odsekom 6.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8CdoPr/5/2023](https://obcan.justice.sk/content/public/item/2a84565f-f5dd-4896-ad14-f6972fd670b4) — 15. 5. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8CdoPr-5-2023.md)
+  > „Dovolací súd konštatuje, že zodpovednosť zamestnávateľa za škodu spôsobenú pri pracovnom úraze podľa § 195 Zákonníka práce je objektívna. V dôsledku toho zamestnávateľ objektívne zodpovedá za skutočnosť, že došlo u zamestnanca pri plnení pracovných úloh alebo v priamej súvislosti s ním k poškodeniu zdravia alebo k jeho smrti úrazom (pracovný úraz).“
+- *NSS SR* [19SVs/3/2024](https://obcan.justice.sk/content/public/item/18a0bb25-b70f-45d2-ae97-74c2ce010ab9) — 9. 12. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-19SVs-3-2024.md)
+  > „V dôsledku toho ani rozhodnutie súdu, že určitý úraz je pracovný v zmysle Zákonníka práce, nemožno považovať za rozhodnutie o predbežnej otázke povahy tohto úrazu na účely § 8 zákona č. 461/2003 Z. z.“
+  >
+  > „Samozrejme, definície v § 8 tohto zákona a v § 195 Zákonníka práce sú si vecne podobné, pretože charakteristiku pracovného úrazu viažu na podobné znaky (náhle poškodenie zdravia vonkajšími vplyvmi pri plnení určitých úloh alebo v priamej súvislosti s nimi); toto prekrývanie nemusí však byť vždy úplne presné“
+
 ### § 196 — Liberačné dôvody zamestnávateľa
 
 > **§ 196**
@@ -358,6 +367,11 @@ Ustanovenie vymenúva jednotlivé zložky náhrady, na ktoré má zamestnanec po
 Odsek 2 ukladá zamestnávateľovi povinnosť prerokovať rozsah svojej zodpovednosti bez zbytočného odkladu tak so zástupcami zamestnancov, ako aj priamo s postihnutým zamestnancom — ide o obdobný kontrolný a informačný mechanizmus, aký zákon predpisuje aj pri prerokúvaní náhrady škody spôsobenej zamestnancom podľa § 191.
 
 ---
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Sžsk/26/2021](https://obcan.justice.sk/content/public/item/9b2f3022-a9ac-42e2-b1b9-1e5a9563100e) — 27. 4. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Sžsk-26-2021.md)
+  > „K zásadnej zmene došlo prijatím zákona č. 461/2003 Z.z., ktorý nadobudol účinnosť dňa 01. januára 2004, ktorý vo svojej podstate zasiahol aj do právomoci súdu v týchto veciach. Týmto zákonom … bolo (okrem iného) zrušené ustanovenie § 198 ods. 1 písm. a/ až c/ Zákonníka práce a tiež jeho ustanovenia § 199 až 213, takže jediným nárokom upraveným v Zákonníku práce z titulu pracovného úrazu alebo choroby z povolania zostala len vecná škoda“
 
 ### § 215 — Zodpovednosť za škodu pri výkone verejnej funkcie
 

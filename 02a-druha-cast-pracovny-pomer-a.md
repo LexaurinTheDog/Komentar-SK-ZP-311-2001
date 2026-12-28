@@ -62,6 +62,17 @@ Odsek 2 rieši situáciu, keď funkcia štatutárneho orgánu alebo vedúceho za
 
 ---
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [3Stk/6/2022](https://obcan.justice.sk/content/public/item/7ddb40a3-1891-4efc-9516-3947dd3e9976) — 23. 11. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-3Stk-6-2022.md)
+  > „Za týchto okolností sa kasačný súd stotožňuje so záverom správneho súdu, že je potrebné skúmať, či v danom prípade nedošlo k uzavretiu ústnej pracovnej zmluvy. Kasačný súd poukazuje na výklad k § 42 ods. 1 Zákonníka práce cit:“
+  >
+  > „Nedodržanie písomnej formy pracovnej zmluvy Zákonník práce nepostihuje neplatnosťou. Pracovný pomer je platne dohodnutý aj na základe ústne uzavretej pracovnej zmluvy, resp. i konkludentne.“
+  >
+  > „Ak pracovnú zmluvu účastníci podpíšu neskôr, Zákonník práce vychádza zo zásady, že pracovný pomer bol založený na základe ústnej pracovnej zmluvy a jej písomné vyhotovenie by sa považovalo len za potvrdenie o vzniku pracovného pomeru“
+- *NS SR* [2Cdo/193/2021](https://obcan.justice.sk/content/public/item/902fa61e-eda5-4f76-a53d-da396511aee8) — 29. 4. 2024, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Cdo-193-2021.md)
+  > „Tak ako predchádzajúci zriaďovateľ žalobkyňu do funkcie riaditeľky vymenoval, rovnako ju mohol z tejto funkcie aj odvolať, čím by prestala spĺňať požiadavky podľa § 42 ods. 2 Zákonníka práce a nastúpila by možnosť uplatniť zo strany zamestnávateľa výpovedný dôvod podľa § 63 ods. 1 písm. d) bod 2 Zákonníka práce.“
+
 ### § 43 — Podstatné náležitosti pracovnej zmluvy
 
 > **§ 43**
@@ -85,6 +96,13 @@ Odsek 2 umožňuje, aby sa mzdové podmienky namiesto priamej úpravy v pracovne
 Odsek 3 rieši prípad zániku účinnosti kolektívnej zmluvy, na ktorú pracovná zmluva odkazovala — dovtedy dohodnuté mzdové podmienky sa fikciou považujú za naďalej dohodnuté v pracovnej zmluve, a to až do dohodnutia nových podmienok, najdlhšie však počas dvanástich mesiacov. Ide o ochranné prechodné pravidlo, ktoré predchádza právnemu vákuu v otázke mzdy zamestnanca v období medzi kolektívnymi zmluvami.
 
 ---
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [9CdoPr/8/2025](https://obcan.justice.sk/content/public/item/8b909f2c-3a05-40c7-b59d-8c9ca3cee7e0) — 19. 11. 2025, rozsudok · [karta rozhodnutia](judikatura/NS-SR-9CdoPr-8-2025.md)
+  > „Uplatnený nárok na vyplatenie garančného bonusu je založený na základe zmluvnej voľnosti v súlade s § 43 ods. 4 Zákonníka práce.“
+  >
+  > „V reakcii na dovolacie argumenty žalovanej preto dovolací súd uvádza, že zásada zmluvnej voľnosti vyplýva z čl. 2 Základných zásad Zákonníka práce. Výslovným zvýraznením zásady zmluvnej voľnosti len na strane zamestnávateľa zákonodarca zvýraznil, že v uplatnení uvedenej zásady pracovnoprávnych vzťahov dominuje zamestnávateľ pri výbere zamestnancov, určovaní podmienok a spôsobu uplatnenia tohto práva. Uvedené zvýraznenie však nič nemení na právnej povahe zásady zmluvnej voľnosti ktorú predstavuje zmluvná autonómia nielen na strane zamestnávateľa, ale aj na strane zamestnanca.“
 
 ### § 44 — Ďalší obsah pracovnej zmluvy
 
@@ -172,6 +190,11 @@ Ustanovenie jednoznačne fixuje okamih vzniku pracovného pomeru na deň nástup
 Toto pravidlo má zásadný praktický význam — od tohto dňa začínajú plynúť vzájomné práva a povinnosti zmluvných strán podľa § 47, počíta sa od neho dĺžka trvania pracovného pomeru, skúšobná doba (ak nebola dohodnutá inak) a ďalšie zákonné lehoty.
 
 ---
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [9CdoPr/4/2024](https://obcan.justice.sk/content/public/item/eea4ada8-9913-434f-86b3-e46a0340feeb) — 26. 11. 2024, rozsudok · [karta rozhodnutia](judikatura/NS-SR-9CdoPr-4-2024.md)
+  > „Pracovný pomer môže vzniknúť i fakticky, nakoľko nedostatok písomnej formy pracovnej zmluvy nemá vplyv na jej platnosť, avšak v každom prípade, musí byť tento deň identifikovateľný z obsahu pracovného pomeru, napr. začiatkom vykonávania závislej práce zamestnanca pre zamestnávateľa, na ktorej sa obe strany dohodli.“
 
 ### § 47 — Povinnosti vyplývajúce z pracovného pomeru
 
