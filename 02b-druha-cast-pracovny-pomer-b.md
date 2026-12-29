@@ -59,6 +59,12 @@ Zamestnávateľ je povinný odovzdať zamestnancovi jedno vyhotovenie dohody, č
 
 ---
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Cdo/155/2017](https://www.nsud.sk/data/att/c43/538178.5217f1.pdf) — 27. 9. 2018, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Cdo-155-2017.md)
+  > „V tomto smere je podstatný deň, ku ktorému sa dohodli zamestnávateľ a zamestnanec na skončení pracovného pomeru, a dohoda o skončení pracovného pomeru nie je neplatný právny úkon, i keď sa uzavrie spätne, t. j. účastníci ju podpíšu i po dni, na ktorom sa dohodli, že je dňom skončenia pracovného pomeru.“
+  *Poznámka:* Dovolací súd tu cituje a pridržiava sa svojho rozhodnutia sp. zn. 5 Cdo 217/2008.
+
 ### § 61 — Výpoveď
 
 > **§ 61**
@@ -128,6 +134,16 @@ Výpovedná doba neplynie odo dňa doručenia výpovede, ale až od prvého dňa
 Odsek 8 rieši situáciu, keď zamestnanec svojvoľne prestane počas výpovednej doby pracovať. Zamestnávateľ má v takom prípade nárok na peňažnú náhradu, najviac vo výške súčinu priemerného mesačného zárobku a dĺžky výpovednej doby, avšak iba za predpokladu, že si túto náhradu strany vopred písomne dohodli v pracovnej zmluve. Ide teda o zmluvnú, nie zákonnú sankciu, ktorá musí byť výslovne dohodnutá, inak zamestnávateľovi nárok nevzniká.
 
 ---
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Cdo/4/2017](https://www.nsud.sk/data/att/394/683368.b42c38.pdf) — 27. 9. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Cdo-4-2017.md)
+  > „Ustanovenie § 62 Zákonníka práce bolo v čase doručenia výpovede žalobcovi kogentným ustanovením a dĺžku výpovednej doby nebolo možné dohodnúť inak ani v pracovnej zmluve, ani v kolektívnej zmluve.“
+  >
+  > „Ak nie je vo výpovedi uvedená výpovedná doba vôbec alebo je uvedená nesprávne, nie je výpoveď neplatná, avšak pracovný pomer končí uplynutím zákonnej výpovednej lehoty.“
+  >
+  > „Nesprávne vymedzenie výpovednej doby vo výpovedi taktiež nemalo právne účinky na plynutie prekluzívnej lehoty na podanie žaloby o neplatnosť výpovede na súde.“
+  *Poznámka:* Rozhodnutie vychádza zo znenia § 62 účinného v roku 2012, ktoré určovalo dĺžku výpovednej doby kogentne; aktuálne znenie ustanovuje minimálnu dĺžku výpovednej doby.
 
 ### § 63 — Výpoveď daná zamestnávateľom
 
@@ -520,6 +536,14 @@ Odstupné je splatné v najbližšom výplatnom termíne po skončení pracovné
 
 ---
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Cdo/377/2014](https://www.nsud.sk/data/att/a82/653017.a1d541.pdf) — 29. 11. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Cdo-377-2014.md)
+  > „V zmysle vyššie uvedených teoretických úvah dovolací súd rovnako ako súd odvolací dospel k záveru, že ustanovenie § 76 ods. 1 Zákonníka práce bolo a je ustanovením kogentného charakteru. Je tomu tak preto, že toto ustanovenie je bezpochyby prejavom verejného záujmu na ochrane zamestnanca v situácii, kedy prichádza o prácu nie z vlastnej viny, ale z dôvodov, ktoré nastali na strane zamestnávateľa (§ 63 ods. l písm. a/ a b/ Zákonníka práce).“
+  >
+  > „Citované ustanovenie zakotvuje práva zamestnanca na odstupné v minimálnom rozsahu, ktoré v zákonom stanovených prípadoch musí zamestnávateľ svojmu zamestnancovi vždy poskytnúť.“
+  *Poznámka:* Rozhodnutie vychádza zo staršieho znenia § 76 ods. 1, ktoré upravovalo odstupné aj pri skončení dohodou z rovnakých dôvodov a odlišne určovalo jeho výšku.
+
 ### § 76a — Odchodné
 
 > **§ 76a**
@@ -693,6 +717,11 @@ Vedúci zamestnanec zodpovedá aj za správne a zákonné odmeňovanie podriaden
 Tieto povinnosti majú význam nielen ako súčasť pracovnej náplne vedúceho zamestnanca, ale aj ako kritérium hodnotenia jeho vlastného výkonu práce — ich porušenie môže zakladať dôvod na výpoveď alebo iné pracovnoprávne dôsledky voči samotnému vedúcemu zamestnancovi.
 
 ---
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/55/2022](https://obcan.justice.sk/content/public/item/2063165a-e476-4213-8ee5-7d255a9cab76) — 28. 2. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-55-2022.md)
+  > „Pre nadobudnutie statusu vedúceho zamestnanca zamestnávateľa nebolo teda nevyhnutné, aby mal oprávnenie rozhodovať o odmeňovaní podriadených zamestnancov, či povinnosť vytvárať im podmienky na zvyšovanie odbornej úrovne, podľa Zákonníka práce bolo na uvedené postačujúce, keď tomuto zamestnávateľ zveril oprávnenie riadiť minimálne jedného ďalšieho zamestnanca, ktorému dával pokyny konkretizujúce obsah pracovnej činnosti. Ustanovenie § 82 Zákonníka práce vedúcemu zamestnancovi výslovne prisudzuje právo vydávať pokyny, ktoré konkretizujú pracovné úlohy podriadeného zamestnanca, ako prostriedok bezprostredného riadenia pracovného procesu.“
 
 ### § 83 — Výkon inej zárobkovej činnosti
 

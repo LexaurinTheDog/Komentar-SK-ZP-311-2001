@@ -300,6 +300,11 @@ Odsek 5 upravuje väzbu na podporu v čase skrátenej práce podľa osobitného 
 
 Odsek 6 odkazuje na osobitný mechanizmus podľa § 87a pre prípad, že zamestnanec nemôže vykonávať prácu z vážnych prevádzkových dôvodov, s možnosťou nevyužiť ustanovenie § 90 ods. 9 — ide o prepojenie s úpravou rozvrhnutia pracovného času, ktoré presahuje rámec tejto komentárovej časti.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3CdoPr/1/2024](https://obcan.justice.sk/content/public/item/7216dcd6-5322-4f1a-a79c-4332ee06b899) — 9. 10. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3CdoPr-1-2024.md)
+  > „Skutočnosť, že zamestnanec v rozhodnom čase (od právoplatnosti rozhodnutia o neplatnosti skončenia pracovného pomeru) vykonáva prácu u iného zamestnávateľa, nemôže byť paušálne posudzované ako konanie v rozpore s dobrými mravmi pri uplatňovaní si náhrady mzdy pre iné prekážky na strane zamestnávateľa v zmysle § 142 ods. 3 Zákonníka práce.“
+
 ### § 142a — Riešenie sporu o podanie žiadosti o poskytnutie podpory v čase skrátenej práce
 
 > **§ 142a**

@@ -38,6 +38,13 @@ Napokon zamestnanec má aj samostatnú oznamovaciu povinnosť voči vedúcemu za
 
 ---
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Cdo/103/2021](https://obcan.justice.sk/content/public/item/615f1b09-555d-440c-bdaf-d5b908b1cecd) — 25. 10. 2023, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Cdo-103-2021.md)
+  > „Vo vzťahu k povinnosti zamestnanca upozorniť svojho nadriadeného na vznik škody alebo bezdôvodného obohatenia je potrebné konštatovať, že ak nebola preukázaná vedomosť žalobcu o nesprávnosti priznania odmeny, teda o možnom bezdôvodnom obohatení na jeho strane (a ani nebolo preukázané samotné bezdôvodné obohatenie), nemožno od neho ani požadovať, aby upozornil na prípadný vznik škody alebo bezdôvodného obohatenia.“
+- *NS SR* [8Cdo/206/2019](https://www.nsud.sk/data/att/ccc/510643.172a59.pdf) — 22. 7. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Cdo-206-2019.md)
+  > „V prípade stretu zodpovedností neznámeho páchateľa za protiprávny zásah do majetkových práv zamestnávateľa a zodpovednosti zamestnanca za schodok na zverených hodnotách treba skúmať najmä to, či zamestnanec konanie páchateľa neumožnil (neuľahčil) porušením svojej pracovnej povinnosti napr. tým, že zverené hodnoty riadne nezabezpečil, či sa o ne riadne nestaral. Zamestnanec sa nemôže zbaviť zodpovednosti, ak nesplnením svojich povinností riadne hospodáriť s jemu zverenými prostriedkami a počínať si tak, aby nedochádzalo k poškodeniu majetku zamestnávateľa alebo k jeho zničeniu (§ 178 ods. 1 Zákonníka práce) vznik schodku umožnil.“
+
 ### § 179 — Všeobecná zodpovednosť zamestnanca za škodu
 
 > **§ 179**
@@ -51,6 +58,13 @@ Napokon zamestnanec má aj samostatnú oznamovaciu povinnosť voči vedúcemu za
 Ustanovenie zakotvuje generálnu skutkovú podstatu zodpovednosti zamestnanca za škodu, ktorá je postavená na princípe zavinenia — zamestnanec zodpovedá len za škodu spôsobenú zavineným porušením povinností pri plnení pracovných úloh alebo v priamej súvislosti s ním (vymedzenie tohto pojmu prináša neskôr § 220). Dôkazné bremeno zavinenia je pritom na zamestnávateľovi, čo je významná ochrana zamestnanca — výnimku tvoria len osobitné prípady zodpovednosti za schodok (§ 182) a za stratu zverených predmetov (§ 185), kde sa zavinenie predpokladá a zamestnanec sa ho naopak musí zbaviť.
 
 Odsek 2 rozširuje zodpovednosť zamestnanca aj na škodu spôsobenú úmyselným konaním proti dobrým mravom, teda aj mimo rámca priameho porušenia pracovných povinností — ide o samostatnú skutkovú podstatu odlišnú od odseku 1.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Cdo/138/2016](https://www.nsud.sk/data/att/cdd/567896.590f80.pdf) — 24. 8. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Cdo-138-2016.md)
+  > „Pri určení rozsahu náhrady škody, sú súdy vždy povinné, vzhľadom na okolnosti každej konkrétnej veci, prihliadnuť tiež na to, či škoda nebola spôsobená aj porušením povinností zamestnávateľa. Z ustanovenia § 187 ods. 1 Zákonníka práce totiž vyplýva, že ak škodu spôsobil porušením povinností aj zamestnávateľ, zamestnanec uhradí pomernú časť škody podľa miery svojho zavinenia.“
+- *NS SR* [1Cdo/103/2021](https://obcan.justice.sk/content/public/item/615f1b09-555d-440c-bdaf-d5b908b1cecd) — 25. 10. 2023, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Cdo-103-2021.md)
+  > „A napokon, prijatie odmeny od zamestnávateľa (hoci by išlo o odmenu nad rámec vopred dohodnutej výšky) nemožno v žiadnom prípade považovať za porušenie povinnosti zamestnanca pri plnení pracovných úloh alebo v priamej súvislosti s ním.“
 
 ### § 180 — Zodpovednosť zamestnanca postihnutého duševnou poruchou
 
@@ -99,6 +113,13 @@ Odseky 2 a 3 upravujú liberačné dôvody, teda okolnosti vylučujúce zodpoved
 Ustanovenie zakotvuje osobitný, prísnejší typ zodpovednosti — zodpovednosť za schodok na zverených hodnotách určených na obeh alebo obrat (hotovosť, ceniny, tovar, zásoby materiálu), ktoré je zamestnanec povinný vyúčtovať. Základom tejto zodpovednosti je dohoda o hmotnej zodpovednosti, ktorú zákon v odseku 2 podmieňuje písomnou formou pod sankciou neplatnosti. Dohoda môže byť uzatvorená aj s viacerými zamestnancami spoločne pracujúcimi na tom istom pracovisku, čo zakladá inštitút spoločnej hmotnej zodpovednosti.
 
 Na rozdiel od všeobecnej zodpovednosti podľa § 179, kde zavinenie preukazuje zamestnávateľ, pri zodpovednosti za schodok platí obrátené dôkazné bremeno — zamestnanec sa zodpovednosti zbaví (celkom alebo sčasti), len ak sám preukáže, že schodok vznikol bez jeho zavinenia. Ide teda o objektívnejšiu zodpovednosť, ktorá je vyvážená prísnymi formálnymi podmienkami (písomná dohoda) a povinnosťou zamestnávateľa priebežne udržiavať riadne pracovné podmienky, ktorá je predmetom odseku 4 — pri zmenách v kolektíve spoločne zodpovedných zamestnancov (nový zamestnanec, nový vedúci, odstúpenie od dohody) musí zamestnávateľ bez zbytočného odkladu odstrániť vzniknuté nedostatky v pracovných podmienkach, inak by mohla byť oslabená ochrana zostávajúcich zamestnancov.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Cdo/206/2019](https://www.nsud.sk/data/att/ccc/510643.172a59.pdf) — 22. 7. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Cdo-206-2019.md)
+  > „Ak sa má zamestnanec zbaviť zodpovednosti za schodok na zverených hodnotách, je povinný preukázať jednak existenciu skutočností, nasvedčujúcich k tomu, že schodok mohol vzniknúť celkom alebo sčasti bez jeho zavinenia, ako aj príčinnú súvislosť medzi týmito skutočnosťami a vznikom schodku. Jedným z dôvodov, pre ktorý sa zamestnanec môže zbaviť zodpovednosti za schodok je aj skutočnosť, že mu zamestnávateľ nevytvoril vhodné pracovné podmienky na hospodárenie so zverenými hodnotami; v takýchto prípadoch zodpovednosť za vzniknutú škodu alebo jej časť nesie zamestnávateľ.“
+  >
+  > „Zamestnanec sa nemôže zbaviť zodpovednosti, ak nesplnením svojich povinností riadne hospodáriť s jemu zverenými prostriedkami a počínať si tak, aby nedochádzalo k poškodeniu majetku zamestnávateľa alebo k jeho zničeniu (§ 178 ods. 1 Zákonníka práce) vznik schodku umožnil. Ak je nedbanlivostné porušenie povinnosti hmotne zodpovedným zamestnancom takého rozsahu, že bez neho by k vzniku schodku úmyselným konaním tretej osoby vôbec nemohlo dôjsť, neprichádza do úvahy ani čiastočné zbavenie sa zodpovednosti podľa § 182 ods. 3 Zákonníka práce.“
 
 ### § 183 — Odstúpenie od dohody o hmotnej zodpovednosti
 
@@ -341,6 +362,11 @@ Odsek 2 upravuje čiastočnú liberáciu pre prípady, keď porušenie predpisov
 
 Odseky 4 a 5 spresňujú výklad predchádzajúcich ustanovení v prospech zamestnanca — pri posudzovaní porušenia bezpečnostných predpisov sa nemožno odvolávať len na všeobecné proklamatívne ustanovenia o prevencii (odsek 4), a bežnú neopatrnosť ani konanie vyplývajúce zo samotného rizika práce nemožno stotožňovať s ľahkomyseľným konaním podľa odseku 2 písm. c) (odsek 5). Tieto korekcie výrazne zužujú priestor na čiastočnú liberáciu zamestnávateľa v prospech ochrany poškodeného zamestnanca.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Cdo/203/2022](https://obcan.justice.sk/content/public/item/80a5bfe8-2942-4d92-b41f-1f91e315b56d) — 29. 11. 2023, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Cdo-203-2022.md)
+  > „Pokiaľ by nakoniec nebolo preukázané ani čiastočné zbavenie sa zodpovednosti žalovaného za pracovný úraz žalobcu v zmysle § 196 ods. 2 Zákonníka práce, uvedené by malo vyplývať aj z výrokovej časti zmenového rozsudku, napr. v podobe doplnenia výroku, že žalovaný za pracovný úraz žalobcu zodpovedá v plnom rozsahu.“
+
 ### § 197 — Vylúčenie liberácie pri odvracaní škody
 
 > **§ 197**
@@ -482,3 +508,11 @@ Záverečné ustanovenie ôsmej časti upravuje samostatný inštitút bezdôvod
 Odseky 3 a 4 upravujú rozsah vydania — vydať sa musí všetko, čo bolo bezdôvodným obohatením nadobudnuté, a ak vydanie v naturáliách nie je možné (typicky pri obohatení spočívajúcom vo výkonoch), nastupuje peňažná náhrada; ak ten, kto obohatenie získal, nekonal dobromyseľne, musí vydať aj úžitky z predmetu obohatenia. Odsek 5 naopak chráni toho, kto obohatenie vydáva — má právo na náhradu potrebných nákladov, ktoré na vec vynaložil, čím sa predchádza jeho neprimeranému znevýhodneniu pri vydávaní veci.
 
 Odsek 6 napokon upravuje osobitný a v praxi frekventovaný prípad — vrátenie neprávom vyplatených súm (napríklad omylom vyplatenej mzdy alebo jej časti). Zamestnávateľ môže vrátenie požadovať len vtedy, ak zamestnanec vedel alebo musel z okolností predpokladať, že ide o sumu nesprávne určenú alebo omylom vyplatenú — teda nie je-li zamestnanec v dobrej viere, že mu suma patrí — a to v trojročnej lehote od výplaty tejto sumy. Táto subjektívna podmienka chráni zamestnanca, ktorý si oprávnenosť prijatej platby nemohol a nemusel byť vedomý.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Cdo/377/2014](https://www.nsud.sk/data/att/a82/653017.a1d541.pdf) — 29. 11. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Cdo-377-2014.md)
+  > „Vzdelanie žalovanej síce môže mať vplyv na posúdenie toho, čo sa v jej prípade bude považovať za obvyklú mieru opatrnosti (ostražitosti či starostlivosti), avšak pre záver o jej dobromyseľnosti nepostačuje len samotné konštatovanie o nedostatočnej úrovni právnického vzdelania, keď to, či žalovaná mohla za daných okolností rozpoznať, že na odstupné v dohodnutej výške nemá nárok, treba usudzovať aj z okolností, ktoré uzatváraniu dohody predchádzali a ktoré môžu objektívne dokazovať, či žalovaná mohla alebo nemohla vedieť, že odstupné v dohodnutej výške jej skutočne (ne)patrí. Dôkazné bremeno v tomto prípade zaťažuje žalobkyňu, ktorej právo na vrátenie neprávom vyplatených súm môže vzniknúť len za predpokladu nedobromyseľnosti zamestnanca (§ 222 ods. 6 Zákonníka práce).“
+  *Poznámka:* Žalobkyňou je zamestnávateľ, žalovanou zamestnankyňa, ktorej bolo vyplatené odstupné vo vyššej než zákonnej sume.
+- *NS SR* [9CdoPr/9/2025](https://obcan.justice.sk/content/public/item/603140ee-00ed-4d38-b313-f676c3a5039e) — 25. 2. 2026, rozsudok · [karta rozhodnutia](judikatura/NS-SR-9CdoPr-9-2025.md)
+  > „Akékoľvek stabilizačné dojednania strán sporu pred uzatvorením dohody, pokiaľ neboli urobené písomne, sú v tomto smere neplatné pre nedostatok formy (§ 17 ods. 2 ZP, § 155 ods. 1 ZP). Zamestnancovi nemôže byť na škodu, že s ním zamestnávateľ neuzavrel kvalifikačnú dohodu skôr. Nemožno uvažovať ani o nároku z bezdôvodného obohatenia (§ 222 ods. 2 ZP v spojení s § 1 ods. 4 ZP), lebo zamestnancovi nemôže byť na ujmu neplatnosť právneho úkonu, ak túto sám nespôsobil (§ 17 ods. 3 prvá veta ZP), v takých prípadoch má dokonca nárok na náhradu škody, ak mu bola v dôsledku neplatnosti právneho úkonu spôsobená.“

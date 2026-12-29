@@ -40,6 +40,16 @@ Odsek 9 stanovuje absolútny strop priemerného týždenného pracovného času 
 
 ---
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [5Stk/8/2022](https://obcan.justice.sk/content/public/item/6283d4b8-0431-495d-8131-c51db5e3d0cc) — 27. 10. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-5Stk-8-2022.md)
+  > „Po tretie, pokiaľ ide napokon o určenie pracovného času, výklad požadovaný sťažovateľom, že nepôjde o určenie pracovného času v prípade, ak nebude možné vopred odhadnúť dĺžku trvania výkopových prác, je zjavne absurdný.“
+  >
+  > „Je nesporné, že sťažovateľ, keďže si dojednal výkon výkopových prác s dotknutými kopáčmi určil týmto kopáčom časový úsek, v ktorom mu museli byť k dispozícii, najmenej im muselo byť určené, kedy sa majú na pole, kde sa realizovali práce, dostaviť, a dokedy najneskôr musia toto stanovište opustiť“
+  >
+  > „Uvedené nie je vylúčené ani vzhľadom na to, že im toto bolo určené ústne, pretože ústne určenie neznamená, že im fakticky nebol pracovný čas určený.“
+  *Poznámka:* Rozhodnutie sa týka posúdenia závislej práce v konaní o nelegálnom zamestnávaní.
+
 ### § 85a — Priemerný týždenný pracovný čas zdravotníckych zamestnancov
 
 > **§ 85a**
@@ -479,6 +489,11 @@ Evidenčná povinnosť zamestnávateľa sa vzťahuje na všetky relevantné kate
 Pri dočasnom pridelení zamestnanca k inému zamestnávateľovi (podľa úpravy dočasného pridelenia v tomto zákone) sa evidenčná povinnosť neviaže na formálneho zamestnávateľa, ale na miesto skutočného výkonu práce — teda evidenciu vedie subjekt, ku ktorému je zamestnanec pridelený, čo zodpovedá reálnej možnosti kontroly pracovného nasadenia.
 
 ---
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Asan/3/2018](https://obcan.justice.sk/content/public/item/f4385c93-d8e1-4285-9942-06a9f24f8716) — 24. 10. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Asan-3-2018.md)
+  > „Tak ako bolo uvedené vyššie (bod 20) z ustanovenia § 99 Zákonníka práce vyplýva pre zamestnávateľa povinnosť evidovať osobitne pracovný čas, prácu nadčas, nočnú prácu atď. a nie dochádzku do zamestnania. Z výplatného lístku daného zamestnanca nie je možné zistiť, či pracovný čas, ktorý je v ňom, dotknutý zamestnanec skutočne odpracoval, prípadne, či neodpracoval viac hodín, ako je tam uvedených. Výplatný lístok zamestnanca nepredstavuje evidenciu jeho pracovného času, práce nadčas prípadne nočnej práce.“
 
 ### § 100 — Dovolenka
 

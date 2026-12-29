@@ -105,6 +105,12 @@ Odsek 4 obsahuje výpočtový mechanizmus minimálneho mzdového nároku naviaza
 
 Odseky 7 a 8 sú technické — upravujú zaokrúhľovanie vypočítaných súm (na tri desatinné miesta pri hodinovej sadzbe, na desať eurocentov pri mesačnej sume) a povinnosť ministerstva práce zabezpečiť každoročné zverejnenie aktuálnych súm minimálnych mzdových nárokov v Zbierke zákonov najneskôr do 1. novembra predchádzajúceho roka, aby boli sumy zamestnávateľom aj zamestnancom vopred známe.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/52/2024](https://obcan.justice.sk/content/public/item/198b8fd4-b4f4-494e-80e4-6cf512f464ba) — 12. 12. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-52-2024.md)
+  > „V prejednávanej veci preto bolo pre posúdenie skutočného stavu veci rozhodným platné znenie pracovných zmlúv dotknutých zamestnancov, ktoré dávalo žalobcovi (zamestnávateľovi) moc (rozumej oprávnenie) vyžadovať od zamestnancov výkon činnosti zodpovedajúcej vyššiemu stupňu náročnosti práce.“
+  *Poznámka:* Pasáž sa týka priradenia stupňa náročnosti pracovnému miestu podľa druhu práce dohodnutého v pracovnej zmluve (§ 120 ods. 3).
+
 ### § 121 — Mzda za prácu nadčas
 
 > **§ 121**
@@ -316,6 +322,12 @@ Odsek 2 priznáva zamestnancovi právo požiadať o skorší výplatný termín 
 
 Odsek 3 upravuje splatnosť mzdy pri skončení pracovného pomeru — v zásade v deň skončenia, ak sa strany nedohodnú inak, najneskôr však v najbližšom nasledujúcom výplatnom termíne. Toto ustanovenie zabraňuje neprimeranému odkladaniu výplaty poslednej mzdy zamestnanca po skončení pracovnoprávneho vzťahu.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [9Sžsk/31/2021](https://www.nssud.sk/rozhodovacia-cinnost/) — 25. 5. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-9Sžsk-31-2021.md)
+  > „Podľa kasačného súdu však tento názor nedostatočne zohľadňuje okolnosť, že podľa už cit. § 129 Zákonníka práce je mzda splatná zásadne za mesačné obdobie pozadu, teda kedykoľvek po uplynutí kalendárneho mesiaca. Ustanovenie § 130 Zákonníka práce síce určuje tzv. výplatné termíny, nevyplýva z neho však, že by zamestnávateľ nemohol zamestnancovi vyplatiť mzdu aj skôr.“
+  *Poznámka:* Kasačný súd tu polemizuje s obiter dictum v rozhodnutí sp. zn. 1 Obdo 41/2019 (R 73/2021), podľa ktorého zamestnávateľ nemôže zraziť a odviesť poistné pred výplatným termínom.
+
 ### § 130 — Výplata mzdy
 
 > **§ 130**
@@ -345,6 +357,13 @@ Odsek 2 upravuje výplatné termíny — dohodnuté v zmluve alebo oznámené pr
 Odsek 4 určuje miesto a čas výplaty (pracovný čas a pracovisko, ak nie je dohodnuté inak) a osobitný postup pri zaslaní mzdy zamestnancovi, ktorý sa z vážnych dôvodov nemôže dostaviť alebo pracuje na vzdialenom pracovisku — na náklady a nebezpečenstvo zamestnávateľa, ak nie je dohodnuté inak. Odsek 5 zakotvuje informačnú povinnosť zamestnávateľa formou výplatnej pásky (dokladu o vyúčtovaní mzdy) s podrobným výpočtom povinných údajov vrátane celkovej ceny práce, ktorá zahŕňa aj odvody platené zamestnávateľom — ide o dôležitý nástroj transparentnosti a kontroly správnosti výpočtu mzdy zo strany zamestnanca.
 
 Odsek 6 upravuje možnosť splnomocnenia inej osoby na prijatie mzdy (písomne, s výnimkou prípadov ustanovených osobitným predpisom) a odsek 7 zakotvuje zásadu voľnej dispozície zamestnanca s vyplatenou mzdou — zamestnávateľ ju nesmie žiadnym spôsobom obmedzovať. Odsek 8 upravuje bezhotovostnú výplatu na bankový účet (aj na viacero účtov) na žiadosť zamestnanca alebo na základe dohody, s garanciou pripísania súm najneskôr v deň výplaty, po vykonaní zrážok podľa nasledujúceho § 131.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Ssk/17/2022](https://obcan.justice.sk/content/public/item/662158ed-f393-4318-8242-2eabc2d8c727) — 29. 3. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-17-2022.md)
+  > „Ustanovenie § 130 Zákonníka práce síce určuje tzv. výplatné termíny, nevyplýva z neho však, že by zamestnávateľ nemohol zamestnancovi vyplatiť mzdu aj skôr. Takéto právo zamestnávateľa možno vyvodiť jednak z § 130 ods. 4 a 8 Zák. práce, podľa ktorého musí byť mzda zamestnancovi doručená alebo pripísaná na účet najneskôr do výplatného termínu,“
+  >
+  > „a teda môže byť poukázaná (vyplatená) aj skôr. Z citovaného ustanovenia takisto vyplýva, že zamestnancovi sa poukazuje zásadne čistá mzda, teda mzda po vykonaní zrážok (§ 131 Zák. práce), z čoho zasa logicky plynie, že zrážka zo mzdy sa môže vykonať aj skôr než vo výplatnom termíne.“
 
 ### § 130a — Vyplatenie mzdy v osobitných prípadoch v subdodávateľských vzťahoch
 

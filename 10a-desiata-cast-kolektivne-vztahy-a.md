@@ -337,6 +337,15 @@ Najvýznamnejším nástrojom ochrany je odsek 9: výpoveď alebo okamžité sko
 
 Odsek 11 rozširuje väčšinu vyššie uvedených záruk (okrem samotného započítania činnosti ako výkonu práce a súhlasu podľa odsekov 3, 4) aj na zástupcov zamestnancov pre bezpečnosť a ochranu zdravia pri práci podľa osobitného predpisu — čo zjednocuje štandard ochrany naprieč rôznymi kategóriami zástupcov zamestnancov.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Cdo/240/2018](https://obcan.justice.sk/content/public/item/0ec42f6b-edf2-42b6-93e0-52faaf967fdc) — 31. 7. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Cdo-240-2018.md)
+  > „Najvyšší súd v tomto rozhodnutí uviedol, že § 240 ods. 9 Zákonníka práce je nepochybne hmotnoprávnym ustanovením toho predpisu súkromného práva. Ak chce zamestnávateľ v prípadnom spore o neplatnosť výpovede zvrátiť jej neplatnosť ako následok nesúhlasu zástupcu zamestnancov s výpoveďou danou zamestnancovi (ktorý je členom odborového orgánu), a teda dosiahnuť platnosť ním urobeného neplatného právneho úkonu, musí tvrdiť a preukazovať konkrétne hmotnoprávne skutočnosti, pre ktoré od neho nemožno spravodlivo požadovať, aby zamestnanca naďalej zamestnával. Pokiaľ tak neurobí, súd v konaní o neplatnosť výpovede sa z vlastnej iniciatívy nemôže zaoberať možnosťou aplikácie ustanovenia § 240 ods. 9 Zákonníka práce, pretože inak by dával zamestnávateľovi ako účastníkovi konania návod, čo by mal alebo mohol robiť, aby dosiahol žiadaný účinok.“
+  *Poznámka:* Pasáž reprodukuje dôvody uznesenia sp. zn. 6 Cdo 273/2013 (R 78/2016). Pravidlo o platnosti výpovede napriek odmietnutiu súhlasu je v aktuálnom znení upravené v § 240 ods. 10.
+- *NS SR* [2Cdo/151/2018](https://www.nsud.sk/data/att/e9a/639591.e646a5.pdf) — 27. 6. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Cdo-151-2018.md)
+  > „Dovolací súd poznamenáva, že zákon pripúšťa možnosť nahradiť nedostatok predchádzajúceho súhlasu zástupcov zamestnancov s výpoveďou alebo okamžitým skončením pracovného pomeru rozhodnutím súdu. Táto možnosť prichádza do úvahy vtedy, ak zástupcovia zamestnancov odmietli udeliť súhlas a ak sú ostatné podmienky uvedených zrušovacích prejavov splnené a súd v spore o určenie ich neplatnosti zistí, že od zamestnávateľa nemožno spravodlivo požadovať, aby zamestnanca naďalej zamestnával. V takomto prípade je výpoveď alebo okamžité skončenie pracovného pomeru platné. Dovolací súd uvádza, že § 240 ods. 9 Zákonníka práce, nestanovuje povinnosť aplikácie tohto ustanovenia len pre konkrétny dôvod výpovede, ale ustanovuje možnosť aplikácie tohto ustanovenia všeobecne na ktorýkoľvek výpovedný dôvod uvedený v § 63 ods. 1 Zákonníka práce.“
+  *Poznámka:* Pravidlo o nahradení súhlasu zástupcov zamestnancov rozhodnutím súdu je v aktuálnom znení upravené v § 240 ods. 10.
+
 ### § 241 — Právo na nadnárodné informácie a na prerokovanie
 
 > **§ 241**

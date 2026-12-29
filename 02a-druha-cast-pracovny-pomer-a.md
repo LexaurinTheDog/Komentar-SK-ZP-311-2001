@@ -224,6 +224,12 @@ Odsek 4 ukladá zamestnávateľovi informačnú povinnosť voči zástupcom zame
 
 ---
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Cdo/103/2021](https://obcan.justice.sk/content/public/item/615f1b09-555d-440c-bdaf-d5b908b1cecd) — 25. 10. 2023, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Cdo-103-2021.md)
+  > „Dovolací súd k tomu uvádza, že prijatie odmeny zamestnancom nepredstavuje plnenie pokynu, teda oprávnenie zamestnanca odmietnuť splnenie pokynu, ktorý je v rozpore so zákonom alebo s dobrými mravmi, na túto situáciu nedopadá.“
+  *Poznámka:* Pasáž sa vzťahuje na § 47 ods. 3 (odmietnutie pokynu v rozpore s právnymi predpismi alebo dobrými mravmi).
+
 ### § 47a — Informovanie o pracovných podmienkach a podmienkach zamestnávania
 
 > **§ 47a**
@@ -694,6 +700,13 @@ Odsek 12 rieši regresný nárok — ak škodu spôsobenú zamestnancovi pri pln
 Odseky 14 až 16 dopĺňajú súbor informačných a evidenčných povinností — užívateľský zamestnávateľ poskytuje údaje o podmienkach porovnateľného zamestnanca, informuje dočasných zamestnancov o voľných miestach, zabezpečuje im prístup k sociálnym službám a vzdelávaniu za rovnakých podmienok (ak tomu nebránia objektívne dôvody) a informuje zástupcov zamestnancov o využívaní dočasných zamestnancov; napokon vedie evidenciu dočasne pridelených zamestnancov s identifikačnými údajmi a dátumami vzniku a skončenia pridelenia. Odsek 17 napokon zohľadňuje dočasných zamestnancov aj pri výpočte počtu zamestnancov rozhodného pre voľbu zástupcov zamestnancov, čím sa predchádza deformácii kolektívnych práv v prevádzkach s vysokým podielom dočasne pridelených osôb.
 
 ---
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Sžfk/23/2019](https://obcan.justice.sk/content/public/item/efeed5d1-e7a0-4ebf-8477-b50eb7ae22ce) — 15. 10. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Sžfk-23-2019.md)
+  > „V zmysle § 58 ods. 1 zákonníka práce je možné realizovať dočasné pridelenie zamestnanca výlučne na základe písomnej dohody.“
+  >
+  > „S ohľadom na uvedené by teda sťažovateľ, za predpokladu, že by malo v danom prípade ísť o dočasné pridelenie zamestnancov mal predložiť aspoň takéto písomné dohody, ktorými by vedel takéto tvrdenie preukázať.“
 
 ### § 58a
 

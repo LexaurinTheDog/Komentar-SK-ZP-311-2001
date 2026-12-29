@@ -20,6 +20,11 @@
 >
 > „Vedúci zamestnanec má v pracovnom práve osobitné právne postavenie. Ako fyzická osoba plní nielen úlohy zamestnanca, ale aj úlohy zamestnávateľa. Ich pracovná pozícia je určitým „medzistupňom" medzi právnym statusom zamestnávateľa a právnym statusom zamestnanca.“
 
+**K § 82 — Základné povinnosti vedúcich zamestnancov:**
+
+> „Pre nadobudnutie statusu vedúceho zamestnanca zamestnávateľa nebolo teda nevyhnutné, aby mal oprávnenie rozhodovať o odmeňovaní podriadených zamestnancov, či povinnosť vytvárať im podmienky na zvyšovanie odbornej úrovne, podľa Zákonníka práce bolo na uvedené postačujúce, keď tomuto zamestnávateľ zveril oprávnenie riadiť minimálne jedného ďalšieho zamestnanca, ktorému dával pokyny konkretizujúce obsah pracovnej činnosti. Ustanovenie § 82 Zákonníka práce vedúcemu zamestnancovi výslovne prisudzuje právo vydávať pokyny, ktoré konkretizujú pracovné úlohy podriadeného zamestnanca, ako prostriedok bezprostredného riadenia pracovného procesu.“
+
 ## Citované v komentári
 
 - § 9 — Konanie za zamestnávateľa a vedúci zamestnanci — [01-prva-cast-vseobecne-ustanovenia.md](../01-prva-cast-vseobecne-ustanovenia.md)
+- § 82 — Základné povinnosti vedúcich zamestnancov — [02b-druha-cast-pracovny-pomer-b.md](../02b-druha-cast-pracovny-pomer-b.md)
