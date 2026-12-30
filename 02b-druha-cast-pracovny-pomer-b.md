@@ -249,6 +249,16 @@ Zamestnávateľ má zároveň informačnú povinnosť voči dotknutému zamestna
 
 ---
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8CdoPr/6/2024](https://obcan.justice.sk/content/public/item/c0f2034c-067e-4dc9-bedc-46f5462c840a) — 27. 2. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8CdoPr-6-2024.md)
+  > „Ustanovenie § 66 Zákonníka práce ukladalo (ukladá aj v súčasnej dobe) zamestnávateľovi povinnosť dať výpoveď z pracovného pomeru zamestnancovi so zmenenou pracovnou schopnosťou len s predchádzajúcim súhlasom príslušného úradu práce. Z toho logicky vyplýva, že aby zamestnávateľ mohol žiadať predchádzajúci súhlas k výpovedi, musí mať vedomosť o tom, že sa jedná o zamestnanca so zmenenou pracovnou schopnosťou. Opačne by to znamenalo, že zamestnávateľ by pri každej výpovedi z pracovného pomeru musel zisťovať, či sa nejedná o zamestnanca so zmenenou pracovnou schopnosťou a zároveň žiadať súhlas k výpovedi“
+  *Poznámka:* Najvyšší súd tu cituje svoju skoršiu judikatúru; pojem „zamestnanec so zmenenou pracovnou schopnosťou“ zodpovedá staršiemu zneniu, aktuálne znenie hovorí o zamestnancovi so zdravotným postihnutím.
+- *NSS SR* [7Ssk/75/2022](https://www.nssud.sk/rozhodovacia-cinnost/) — 29. 3. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-75-2022.md)
+  > „Účelom zákonodarcu, v citovanej právnej úprave sledovaným, je poskytovať ochranu zamestnancom so zdravotným postihnutím pri skončení pracovného pomeru zo strany zamestnávateľa na základe zákonom stanovených výpovedných dôvodov.“
+  >
+  > „Vôľou zákonodarcu v citovanej právnej norme ustanovenej v § 66 Zákonníka práce bolo zabezpečiť zvýšenú zákonnú ochranu zamestnancom so zdravotným postihnutím pred zamestnávateľom tak, aby zamestnávatelia svojvoľne neukončovali s takýmito zamestnancami pracovný pomer. Z uvedených dôvodov povinnosťou úradu práce pri rozhodovaní o žiadosti zamestnávateľa na udelenie predchádzajúceho súhlasu ku skončeniu pracovného pomeru výpoveďou s uvedenou kategóriou zamestnancov je skúmať splnenie všetkých zákonných podmienok pre platné skončenie pracovného pomeru výpoveďou podľa § 63“
+
 ### § 67 — Výpoveď daná zamestnancom
 
 > **§ 67**

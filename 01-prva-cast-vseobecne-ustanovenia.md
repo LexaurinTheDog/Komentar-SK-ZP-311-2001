@@ -144,6 +144,14 @@ Odsek 3 zavádza osobitný režim pre tzv. dlhodobé vyslanie presahujúce 12, r
 
 Odseky 6 až 8 definujú kľúčové pojmy — vyslanie, vysielajúceho zamestnávateľa a vyslaného zamestnanca — pričom rozlišujú tri formy vyslania: klasické cezhraničné poskytovanie služieb, vyslanie v rámci koncernu (medzi ovládajúcou a ovládanou osobou) a dočasné pridelenie zamestnancov agentúrou dočasného zamestnávania k užívateľskému zamestnávateľovi. Odsek 5 zakotvuje zásadu výhodnosti aj v tomto kontexte — hard core neobmedzuje uplatnenie priaznivejších podmienok pre zamestnanca. Odseky 9 a 13/14 upravujú výnimky (krátkodobá montáž tovaru) a osobitné režimy (vnútropodnikový presun, vysielanie zamestnávateľom usadeným mimo EÚ).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Cdo/10/2019](https://obcan.justice.sk/content/public/item/299d8699-5bd1-4abc-9fc9-bf498449f7ff) — 25. 2. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Cdo-10-2019.md)
+  > „V zmysle vyššie uvedeného možno uzavrieť, že v čase vzniku a zániku pracovnoprávneho vzťahu medzi žalobcom a žalovaným sa dočasné zamestnávanie spravovalo režimom zákona o službách zamestnanosti aj režimom Zákonníka práce. Verejnoprávny predpis - zákon o službách zamestnanosti v § 29 ods. 1 zveroval agentúre dočasného zamestnávania (ktorá mala na účely Zákonníka práce v zmysle jeho § 7 ods. 11 postavenie zamestnávateľa) oprávnenie na území Slovenskej republiky zamestnanca dočasne prideliť na výkon prác k inému zamestnávateľovi (po uzavretí dohody podľa § 58 Zákonníka práce), alebo zamestnanca na výkon prác pri poskytovaní služieb vyslať cezhranične (pod cezhraničným vyslaním bolo pritom potrebné v zmysle § 5 ods. 4 písm. c/ Zákonníka práce rozumieť aj dočasné pridelenie).“
+  >
+  > „Odpoveď na dovolateľovu otázku potom je, že agentúra dočasného zamestnávania bola v relevantnom čase oprávnená dočasne prideliť zamestnanca k zamestnávateľovi so sídlom v cudzine, ak medzi zamestnancom a agentúrou existoval pracovnoprávny vzťah. Takáto interpretácia zákonných noriem je aktuálna aj v súčasnosti, nakoľko k precizácii uvedenej problematiky v právnej úprave nedošlo, napriek jej viacerým novelizáciám.“
+  *Poznámka:* Rozhodnutie vychádza zo znenia účinného v čase vzniku a zániku posudzovaného pracovnoprávneho vzťahu; vyslanie formou dočasného pridelenia upravuje v aktuálnom znení § 5 ods. 6 písm. c).
+
 ### § 5a — Vodič v medzinárodnej cestnej doprave: kabotáž a bilaterálne operácie
 
 > **§ 5a**

@@ -248,6 +248,14 @@ Základným pravidlom je, že prestávka na odpočinok a jedenie sa nezapočíta
 
 ---
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [10Sžso/18/2016](https://obcan.justice.sk/content/public/item/d2e18288-6116-4821-b1d3-191a0c82c415) — 20. 6. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-10Sžso-18-2016.md)
+  > „Prestávka v práci na jedenie a odpočinok je tá časť pracovnej zmeny, počas ktorej zamestnanec voľne disponuje s týmto časom, to znamená, že počas prestávky na jedenie a oddych zamestnanec nie je povinný vykonávať prácu, nie je povinný vykonávať pokyny nadriadených zamestnancov alebo priamo zamestnávateľa, zamestnanec v tomto čase nie je povinný zdržiavať sa na pracovisku a nie je povinný plniť pokyny zamestnávateľa s výnimkou pokynov na zaistenie bezpečnosti ochrany zdravia pri práci. Prestávka v práci na odpočinok a jedenie umožňuje zamestnancovi nabrať sily po vykonanej práci, oddýchnuť si a môcť sa tak sústrediť na ďalší výkon práce. Prestávku v práci musí zamestnávateľ poskytnúť in natura, nie je možné ju preplatiť.“
+- *NSS SR* [8Asan/12/2021](https://obcan.justice.sk/content/public/item/2fe598ed-e138-43c2-b2fb-9f07a1e68613) — 15. 11. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-8Asan-12-2021.md)
+  > „Ustanovenie § 99 Zákonníka práce necháva na vôli zamestnávateľa, akým spôsobom bude uskutočňovať evidenciu pracovného času zamestnancov. V zmysle § 91 ods. 5 Zákonníka práce sa prestávky na odpočinok a jedenie nezapočítavajú do pracovného času. Z uvedeného vyplýva, že z evidencie pracovného času zamestnancov musí byť zrejmé, kedy si jednotliví zamestnanci čerpali prestávku na odpočinok a jedenie.“
+  *Poznámka:* Najvyšší správny súd tu s odkazom na rozsudok NS SR sp. zn. 3Sžo/43/2016 preberá jeho závery.
+
 ### § 92 — Nepretržitý denný odpočinok
 
 > **§ 92**

@@ -18,6 +18,13 @@
 
 *Poznámka:* Pasáž je právnou vetou rozsudku Najvyššieho súdu SR sp. zn. 1Cdo/72/2006 (ZSP 84/2007), ktorú rozhodnutie uvádza ako súvisiacu judikatúru.
 
+**K § 66 — Výpoveď zamestnancovi so zdravotným postihnutím:**
+
+> „Ustanovenie § 66 Zákonníka práce ukladalo (ukladá aj v súčasnej dobe) zamestnávateľovi povinnosť dať výpoveď z pracovného pomeru zamestnancovi so zmenenou pracovnou schopnosťou len s predchádzajúcim súhlasom príslušného úradu práce. Z toho logicky vyplýva, že aby zamestnávateľ mohol žiadať predchádzajúci súhlas k výpovedi, musí mať vedomosť o tom, že sa jedná o zamestnanca so zmenenou pracovnou schopnosťou. Opačne by to znamenalo, že zamestnávateľ by pri každej výpovedi z pracovného pomeru musel zisťovať, či sa nejedná o zamestnanca so zmenenou pracovnou schopnosťou a zároveň žiadať súhlas k výpovedi“
+
+*Poznámka:* Najvyšší súd tu cituje svoju skoršiu judikatúru; pojem „zamestnanec so zmenenou pracovnou schopnosťou“ zodpovedá staršiemu zneniu, aktuálne znenie hovorí o zamestnancovi so zdravotným postihnutím.
+
 ## Citované v komentári
 
 - § 61 — Výpoveď — [02b-druha-cast-pracovny-pomer-b.md](../02b-druha-cast-pracovny-pomer-b.md)
+- § 66 — Výpoveď zamestnancovi so zdravotným postihnutím — [02b-druha-cast-pracovny-pomer-b.md](../02b-druha-cast-pracovny-pomer-b.md)

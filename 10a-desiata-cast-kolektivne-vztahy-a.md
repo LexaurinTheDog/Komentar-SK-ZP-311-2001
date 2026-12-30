@@ -259,6 +259,13 @@ Odsek 2 demonštratívnym výpočtom (spojka „najmä") vymenúva oblasti, ktor
 
 Odsek 4 dopĺňa procesnú stránku: zamestnávateľ nesmie prerokovanie obmedziť na formálne oznámenie, ale musí zástupcom zamestnancov poskytnúť potrebné informácie, konzultácie a doklady, a v rámci svojich možností prihliadať na ich stanoviská pri konečnom rozhodovaní — čo je slabšia väzba než pri spolurozhodovaní, no stále vyžadujúca reálne zohľadnenie predložených pripomienok, nie len ich formálne prevzatie.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Cdo/271/2022](https://obcan.justice.sk/content/public/item/95e13554-0632-48b1-a3b1-41d11596ae29) — 28. 6. 2023, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Cdo-271-2022.md)
+  > „Obsah pojmu prerokovanie zahŕňa možnosť vyjadrenia sa k žiadosti, pričom nie je podstatné, či sa tak stane na spoločnom stretnutí zamestnávateľa a odborovej organizácie. V ustanovení § 237 ods. 1 Zákonníka práce je termín prerokovanie definovaný ako výmena názorov a dialóg medzi zástupcami zamestnancov a zamestnávateľom.“
+  >
+  > „Pre splnenie povinnosti vopred prerokovať so zástupcami zamestnancov výpoveď (alebo okamžité skončenie pracovného pomeru) Zákonník práce neurčuje spôsob prerokovania a neodkazuje ani na § 237 s tým, že pokiaľ rokovanie neprebehlo spôsobom tu uvedeným, je neplatné. Konkrétna forma prerokovania medzi zamestnávateľom a zamestnancom v zmysle § 237 Zákonníka práce závisí podľa čl. 1 a čl. 5 Smernice 2002/14/Es od dohody medzi zamestnávateľom a zástupcami zamestnancov.“
+
 ### § 238 — Právo na informácie
 
 > **§ 238**

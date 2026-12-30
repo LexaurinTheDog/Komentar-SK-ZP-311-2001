@@ -210,6 +210,11 @@ Ustanovenie premieta zásadu pomernej zodpovednosti podľa miery zavinenia do dv
 
 Toto pravidlo sa uplatní na všeobecnú zodpovednosť podľa § 179 a nasl.; osobitný režim pre spoločnú hmotnú zodpovednosť za schodok upravuje samostatne § 189 ods. 2 až 4.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Cdo/138/2016](https://www.nsud.sk/data/att/cdd/567896.590f80.pdf) — 24. 8. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Cdo-138-2016.md)
+  > „Pri určení rozsahu náhrady škody, sú súdy vždy povinné, vzhľadom na okolnosti každej konkrétnej veci, prihliadnuť tiež na to, či škoda nebola spôsobená aj porušením povinností zamestnávateľa. Z ustanovenia § 187 ods. 1 Zákonníka práce totiž vyplýva, že ak škodu spôsobil porušením povinností aj zamestnávateľ, zamestnanec uhradí pomernú časť škody podľa miery svojho zavinenia.“
+
 ### § 188 — Určenie výšky škody na veci
 
 > **§ 188**

@@ -375,6 +375,14 @@ Odsek 2 zakotvuje nárokovú rodičovskú dovolenku na žiadosť ženy alebo mu�
 
 Odsek 4 umožňuje na základe dohody so zamestnávateľom (nie ako nárok) predĺžiť čerpanie rodičovskej dovolenky až do piatich rokov veku dieťaťa, resp. ôsmich rokov pri dlhodobo nepriaznivom zdravotnom stave, najviac však v rozsahu, ktorý nebol vyčerpaný v základnom období podľa odseku 2 — ide teda o presun nevyčerpanej časti dovolenky do neskoršieho obdobia, nie o jej predĺženie nad rámec pôvodne nečerpaného rozsahu.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [9Sžsk/104/2020](https://obcan.justice.sk/content/public/item/8e5a2562-e164-43b7-b2c4-e0f90eac8980) — 27. 4. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-9Sžsk-104-2020.md)
+  > „Je potrebné si uvedomiť, že režim rodičovskej dovolenky má poskytnúť ochranu inak pracujúcim rodičom na trhu práce a táto ochrana sa rodičovi poskytuje cielene a zámerne počas celého pracovného času.“
+  >
+  > „Podmienky nároku na materské a jeho dĺžka korešpondujú s dĺžkou poskytovania materskej (rodičovskej) dovolenky v zmysle Zákonníka práce (§ 166 zákona č. 311/2001 Z. z.), podľa ktorého sa toto obdobie (dôvod) starostlivosti o narodené dieťa do troch rokov považuje za tzv. dôležitú osobnú prekážku v práci (§ 141 ods. 1 zákona č. 311/2011 Z. z.), počas ktorého však oprávnenej osobe nepatrí náhrada mzdy.“
+  *Poznámka:* Rozhodnutie vychádza zo staršieho znenia, v ktorom sa dovolenka muža podľa ods. 1 označovala ako rodičovská; aktuálne znenie upravuje otcovskú dovolenku.
+
 ### § 167 — Nástup na materskú dovolenku
 
 > **§ 167**

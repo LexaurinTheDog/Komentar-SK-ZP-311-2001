@@ -177,6 +177,15 @@ Skúšobná doba musí byť dohodnutá písomne, inak je absolútne neplatná (o
 
 ---
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Asan/6/2021](https://obcan.justice.sk/content/public/item/17ae4be6-5d33-421a-b4eb-d9370f120a2b) — 28. 2. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Asan-6-2021.md)
+  > „Pokiaľ má zamestnávateľ záujem overiť si, či uchádzač o zamestnanie nielenže má schopnosti a zručnosti potrebné pre výkon určitej práce, ale zároveň si chce overiť, či ich aj reálne vie efektívne v práci využívať (čo sa javí aj ako prípad sťažovateľky), môže si dohodnúť v pracovnej zmluve skúšobnú dobu (§ 45 ods. 1 Zákonníka práce) a počas jej trvania bez udania dôvodu, ale aj z akéhokoľvek dôvodu pracovný vzťah so zamestnancom ukončiť (§ 72 ods. 1 a 2 Zákonníka práce).“
+- *NS SR* [6CdoPr/11/2023](https://obcan.justice.sk/content/public/item/e9a4bc04-46ea-4b8a-b5b5-1b4bf4483bda) — 15. 8. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-6CdoPr-11-2023.md)
+  > „Skúšobná doba je súčasťou obdobia trvania pracovného pomeru a pozná ju takmer každý právny poriadok štátu patriaceho do Európskej únie. Skúšobná doba slúži na to, aby sa zamestnávateľ so zamestnancom navzájom spoznali. Zamestnávateľ si počas jej trvania overí, či nie sú dôvody na skončenie pracovného pomeru v skúšobnej dobe a zamestnanec, naopak, zistí, či je daná pozícia pre neho vyhovujúca a má o ňu naďalej záujem.“
+  >
+  > „Plynutie doby sa začína tým dňom, ktorým bola dohodnutá, napríklad ak skúšobnú dobu zmluvné strany dohodnú od 1. marca, tak týmto dňom začína skúšobná doba aj plynúť.“
+
 ### § 46 — Vznik pracovného pomeru
 
 > **§ 46**
@@ -299,6 +308,13 @@ Odsek 4 pripúšťa prekročenie dvojročného limitu (respektíve limitu dvoch 
 Odseky 7 a 8 zaručujú zamestnancovi v pracovnom pomere na určitú dobu rovnaké zaobchádzanie ako porovnateľnému zamestnancovi (zákaz znevýhodnenia aj zvýhodnenia) a právo byť informovaný o uvoľnených miestach na neurčitý čas — cieľom je uľahčiť prechod na stabilnejšiu formu zamestnania. Odsek 9 napokon vylučuje aplikáciu obmedzení podľa odsekov 2 až 7 na zamestnávanie agentúrou dočasného zamestnávania, ktorej podnikanie je svojou povahou postavené na opakovanom dojednávaní pracovných pomerov na určitú dobu.
 
 ---
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [8Usam/1/2021](https://obcan.justice.sk/content/public/item/1f55eeb4-212d-4bc0-b944-32c348ce97f5) — 26. 1. 2022, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-8Usam-1-2021.md)
+  > „Tiež z právnej úpravy opätovného dohodnutia pracovného pomeru v ustanovení § 48 Zákonníka práce vyplýva, že opätovné uzavretie pracovného pomeru na dobu určitú je vo svojej podstate výnimkou s konkrétnymi legislatívne upravenými podmienkami, ktoré nie je možné bez ďalšieho analogicky uplatňovať aj pre iný okruh účastníkov právneho vzťahu, ako je uvedený v Zákonníku práce.“
+- *NS SR* [9Cdo/273/2020](https://obcan.justice.sk/content/public/item/ea19d32d-03e3-4495-b1d6-00f7e5b99544) — 30. 11. 2022, rozsudok · [karta rozhodnutia](judikatura/NS-SR-9Cdo-273-2020.md)
+  > „Ustanovenie § 48 ods. 5 Zákonníka práce je potrebné vnímať ako usmernenie a poistku toho, že takéto dohody o pracovnom pomere na dobu určitú budú vždy v pracovnej zmluve riadne odôvodnené z hľadiska vecného dôvodu. Len tak je možné chápať aj z hľadiska Základných zásad (čl. 1, 2) zákaz prípadnej diskriminácie zamestnanca a zneužitia práva“
 
 ### § 49 — Pracovný pomer na kratší pracovný čas
 
@@ -737,6 +753,11 @@ Odsek 2 taxatívne vymenúva povinné náležitosti dohody medzi zamestnávateľ
 Táto dohoda musí mať písomnú formu pod sankciou absolútnej neplatnosti (odsek 3), rovnako ako dohoda so samotným zamestnancom podľa § 58 ods. 5. Odsek 4 napokon zavádza vzájomnú informačnú povinnosť medzi zamestnávateľom/agentúrou a užívateľským zamestnávateľom — na požiadanie musia byť bezodkladne poskytnuté údaje potrebné na kontrolu dodržiavania rovnosti mzdových podmienok podľa § 58 ods. 9 a na splnenie prípadnej dorovnávacej povinnosti podľa § 58 ods. 10, vrátane nevyhnutných osobných údajov dočasne pridelených zamestnancov — ide o nástroj umožňujúci reálnu kontrolu dodržiavania rovnakého odmeňovania v praxi.
 
 ---
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Asan/1/2019](https://obcan.justice.sk/content/public/item/76891364-d5f2-4c74-a350-aa00183e741a) — 26. 5. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Asan-1-2019.md)
+  > „Kasačný súd má z dokazovania vykonaného orgánmi inšpekcie práce v administratívnom konaní za preukázané, že kasačný sťažovateľ postupoval v rozpore s § 58a ods. 2, a § 58 ods. 1, ods. 3 zákonníka práce … bez uzatvorenia dohody o dočasnom pridelení, ale pridelenie zamestnankýň založil na uzatvorenej zmluve o poskytovaní služieb podľa § 269 ods. 2 Obchodného zákonníka, i keď v skutočnosti išlo o výkon závislej práce.“
 
 ### § 58b
 
