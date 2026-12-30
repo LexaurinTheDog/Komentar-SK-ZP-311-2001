@@ -8,7 +8,7 @@ Obsahovým zdrojom sú doslovné pasáže z odôvodnení rozhodnutí uložených
 
 **Oficiálne znenie komentovaného predpisu:** [311/2001 Z. z.](https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/2001/311/)
 
-Vyťažených bolo 68 judikatúrnych téz z 56 miestnych rozhodnutí.
+Vyťažených bolo 76 judikatúrnych téz z 62 miestnych rozhodnutí.
 
 ## Prehľad podľa ustanovení
 
@@ -19,30 +19,29 @@ Vyťažených bolo 68 judikatúrnych téz z 56 miestnych rozhodnutí.
   >
   > „Odpoveď na dovolateľovu otázku potom je, že agentúra dočasného zamestnávania bola v relevantnom čase oprávnená dočasne prideliť zamestnanca k zamestnávateľovi so sídlom v cudzine, ak medzi zamestnancom a agentúrou existoval pracovnoprávny vzťah. Takáto interpretácia zákonných noriem je aktuálna aj v súčasnosti, nakoľko k precizácii uvedenej problematiky v právnej úprave nedošlo, napriek jej viacerým novelizáciám.“
 
-### [§ 9 — Konanie za zamestnávateľa a vedúci zamestnanci](01-prva-cast-vseobecne-ustanovenia.md)
+### [§ 10 — Účinky prekročenia oprávnenia konať za zamestnávateľa](01-prva-cast-vseobecne-ustanovenia.md)
 
-- *NSS SR* [6Ssk/55/2022](judikatura/NSS-SR-6Ssk-55-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/2063165a-e476-4213-8ee5-7d255a9cab76)) — 28. 2. 2023, rozsudok, citovaná pasáž
-  > „V mene zamestnávateľa-právnickej osoby sú oprávnení robiť právne úkony v … pracovnoprávnych vzťahoch okrem štatutárnych orgánov aj ďalší vedúci jednotlivých organizačných útvarov, ktorí sú oprávnení v mene zamestnávateľa uskutočňovať právne úkony len v rozsahu svojho funkčného oprávnenia stanoveného organizačnými predpismi.“
-  >
-  > „Pojem „vedúci zamestnanec" podľa § 9 Zákonníka práce má síce kogentnú povahu, ale zamestnávateľ má podstatný vplyv na určenie okruhu vedúcich zamestnancov tým, že sám určuje svoju organizačnú štruktúru vo svojich vnútorných predpisoch.“
-  >
-  > „Vedúci zamestnanec má v pracovnom práve osobitné právne postavenie. Ako fyzická osoba plní nielen úlohy zamestnanca, ale aj úlohy zamestnávateľa. Ich pracovná pozícia je určitým „medzistupňom" medzi právnym statusom zamestnávateľa a právnym statusom zamestnanca.“
-- *NS SR* [2Cdo/180/2021](judikatura/NS-SR-2Cdo-180-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/707ab96e-5d08-41b8-9458-441c818d4497)) — 29. 6. 2022, rozsudok, citovaná pasáž
-  > „Riadenie a organizácia práce zamestnancov patrí k základným právam zamestnávateľa, ktoré mu vyplývajú z pracovnoprávnych vzťahov. Okrem iného je zamestnávateľ oprávnený riadiť a organizovať prácu zamestnancov a k tomuto účelu im vydávať záväzné pokyny … Týmito pokynmi zamestnávateľ stanovuje svoje vnútorné usporiadanie, vnútornú organizačnú štruktúru, organizáciu a kompetencie jednotlivých útvarov, právomoc a podriadenosť jednotlivých organizačných celkov a pod.“
-  >
-  > „Pre posúdenie povahy tohto riadiaceho aktu je rozhodujúci jeho obsah; ak je týmto aktom vymedzovaná vnútorná štruktúra zamestnávateľa, ide - bez ohľadu na názov - o záväzný pokyn v zmysle ustanovenia § 9 ods. 3 Zákonníka práce.“
+- *NS SR* [9CdoPr/6/2025](judikatura/NS-SR-9CdoPr-6-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/15d09ccf-64db-4525-a1e6-6c20b93d2822)) — 22. 10. 2025, uznesenie, citovaná pasáž
+  > „Právne úkony štatutárnych orgánov alebo členov štatutárnych orgánov podľa § 10 ods. 1 Zákonníka práce zamestnávateľa zaväzujú v zásade bez ohľadu na to, či pri nich bol alebo nebol dodržaný postup stanovený internými predpismi. Takéto úkony by zamestnávateľa nezaväzovali jedine v prípade, ak by zamestnanec vedel alebo musel vedieť, že štatutárny orgán alebo člen štatutárneho orgánu prekročil svoje oprávnenie (§ 10 ods. 2 Zákonníka práce).“
 
-### [§ 11 — Pojem zamestnanca a spôsobilosť fyzickej osoby byť zamestnancom](01-prva-cast-vseobecne-ustanovenia.md)
+### [§ 36 — Zánik práva uplynutím lehoty](01-prva-cast-vseobecne-ustanovenia.md)
 
-- *NSS SR* [8Sfk/20/2025](judikatura/NSS-SR-8Sfk-20-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/284210d2-5ead-4d68-a816-985218452097)) — 28. 10. 2025, uznesenie, citovaná pasáž
-  > „Zákonník práce za zamestnanca považuje každú fyzickú osobu, ktorá vykonáva závislú prácu v pracovnoprávnych vzťahoch, vrátane dohôd o prácach vykonávaných mimo pracovného pomeru (§ 1 ods. 3, ods. 5 Zákonníka práce), ktoré sa podľa Zákonníka práce majú uzatvárať len výnimočne, a to na zabezpečenie potrieb zamestnávateľa (§ 223 ods. 1 Zákonníka práce). V porovnaní s pracovným pomerom, v prípade dohôd o prácach vykonávaných mimo pracovného pomeru ide o kvalitatívne odlišný pracovnoprávny vzťah, ktorý má voči pracovnému pomeru doplnkový charakter. Uzavretím dohody nevzniká pracovný pomer, zakladá sa však pracovnoprávny vzťah.“
-- *NSS SR* [6Ssk/4/2021](judikatura/NSS-SR-6Ssk-4-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/d5738a7e-b0ab-4590-ab48-b791a51229e8)) — 21. 9. 2022, rozsudok, citovaná pasáž
-  > „Najvyšší správny súd uvádza, že kľúčovou skutočnosťou, potrebnou na to, aby fyzická osoba nadobudla status zamestnanca je predovšetkým existencia (pracovno)právneho vzťahu, ktorý však vzniká najskôr uzatvorením pracovnej zmluvy alebo dohody o práci vykonávanej mimo pracovného pomeru (teda aj dohody o pracovnej činnosti podľa § 228a zákona č. 311/2001 Z. z.), ak zákon č. 311/2001 Z. z. alebo osobitný predpis neustanovuje inak. Tomu potom zodpovedá definícia zamestnanca obsiahnutá v § 11 ods. 1 zákona č. 311/2001 Z. z., podľa ktorej zamestnancom je fyzická osoba, ktorá v pracovnoprávnych vzťahoch, a ak to ustanovuje osobitný predpis, aj v obdobných pracovných vzťahoch vykonáva pre zamestnávateľa závislú prácu.“
+- *NS SR* [3Cdo/257/2018](judikatura/NS-SR-3Cdo-257-2018.md) ([plný text](https://obcan.justice.sk/content/public/item/fdfeb2b9-6f60-4c8c-9d6e-b6bd8092f3f8)) — 23. 5. 2019, uznesenie, citovaná pasáž
+  > „Ustanovenie § 36 Zákonníka práce, ktoré zaraďuje lehotu uvedenú v § 77 Zákonníka práce k prekluzívnym lehotám, obsahuje taxatívny výpočet tých právnych vzťahov, pri ktorých zákonodarca zreteľne dáva prednosť záujmu na stabilite vzťahov zamestnanca a zamestnávateľa pred neistotou, s ktorou je spojené spochybnenie podmienok zániku týchto vzťahov. Ak sa právo uplatnilo po uplynutí ustanovenej lehoty, súd prihliadne (musí prihliadnuť) na zánik práva, aj keď to účastník konania nenamietne.“
+- *NS SR* [3Cdo/29/2017](judikatura/NS-SR-3Cdo-29-2017.md) ([plný text](https://obcan.justice.sk/content/public/item/1802b0a9-02d2-4c6a-bdd0-6dc2adeaa12c)) — 22. 3. 2018, rozsudok, citovaná pasáž
+  > „Základným účelom inštitútu preklúzie je pôsobiť na subjekty právnych vzťahov, aby v primeraných lehotách uplatňovali svoje práva (nároky) a zároveň aj zabrániť tomu, aby ani jedna strana týchto vzťahov nebola vystavená právnej neistote po časovo neprimeranú dobu. Preklúzia znamená zánik práva neuplatnením v zákonom stanovenom čase, ktorý nastáva len v zákonom stanovených prípadoch.“
 
-### [§ 38 — Doručovanie](01-prva-cast-vseobecne-ustanovenia.md)
+### [§ 39 — Predpisy na zaistenie bezpečnosti a ochrany zdravia pri práci](01-prva-cast-vseobecne-ustanovenia.md)
 
-- *NS SR* [3CdoPr/9/2024](judikatura/NS-SR-3CdoPr-9-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/c6da277a-1959-4cc7-bf5e-4548c4dbe951)) — 29. 1. 2025, uznesenie, citovaná pasáž
-  > „Z rozhodnutia najvyššieho súdu sp. zn. 3Cdo/218/2007 vyplýva, že … Právne dôsledky doručenia podľa § 38 ods. 1 ZP práce v spojení s § 70 ZP vo vzťahu k zamestnancovi nastávajú okamihom osobného prevzatia písomnosti … zamestnancom, a to bez ohľadu na uskutočnený spôsob doručovania (realizovaný osobne zamestnávateľom alebo prostredníctvom poštového podniku). … Ustanovenie § 38 sa z hľadiska vecnej pôsobnosti vzťahuje len na písomné právne úkony alebo na písomné faktické úkony, nie na ústne prejavy účastníka pracovnoprávnych vzťahov. Právna perfektnosť právneho úkonu pri doručovaní vzniká, len čo sa úkon dostane do sféry dispozície druhého účastníka.“
+- *NSS SR* [6Ssk/132/2022](judikatura/NSS-SR-6Ssk-132-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/1fa6cf27-72af-4de5-a6be-a0b20df610cc)) — 30. 8. 2023, rozsudok, citovaná pasáž
+  > „Kasačný súd na tomto mieste uvádza, že bezpečnosť a ochrana zdravia pri práci je natoľko dôležitá, že nemôže byť ponechaná svojvôli jednotlivých zamestnávateľov, ale existujú právne predpisy, vrátane technických noriem, ktoré túto problematiku podrobne upravujú, čo vyplýva aj z ustanovenia § 39 ods. 1 Zákonníka práce.“
+
+### [§ 41 — Predzmluvné vzťahy](02a-druha-cast-pracovny-pomer-a.md)
+
+- *NSS SR* [6Asan/6/2021](judikatura/NSS-SR-6Asan-6-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/17ae4be6-5d33-421a-b4eb-d9370f120a2b)) — 28. 2. 2023, rozsudok, citovaná pasáž
+  > „Situáciu popisovanú sťažovateľkou nemožno ani podľa kasačného súdu poňať ako predzmluvný vzťah podľa § 41 ods. 1 Zákonníka práce. Tento vzťah má totiž charakter … poskytovania pre zamestnanca podstatných informácií týkajúcich sa pracovnoprávneho vzťahu, nie však skúšobného výkonu práce zamestnanca, ako sa mylne domnieva sťažovateľka.“
+- *NS SR* [7Cdo/359/2021](judikatura/NS-SR-7Cdo-359-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/67c99b12-fbb0-4b7c-ada1-1c878c5c7abc)) — 31. 10. 2023, rozsudok, citovaná pasáž
+  > „Tým, že bol žalobca vylúčený z cirkvi s následným zánikom členstva v cirkvi, prestal spĺňať predpoklad pre uzavretie pracovnej zmluvy na výkon prace kazateľa - duchovenského pracovníka, a pokiaľ by s ním žalovaný nemohol za tohto stavu uzavrieť pracovnú zmluvu na výkon práce kazateľa … § 41 ods. 2 Zákonníka práce … nemohol mu ani prideľovať prácu podľa pracovnej zmluvy, na výkon ktorej stratil predpoklady vyžadované vnútornými predpismi žalovaného.“
 
 ### [§ 42 — Pracovná zmluva](02a-druha-cast-pracovny-pomer-a.md)
 
@@ -64,23 +63,6 @@ Vyťažených bolo 68 judikatúrnych téz z 56 miestnych rozhodnutí.
   >
   > „Plynutie doby sa začína tým dňom, ktorým bola dohodnutá, napríklad ak skúšobnú dobu zmluvné strany dohodnú od 1. marca, tak týmto dňom začína skúšobná doba aj plynúť.“
 
-### [§ 47 — Povinnosti vyplývajúce z pracovného pomeru](02a-druha-cast-pracovny-pomer-a.md)
-
-- *NS SR* [1Cdo/103/2021](judikatura/NS-SR-1Cdo-103-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/615f1b09-555d-440c-bdaf-d5b908b1cecd)) — 25. 10. 2023, rozsudok, citovaná pasáž
-  > „Dovolací súd k tomu uvádza, že prijatie odmeny zamestnancom nepredstavuje plnenie pokynu, teda oprávnenie zamestnanca odmietnuť splnenie pokynu, ktorý je v rozpore so zákonom alebo s dobrými mravmi, na túto situáciu nedopadá.“
-
-### [§ 48 — Pracovný pomer na určitú dobu](02a-druha-cast-pracovny-pomer-a.md)
-
-- *NSS SR* [8Usam/1/2021](judikatura/NSS-SR-8Usam-1-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/1f55eeb4-212d-4bc0-b944-32c348ce97f5)) — 26. 1. 2022, uznesenie, citovaná pasáž
-  > „Tiež z právnej úpravy opätovného dohodnutia pracovného pomeru v ustanovení § 48 Zákonníka práce vyplýva, že opätovné uzavretie pracovného pomeru na dobu určitú je vo svojej podstate výnimkou s konkrétnymi legislatívne upravenými podmienkami, ktoré nie je možné bez ďalšieho analogicky uplatňovať aj pre iný okruh účastníkov právneho vzťahu, ako je uvedený v Zákonníku práce.“
-- *NS SR* [9Cdo/273/2020](judikatura/NS-SR-9Cdo-273-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/ea19d32d-03e3-4495-b1d6-00f7e5b99544)) — 30. 11. 2022, rozsudok, citovaná pasáž
-  > „Ustanovenie § 48 ods. 5 Zákonníka práce je potrebné vnímať ako usmernenie a poistku toho, že takéto dohody o pracovnom pomere na dobu určitú budú vždy v pracovnej zmluve riadne odôvodnené z hľadiska vecného dôvodu. Len tak je možné chápať aj z hľadiska Základných zásad (čl. 1, 2) zákaz prípadnej diskriminácie zamestnanca a zneužitia práva“
-
-### [§ 58a](02a-druha-cast-pracovny-pomer-a.md)
-
-- *NS SR* [2Asan/1/2019](judikatura/NS-SR-2Asan-1-2019.md) ([plný text](https://obcan.justice.sk/content/public/item/76891364-d5f2-4c74-a350-aa00183e741a)) — 26. 5. 2021, rozsudok, citovaná pasáž
-  > „Kasačný súd má z dokazovania vykonaného orgánmi inšpekcie práce v administratívnom konaní za preukázané, že kasačný sťažovateľ postupoval v rozpore s § 58a ods. 2, a § 58 ods. 1, ods. 3 zákonníka práce … bez uzatvorenia dohody o dočasnom pridelení, ale pridelenie zamestnankýň založil na uzatvorenej zmluve o poskytovaní služieb podľa § 269 ods. 2 Obchodného zákonníka, i keď v skutočnosti išlo o výkon závislej práce.“
-
 ### [§ 60 — Dohoda o skončení pracovného pomeru](02b-druha-cast-pracovny-pomer-b.md)
 
 - *NS SR* [2Cdo/155/2017](judikatura/NS-SR-2Cdo-155-2017.md) ([plný text](https://www.nsud.sk/data/att/c43/538178.5217f1.pdf)) — 27. 9. 2018, uznesenie, citovaná pasáž
@@ -94,6 +76,11 @@ Vyťažených bolo 68 judikatúrnych téz z 56 miestnych rozhodnutí.
   > „Účelom zákonodarcu, v citovanej právnej úprave sledovaným, je poskytovať ochranu zamestnancom so zdravotným postihnutím pri skončení pracovného pomeru zo strany zamestnávateľa na základe zákonom stanovených výpovedných dôvodov.“
   >
   > „Vôľou zákonodarcu v citovanej právnej norme ustanovenej v § 66 Zákonníka práce bolo zabezpečiť zvýšenú zákonnú ochranu zamestnancom so zdravotným postihnutím pred zamestnávateľom tak, aby zamestnávatelia svojvoľne neukončovali s takýmito zamestnancami pracovný pomer. Z uvedených dôvodov povinnosťou úradu práce pri rozhodovaní o žiadosti zamestnávateľa na udelenie predchádzajúceho súhlasu ku skončeniu pracovného pomeru výpoveďou s uvedenou kategóriou zamestnancov je skúmať splnenie všetkých zákonných podmienok pre platné skončenie pracovného pomeru výpoveďou podľa § 63“
+
+### [§ 73 — Hromadné prepúšťanie](02b-druha-cast-pracovny-pomer-b.md)
+
+- *NS SR* [4Cdo/60/2019](judikatura/NS-SR-4Cdo-60-2019.md) ([plný text](https://www.nsud.sk/data/att/ed7/512526.7fafe1.pdf)) — 27. 5. 2020, rozsudok, citovaná pasáž
+  > „Právna úprava hromadného prepúšťania vychádza zo základných požiadaviek potreby harmonizácie právneho poriadku Slovenskej republiky s právom Európskej únie, konkrétne zo smernice č. 75/129/EHS a jej novely a zo smernice č. 92/56/EHS. Základným účelom zakotvenia hromadného prepúšťania zamestnancov v Zákonníku práce a v zákone o zamestnanosti nie je len nevyhnutnosť, aby pracovnoprávna úprava odrážala už existujúce spoločenské vzťahy v praxi, ale najmä aby zabezpečila minimálnu ochranu zamestnancov pri uplatnení hromadného prepúšťania zamestnancov zo strany zamestnávateľov v súlade s právom Európskej únie.“
 
 ### [§ 85 — Pracovný čas](03-tretia-cast-pracovny-cas.md)
 
@@ -127,6 +114,13 @@ Vyťažených bolo 68 judikatúrnych téz z 56 miestnych rozhodnutí.
 
 - *NS SR* [3CdoPr/1/2024](judikatura/NS-SR-3CdoPr-1-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/7216dcd6-5322-4f1a-a79c-4332ee06b899)) — 9. 10. 2024, uznesenie, citovaná pasáž
   > „Skutočnosť, že zamestnanec v rozhodnom čase (od právoplatnosti rozhodnutia o neplatnosti skončenia pracovného pomeru) vykonáva prácu u iného zamestnávateľa, nemôže byť paušálne posudzované ako konanie v rozpore s dobrými mravmi pri uplatňovaní si náhrady mzdy pre iné prekážky na strane zamestnávateľa v zmysle § 142 ods. 3 Zákonníka práce.“
+
+### [§ 147 — Povinnosti zamestnávateľa](06-siesta-cast-ochrana-prace.md)
+
+- *NS SR* [6Asan/3/2019](judikatura/NS-SR-6Asan-3-2019.md) ([plný text](https://www.nsud.sk/data/att/fbe/518412.c51561.pdf)) — 14. 11. 2019, rozsudok, citovaná pasáž
+  > „V súlade s filozofiou MOP a EÚ vyjadrenou napr. v čl. 5 ods. 1 Smernice 89/391 povinnosti a iné požiadavky pri zaisťovaní BOZP musí vo všetkých stránkach vykonávať zamestnávateľ. Základná povinnosť zamestnávateľa je ustanovená v § 147 ods. 1 Zákonníka práce.“
+  >
+  > „Zamestnávateľovi vyplývajú nad rámec § 147 ods. 2 Zákonníka práce právne povinnosti vo sfére ochrany práce z viacerých právnych prameňov. Ide napríklad o zákon č. 124/2006 Z.z. o bezpečnosti a ochrane zdravia pri práci v znení neskorších predpisov v spojení s Nariadením vlády č. 395/2006 Z.z. o minimálnych požiadavkách na osobné ochranné pracovné prostriedky.“
 
 ### [§ 166 — Materská, otcovská a rodičovská dovolenka — rozsah](07-siedma-cast-socialna-politika.md)
 
@@ -171,13 +165,6 @@ Vyťažených bolo 68 judikatúrnych téz z 56 miestnych rozhodnutí.
   > „Obsah pojmu prerokovanie zahŕňa možnosť vyjadrenia sa k žiadosti, pričom nie je podstatné, či sa tak stane na spoločnom stretnutí zamestnávateľa a odborovej organizácie. V ustanovení § 237 ods. 1 Zákonníka práce je termín prerokovanie definovaný ako výmena názorov a dialóg medzi zástupcami zamestnancov a zamestnávateľom.“
   >
   > „Pre splnenie povinnosti vopred prerokovať so zástupcami zamestnancov výpoveď (alebo okamžité skončenie pracovného pomeru) Zákonník práce neurčuje spôsob prerokovania a neodkazuje ani na § 237 s tým, že pokiaľ rokovanie neprebehlo spôsobom tu uvedeným, je neplatné. Konkrétna forma prerokovania medzi zamestnávateľom a zamestnancom v zmysle § 237 Zákonníka práce závisí podľa čl. 1 a čl. 5 Smernice 2002/14/Es od dohody medzi zamestnávateľom a zástupcami zamestnancov.“
-
-### [§ 240 — Podmienky činnosti zástupcov zamestnancov a ich ochrana](10a-desiata-cast-kolektivne-vztahy-a.md)
-
-- *NS SR* [2Cdo/240/2018](judikatura/NS-SR-2Cdo-240-2018.md) ([plný text](https://obcan.justice.sk/content/public/item/0ec42f6b-edf2-42b6-93e0-52faaf967fdc)) — 31. 7. 2019, uznesenie, citovaná pasáž
-  > „Najvyšší súd v tomto rozhodnutí uviedol, že § 240 ods. 9 Zákonníka práce je nepochybne hmotnoprávnym ustanovením toho predpisu súkromného práva. Ak chce zamestnávateľ v prípadnom spore o neplatnosť výpovede zvrátiť jej neplatnosť ako následok nesúhlasu zástupcu zamestnancov s výpoveďou danou zamestnancovi (ktorý je členom odborového orgánu), a teda dosiahnuť platnosť ním urobeného neplatného právneho úkonu, musí tvrdiť a preukazovať konkrétne hmotnoprávne skutočnosti, pre ktoré od neho nemožno spravodlivo požadovať, aby zamestnanca naďalej zamestnával. Pokiaľ tak neurobí, súd v konaní o neplatnosť výpovede sa z vlastnej iniciatívy nemôže zaoberať možnosťou aplikácie ustanovenia § 240 ods. 9 Zákonníka práce, pretože inak by dával zamestnávateľovi ako účastníkovi konania návod, čo by mal alebo mohol robiť, aby dosiahol žiadaný účinok.“
-- *NS SR* [2Cdo/151/2018](judikatura/NS-SR-2Cdo-151-2018.md) ([plný text](https://www.nsud.sk/data/att/e9a/639591.e646a5.pdf)) — 27. 6. 2019, uznesenie, citovaná pasáž
-  > „Dovolací súd poznamenáva, že zákon pripúšťa možnosť nahradiť nedostatok predchádzajúceho súhlasu zástupcov zamestnancov s výpoveďou alebo okamžitým skončením pracovného pomeru rozhodnutím súdu. Táto možnosť prichádza do úvahy vtedy, ak zástupcovia zamestnancov odmietli udeliť súhlas a ak sú ostatné podmienky uvedených zrušovacích prejavov splnené a súd v spore o určenie ich neplatnosti zistí, že od zamestnávateľa nemožno spravodlivo požadovať, aby zamestnanca naďalej zamestnával. V takomto prípade je výpoveď alebo okamžité skončenie pracovného pomeru platné. Dovolací súd uvádza, že § 240 ods. 9 Zákonníka práce, nestanovuje povinnosť aplikácie tohto ustanovenia len pre konkrétny dôvod výpovede, ale ustanovuje možnosť aplikácie tohto ustanovenia všeobecne na ktorýkoľvek výpovedný dôvod uvedený v § 63 ods. 1 Zákonníka práce.“
 
 ### [§ 77 — Lehota na uplatnenie neplatnosti skončenia pracovného pomeru](02b-druha-cast-pracovny-pomer-b.md)
 
@@ -246,10 +233,28 @@ Vyťažených bolo 68 judikatúrnych téz z 56 miestnych rozhodnutí.
   >
   > „V reakcii na dovolacie argumenty žalovanej preto dovolací súd uvádza, že zásada zmluvnej voľnosti vyplýva z čl. 2 Základných zásad Zákonníka práce. Výslovným zvýraznením zásady zmluvnej voľnosti len na strane zamestnávateľa zákonodarca zvýraznil, že v uplatnení uvedenej zásady pracovnoprávnych vzťahov dominuje zamestnávateľ pri výbere zamestnancov, určovaní podmienok a spôsobu uplatnenia tohto práva. Uvedené zvýraznenie však nič nemení na právnej povahe zásady zmluvnej voľnosti ktorú predstavuje zmluvná autonómia nielen na strane zamestnávateľa, ale aj na strane zamestnanca.“
 
+### [§ 9 — Konanie za zamestnávateľa a vedúci zamestnanci](01-prva-cast-vseobecne-ustanovenia.md)
+
+- *NSS SR* [6Ssk/55/2022](judikatura/NSS-SR-6Ssk-55-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/2063165a-e476-4213-8ee5-7d255a9cab76)) — 28. 2. 2023, rozsudok, citovaná pasáž
+  > „V mene zamestnávateľa-právnickej osoby sú oprávnení robiť právne úkony v … pracovnoprávnych vzťahoch okrem štatutárnych orgánov aj ďalší vedúci jednotlivých organizačných útvarov, ktorí sú oprávnení v mene zamestnávateľa uskutočňovať právne úkony len v rozsahu svojho funkčného oprávnenia stanoveného organizačnými predpismi.“
+  >
+  > „Pojem „vedúci zamestnanec" podľa § 9 Zákonníka práce má síce kogentnú povahu, ale zamestnávateľ má podstatný vplyv na určenie okruhu vedúcich zamestnancov tým, že sám určuje svoju organizačnú štruktúru vo svojich vnútorných predpisoch.“
+  >
+  > „Vedúci zamestnanec má v pracovnom práve osobitné právne postavenie. Ako fyzická osoba plní nielen úlohy zamestnanca, ale aj úlohy zamestnávateľa. Ich pracovná pozícia je určitým „medzistupňom" medzi právnym statusom zamestnávateľa a právnym statusom zamestnanca.“
+- *NS SR* [2Cdo/180/2021](judikatura/NS-SR-2Cdo-180-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/707ab96e-5d08-41b8-9458-441c818d4497)) — 29. 6. 2022, rozsudok, citovaná pasáž
+  > „Riadenie a organizácia práce zamestnancov patrí k základným právam zamestnávateľa, ktoré mu vyplývajú z pracovnoprávnych vzťahov. Okrem iného je zamestnávateľ oprávnený riadiť a organizovať prácu zamestnancov a k tomuto účelu im vydávať záväzné pokyny … Týmito pokynmi zamestnávateľ stanovuje svoje vnútorné usporiadanie, vnútornú organizačnú štruktúru, organizáciu a kompetencie jednotlivých útvarov, právomoc a podriadenosť jednotlivých organizačných celkov a pod.“
+  >
+  > „Pre posúdenie povahy tohto riadiaceho aktu je rozhodujúci jeho obsah; ak je týmto aktom vymedzovaná vnútorná štruktúra zamestnávateľa, ide - bez ohľadu na názov - o záväzný pokyn v zmysle ustanovenia § 9 ods. 3 Zákonníka práce.“
+
 ### [§ 46 — Vznik pracovného pomeru](02a-druha-cast-pracovny-pomer-a.md)
 
 - *NS SR* [9CdoPr/4/2024](judikatura/NS-SR-9CdoPr-4-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/eea4ada8-9913-434f-86b3-e46a0340feeb)) — 26. 11. 2024, rozsudok, citovaná pasáž
   > „Pracovný pomer môže vzniknúť i fakticky, nakoľko nedostatok písomnej formy pracovnej zmluvy nemá vplyv na jej platnosť, avšak v každom prípade, musí byť tento deň identifikovateľný z obsahu pracovného pomeru, napr. začiatkom vykonávania závislej práce zamestnanca pre zamestnávateľa, na ktorej sa obe strany dohodli.“
+
+### [§ 38 — Doručovanie](01-prva-cast-vseobecne-ustanovenia.md)
+
+- *NS SR* [3CdoPr/9/2024](judikatura/NS-SR-3CdoPr-9-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/c6da277a-1959-4cc7-bf5e-4548c4dbe951)) — 29. 1. 2025, uznesenie, citovaná pasáž
+  > „Z rozhodnutia najvyššieho súdu sp. zn. 3Cdo/218/2007 vyplýva, že … Právne dôsledky doručenia podľa § 38 ods. 1 ZP práce v spojení s § 70 ZP vo vzťahu k zamestnancovi nastávajú okamihom osobného prevzatia písomnosti … zamestnancom, a to bez ohľadu na uskutočnený spôsob doručovania (realizovaný osobne zamestnávateľom alebo prostredníctvom poštového podniku). … Ustanovenie § 38 sa z hľadiska vecnej pôsobnosti vzťahuje len na písomné právne úkony alebo na písomné faktické úkony, nie na ústne prejavy účastníka pracovnoprávnych vzťahov. Právna perfektnosť právneho úkonu pri doručovaní vzniká, len čo sa úkon dostane do sféry dispozície druhého účastníka.“
 
 ### [§ 13 — Rovnaké zaobchádzanie, ochrana súkromia a ochrana pred prenasledovaním](01-prva-cast-vseobecne-ustanovenia.md)
 
@@ -285,10 +290,22 @@ Vyťažených bolo 68 judikatúrnych téz z 56 miestnych rozhodnutí.
 - *NS SR* [3Cdo/29/2017](judikatura/NS-SR-3Cdo-29-2017.md) ([plný text](https://obcan.justice.sk/content/public/item/1802b0a9-02d2-4c6a-bdd0-6dc2adeaa12c)) — 22. 3. 2018, rozsudok, citovaná pasáž
   > „Skutočnosť, že sa zamestnanec nachádza v ochrannej dobe, môže mať právne následky len z hľadiska výpovednej doby (§ 64 ods. 2 Zákonníka práce), nie však z hľadiska prekluzívnej lehoty v zmysle § 77 Zákonníka práce. Účelom právnej úpravy ochrannej doby je chrániť zamestnanca pred nepriaznivými dopadmi určitých okolností a situácií, v ktorých sa nachádza (napríklad vtedy, keď je uznaný dočasne za práceneschopného pre ním nevyvolanú chorobu alebo úraz, keď je uvoľnený na výkon dobrovoľnej vojenskej prípravy, resp. keď je zamestnankyňa na materskej dovolenke). Účelom ochrannej doby rozhodne nie je vytvoriť zamestnancovi širší časový priestor na podanie žaloby o určenie neplatnosti skončenia pracovného pomeru.“
 
+### [§ 11 — Pojem zamestnanca a spôsobilosť fyzickej osoby byť zamestnancom](01-prva-cast-vseobecne-ustanovenia.md)
+
+- *NSS SR* [8Sfk/20/2025](judikatura/NSS-SR-8Sfk-20-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/284210d2-5ead-4d68-a816-985218452097)) — 28. 10. 2025, uznesenie, citovaná pasáž
+  > „Zákonník práce za zamestnanca považuje každú fyzickú osobu, ktorá vykonáva závislú prácu v pracovnoprávnych vzťahoch, vrátane dohôd o prácach vykonávaných mimo pracovného pomeru (§ 1 ods. 3, ods. 5 Zákonníka práce), ktoré sa podľa Zákonníka práce majú uzatvárať len výnimočne, a to na zabezpečenie potrieb zamestnávateľa (§ 223 ods. 1 Zákonníka práce). V porovnaní s pracovným pomerom, v prípade dohôd o prácach vykonávaných mimo pracovného pomeru ide o kvalitatívne odlišný pracovnoprávny vzťah, ktorý má voči pracovnému pomeru doplnkový charakter. Uzavretím dohody nevzniká pracovný pomer, zakladá sa však pracovnoprávny vzťah.“
+- *NSS SR* [6Ssk/4/2021](judikatura/NSS-SR-6Ssk-4-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/d5738a7e-b0ab-4590-ab48-b791a51229e8)) — 21. 9. 2022, rozsudok, citovaná pasáž
+  > „Najvyšší správny súd uvádza, že kľúčovou skutočnosťou, potrebnou na to, aby fyzická osoba nadobudla status zamestnanca je predovšetkým existencia (pracovno)právneho vzťahu, ktorý však vzniká najskôr uzatvorením pracovnej zmluvy alebo dohody o práci vykonávanej mimo pracovného pomeru (teda aj dohody o pracovnej činnosti podľa § 228a zákona č. 311/2001 Z. z.), ak zákon č. 311/2001 Z. z. alebo osobitný predpis neustanovuje inak. Tomu potom zodpovedá definícia zamestnanca obsiahnutá v § 11 ods. 1 zákona č. 311/2001 Z. z., podľa ktorej zamestnancom je fyzická osoba, ktorá v pracovnoprávnych vzťahoch, a ak to ustanovuje osobitný predpis, aj v obdobných pracovných vzťahoch vykonáva pre zamestnávateľa závislú prácu.“
+
 ### [§ 196 — Liberačné dôvody zamestnávateľa](08-osma-cast-nahrada-skody.md)
 
 - *NS SR* [1Cdo/203/2022](judikatura/NS-SR-1Cdo-203-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/80a5bfe8-2942-4d92-b41f-1f91e315b56d)) — 29. 11. 2023, uznesenie, citovaná pasáž
   > „Pokiaľ by nakoniec nebolo preukázané ani čiastočné zbavenie sa zodpovednosti žalovaného za pracovný úraz žalobcu v zmysle § 196 ods. 2 Zákonníka práce, uvedené by malo vyplývať aj z výrokovej časti zmenového rozsudku, napr. v podobe doplnenia výroku, že žalovaný za pracovný úraz žalobcu zodpovedá v plnom rozsahu.“
+
+### [§ 47 — Povinnosti vyplývajúce z pracovného pomeru](02a-druha-cast-pracovny-pomer-a.md)
+
+- *NS SR* [1Cdo/103/2021](judikatura/NS-SR-1Cdo-103-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/615f1b09-555d-440c-bdaf-d5b908b1cecd)) — 25. 10. 2023, rozsudok, citovaná pasáž
+  > „Dovolací súd k tomu uvádza, že prijatie odmeny zamestnancom nepredstavuje plnenie pokynu, teda oprávnenie zamestnanca odmietnuť splnenie pokynu, ktorý je v rozpore so zákonom alebo s dobrými mravmi, na túto situáciu nedopadá.“
 
 ### [§ 62 — Výpovedná doba](02b-druha-cast-pracovny-pomer-b.md)
 
@@ -303,6 +320,13 @@ Vyťažených bolo 68 judikatúrnych téz z 56 miestnych rozhodnutí.
 
 - *NSS SR* [6Ssk/55/2022](judikatura/NSS-SR-6Ssk-55-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/2063165a-e476-4213-8ee5-7d255a9cab76)) — 28. 2. 2023, rozsudok, citovaná pasáž
   > „Pre nadobudnutie statusu vedúceho zamestnanca zamestnávateľa nebolo teda nevyhnutné, aby mal oprávnenie rozhodovať o odmeňovaní podriadených zamestnancov, či povinnosť vytvárať im podmienky na zvyšovanie odbornej úrovne, podľa Zákonníka práce bolo na uvedené postačujúce, keď tomuto zamestnávateľ zveril oprávnenie riadiť minimálne jedného ďalšieho zamestnanca, ktorému dával pokyny konkretizujúce obsah pracovnej činnosti. Ustanovenie § 82 Zákonníka práce vedúcemu zamestnancovi výslovne prisudzuje právo vydávať pokyny, ktoré konkretizujú pracovné úlohy podriadeného zamestnanca, ako prostriedok bezprostredného riadenia pracovného procesu.“
+
+### [§ 240 — Podmienky činnosti zástupcov zamestnancov a ich ochrana](10a-desiata-cast-kolektivne-vztahy-a.md)
+
+- *NS SR* [2Cdo/240/2018](judikatura/NS-SR-2Cdo-240-2018.md) ([plný text](https://obcan.justice.sk/content/public/item/0ec42f6b-edf2-42b6-93e0-52faaf967fdc)) — 31. 7. 2019, uznesenie, citovaná pasáž
+  > „Najvyšší súd v tomto rozhodnutí uviedol, že § 240 ods. 9 Zákonníka práce je nepochybne hmotnoprávnym ustanovením toho predpisu súkromného práva. Ak chce zamestnávateľ v prípadnom spore o neplatnosť výpovede zvrátiť jej neplatnosť ako následok nesúhlasu zástupcu zamestnancov s výpoveďou danou zamestnancovi (ktorý je členom odborového orgánu), a teda dosiahnuť platnosť ním urobeného neplatného právneho úkonu, musí tvrdiť a preukazovať konkrétne hmotnoprávne skutočnosti, pre ktoré od neho nemožno spravodlivo požadovať, aby zamestnanca naďalej zamestnával. Pokiaľ tak neurobí, súd v konaní o neplatnosť výpovede sa z vlastnej iniciatívy nemôže zaoberať možnosťou aplikácie ustanovenia § 240 ods. 9 Zákonníka práce, pretože inak by dával zamestnávateľovi ako účastníkovi konania návod, čo by mal alebo mohol robiť, aby dosiahol žiadaný účinok.“
+- *NS SR* [2Cdo/151/2018](judikatura/NS-SR-2Cdo-151-2018.md) ([plný text](https://www.nsud.sk/data/att/e9a/639591.e646a5.pdf)) — 27. 6. 2019, uznesenie, citovaná pasáž
+  > „Dovolací súd poznamenáva, že zákon pripúšťa možnosť nahradiť nedostatok predchádzajúceho súhlasu zástupcov zamestnancov s výpoveďou alebo okamžitým skončením pracovného pomeru rozhodnutím súdu. Táto možnosť prichádza do úvahy vtedy, ak zástupcovia zamestnancov odmietli udeliť súhlas a ak sú ostatné podmienky uvedených zrušovacích prejavov splnené a súd v spore o určenie ich neplatnosti zistí, že od zamestnávateľa nemožno spravodlivo požadovať, aby zamestnanca naďalej zamestnával. V takomto prípade je výpoveď alebo okamžité skončenie pracovného pomeru platné. Dovolací súd uvádza, že § 240 ods. 9 Zákonníka práce, nestanovuje povinnosť aplikácie tohto ustanovenia len pre konkrétny dôvod výpovede, ale ustanovuje možnosť aplikácie tohto ustanovenia všeobecne na ktorýkoľvek výpovedný dôvod uvedený v § 63 ods. 1 Zákonníka práce.“
 
 ### [§ 130 — Výplata mzdy](04-stvrta-cast-mzda.md)
 
@@ -355,3 +379,15 @@ Vyťažených bolo 68 judikatúrnych téz z 56 miestnych rozhodnutí.
   > „V zmysle vyššie uvedených teoretických úvah dovolací súd rovnako ako súd odvolací dospel k záveru, že ustanovenie § 76 ods. 1 Zákonníka práce bolo a je ustanovením kogentného charakteru. Je tomu tak preto, že toto ustanovenie je bezpochyby prejavom verejného záujmu na ochrane zamestnanca v situácii, kedy prichádza o prácu nie z vlastnej viny, ale z dôvodov, ktoré nastali na strane zamestnávateľa (§ 63 ods. l písm. a/ a b/ Zákonníka práce).“
   >
   > „Citované ustanovenie zakotvuje práva zamestnanca na odstupné v minimálnom rozsahu, ktoré v zákonom stanovených prípadoch musí zamestnávateľ svojmu zamestnancovi vždy poskytnúť.“
+
+### [§ 58a](02a-druha-cast-pracovny-pomer-a.md)
+
+- *NS SR* [2Asan/1/2019](judikatura/NS-SR-2Asan-1-2019.md) ([plný text](https://obcan.justice.sk/content/public/item/76891364-d5f2-4c74-a350-aa00183e741a)) — 26. 5. 2021, rozsudok, citovaná pasáž
+  > „Kasačný súd má z dokazovania vykonaného orgánmi inšpekcie práce v administratívnom konaní za preukázané, že kasačný sťažovateľ postupoval v rozpore s § 58a ods. 2, a § 58 ods. 1, ods. 3 zákonníka práce … bez uzatvorenia dohody o dočasnom pridelení, ale pridelenie zamestnankýň založil na uzatvorenej zmluve o poskytovaní služieb podľa § 269 ods. 2 Obchodného zákonníka, i keď v skutočnosti išlo o výkon závislej práce.“
+
+### [§ 48 — Pracovný pomer na určitú dobu](02a-druha-cast-pracovny-pomer-a.md)
+
+- *NSS SR* [8Usam/1/2021](judikatura/NSS-SR-8Usam-1-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/1f55eeb4-212d-4bc0-b944-32c348ce97f5)) — 26. 1. 2022, uznesenie, citovaná pasáž
+  > „Tiež z právnej úpravy opätovného dohodnutia pracovného pomeru v ustanovení § 48 Zákonníka práce vyplýva, že opätovné uzavretie pracovného pomeru na dobu určitú je vo svojej podstate výnimkou s konkrétnymi legislatívne upravenými podmienkami, ktoré nie je možné bez ďalšieho analogicky uplatňovať aj pre iný okruh účastníkov právneho vzťahu, ako je uvedený v Zákonníku práce.“
+- *NS SR* [9Cdo/273/2020](judikatura/NS-SR-9Cdo-273-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/ea19d32d-03e3-4495-b1d6-00f7e5b99544)) — 30. 11. 2022, rozsudok, citovaná pasáž
+  > „Ustanovenie § 48 ods. 5 Zákonníka práce je potrebné vnímať ako usmernenie a poistku toho, že takéto dohody o pracovnom pomere na dobu určitú budú vždy v pracovnej zmluve riadne odôvodnené z hľadiska vecného dôvodu. Len tak je možné chápať aj z hľadiska Základných zásad (čl. 1, 2) zákaz prípadnej diskriminácie zamestnanca a zneužitia práva“

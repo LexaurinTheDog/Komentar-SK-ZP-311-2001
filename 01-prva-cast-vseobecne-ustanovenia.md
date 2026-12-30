@@ -273,6 +273,11 @@ Odsek 1 stanovuje základné pravidlo — právne úkony osôb oprávnených kon
 
 Odsek 2 rieši dôsledky prekročenia oprávnenia (excesu) pri konaní za zamestnávateľa. Zákon chráni dobromyseľnosť zamestnanca — úkon zamestnávateľa nezaväzuje len vtedy, ak zamestnanec vedel alebo musel vedieť o prekročení oprávnenia konajúcej osoby. Ak si teda zamestnanec nemohol byť vedomý toho, že konajúca osoba prekročila svoje oprávnenie, úkon zamestnávateľa zaväzuje bez ohľadu na interné obmedzenia. Rovnaký princíp platí aj pre konanie osoby, ktorá vôbec nebola oprávnená konať (ani z funkcie, ani poverením) — ide o ochranu právnej istoty v pracovnoprávnych vzťahoch a dôvery zamestnanca v riadnosť konania osôb vystupujúcich menom zamestnávateľa.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [9CdoPr/6/2025](https://obcan.justice.sk/content/public/item/15d09ccf-64db-4525-a1e6-6c20b93d2822) — 22. 10. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-9CdoPr-6-2025.md)
+  > „Právne úkony štatutárnych orgánov alebo členov štatutárnych orgánov podľa § 10 ods. 1 Zákonníka práce zamestnávateľa zaväzujú v zásade bez ohľadu na to, či pri nich bol alebo nebol dodržaný postup stanovený internými predpismi. Takéto úkony by zamestnávateľa nezaväzovali jedine v prípade, ak by zamestnanec vedel alebo musel vedieť, že štatutárny orgán alebo člen štatutárneho orgánu prekročil svoje oprávnenie (§ 10 ods. 2 Zákonníka práce).“
+
 ### § 11 — Pojem zamestnanca a spôsobilosť fyzickej osoby byť zamestnancom
 
 > **§ 11**
@@ -694,6 +699,13 @@ Ustanovenie rieši rozdiel medzi premlčaním a prekluzívnymi (prepadnými) leh
 
 Táto taxatívnosť má zásadný praktický význam — vo všetkých ostatných prípadoch, kde zákon výslovne neustanovuje prekluzívnu povahu lehoty, sa uplatňuje všeobecný režim premlčania podľa Občianskeho zákonníka (subsidiárne aplikovaného podľa § 1 ods. 4), kde je na uplatnenie zániku vymáhateľnosti potrebná námietka premlčania vznesená povinnou stranou.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Cdo/257/2018](https://obcan.justice.sk/content/public/item/fdfeb2b9-6f60-4c8c-9d6e-b6bd8092f3f8) — 23. 5. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Cdo-257-2018.md)
+  > „Ustanovenie § 36 Zákonníka práce, ktoré zaraďuje lehotu uvedenú v § 77 Zákonníka práce k prekluzívnym lehotám, obsahuje taxatívny výpočet tých právnych vzťahov, pri ktorých zákonodarca zreteľne dáva prednosť záujmu na stabilite vzťahov zamestnanca a zamestnávateľa pred neistotou, s ktorou je spojené spochybnenie podmienok zániku týchto vzťahov. Ak sa právo uplatnilo po uplynutí ustanovenej lehoty, súd prihliadne (musí prihliadnuť) na zánik práva, aj keď to účastník konania nenamietne.“
+- *NS SR* [3Cdo/29/2017](https://obcan.justice.sk/content/public/item/1802b0a9-02d2-4c6a-bdd0-6dc2adeaa12c) — 22. 3. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Cdo-29-2017.md)
+  > „Základným účelom inštitútu preklúzie je pôsobiť na subjekty právnych vzťahov, aby v primeraných lehotách uplatňovali svoje práva (nároky) a zároveň aj zabrániť tomu, aby ani jedna strana týchto vzťahov nebola vystavená právnej neistote po časovo neprimeranú dobu. Preklúzia znamená zánik práva neuplatnením v zákonom stanovenom čase, ktorý nastáva len v zákonom stanovených prípadoch.“
+
 ### § 37 — Počítanie času
 
 > **§ 37**
@@ -756,6 +768,11 @@ Nasledujúce ustanovenia (§ 39 a § 40) tvoria záverečný výkladový oddiel 
 Ustanovenie podáva legálnu (širokú) definíciu pojmu „predpisy na zaistenie bezpečnosti a ochrany zdravia pri práci", ktorý sa používa v ďalších častiach Zákonníka práce (najmä v časti upravujúcej BOZP) a je relevantný napríklad pri posudzovaní porušenia pracovnej disciplíny alebo zavinenia pri pracovnom úraze. Odsek 1 zaraďuje pod tento pojem široké spektrum verejnoprávnych aj technických noriem — od predpisov na ochranu života a zdravia cez hygienické, protiepidemické, technické, dopravné a požiarne predpisy až po predpisy o manipulácii s nebezpečnými látkami, pokiaľ upravujú otázky ochrany života a zdravia.
 
 Odsek 2 rozširuje tento pojem aj o interné pravidlá BOZP vydávané samotným zamestnávateľom, avšak len po dohode so zástupcami zamestnancov — čo je ďalším prejavom participačného princípu v otázkach bezpečnosti práce. Ak sa dohoda nedosiahne v pätnásťdňovej lehote od predloženia návrhu, spor rieši príslušný inšpektorát práce, čím zákon zabezpečuje, že otázky BOZP nezostanú neupravené len pre nedosiahnutie zhody medzi stranami.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/132/2022](https://obcan.justice.sk/content/public/item/1fa6cf27-72af-4de5-a6be-a0b20df610cc) — 30. 8. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-132-2022.md)
+  > „Kasačný súd na tomto mieste uvádza, že bezpečnosť a ochrana zdravia pri práci je natoľko dôležitá, že nemôže byť ponechaná svojvôli jednotlivých zamestnávateľov, ale existujú právne predpisy, vrátane technických noriem, ktoré túto problematiku podrobne upravujú, čo vyplýva aj z ustanovenia § 39 ods. 1 Zákonníka práce.“
 
 ### § 40 — Výklad niektorých pojmov
 

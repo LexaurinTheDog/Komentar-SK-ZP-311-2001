@@ -49,6 +49,13 @@ Druhá veta odseku 1 dopĺňa dynamický rozmer povinnosti: zamestnávateľ mus�
 
 Odsek 2 predstavuje odkazovacie ustanovenie na osobitný zákon, ktorý podrobne upravuje konkrétny obsah povinností zamestnávateľa v oblasti bezpečnosti a ochrany zdravia pri práci (najmä technické, organizačné a procesné požiadavky). Zákonník práce tak stanovuje iba základný rámec a princípy, zatiaľ čo podrobná úprava je zverená osobitnému predpisu.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Asan/3/2019](https://www.nsud.sk/data/att/fbe/518412.c51561.pdf) — 14. 11. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Asan-3-2019.md)
+  > „V súlade s filozofiou MOP a EÚ vyjadrenou napr. v čl. 5 ods. 1 Smernice 89/391 povinnosti a iné požiadavky pri zaisťovaní BOZP musí vo všetkých stránkach vykonávať zamestnávateľ. Základná povinnosť zamestnávateľa je ustanovená v § 147 ods. 1 Zákonníka práce.“
+  >
+  > „Zamestnávateľovi vyplývajú nad rámec § 147 ods. 2 Zákonníka práce právne povinnosti vo sfére ochrany práce z viacerých právnych prameňov. Ide napríklad o zákon č. 124/2006 Z.z. o bezpečnosti a ochrane zdravia pri práci v znení neskorších predpisov v spojení s Nariadením vlády č. 395/2006 Z.z. o minimálnych požiadavkách na osobné ochranné pracovné prostriedky.“
+
 ### § 148 — Práva a povinnosti zamestnancov
 
 > **§ 148**

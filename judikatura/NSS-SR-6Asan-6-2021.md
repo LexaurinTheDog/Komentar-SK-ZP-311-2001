@@ -16,6 +16,11 @@
 
 > „Pokiaľ má zamestnávateľ záujem overiť si, či uchádzač o zamestnanie nielenže má schopnosti a zručnosti potrebné pre výkon určitej práce, ale zároveň si chce overiť, či ich aj reálne vie efektívne v práci využívať (čo sa javí aj ako prípad sťažovateľky), môže si dohodnúť v pracovnej zmluve skúšobnú dobu (§ 45 ods. 1 Zákonníka práce) a počas jej trvania bez udania dôvodu, ale aj z akéhokoľvek dôvodu pracovný vzťah so zamestnancom ukončiť (§ 72 ods. 1 a 2 Zákonníka práce).“
 
+**K § 41 — Predzmluvné vzťahy:**
+
+> „Situáciu popisovanú sťažovateľkou nemožno ani podľa kasačného súdu poňať ako predzmluvný vzťah podľa § 41 ods. 1 Zákonníka práce. Tento vzťah má totiž charakter … poskytovania pre zamestnanca podstatných informácií týkajúcich sa pracovnoprávneho vzťahu, nie však skúšobného výkonu práce zamestnanca, ako sa mylne domnieva sťažovateľka.“
+
 ## Citované v komentári
 
 - § 45 — Skúšobná doba — [02a-druha-cast-pracovny-pomer-a.md](../02a-druha-cast-pracovny-pomer-a.md)
+- § 41 — Predzmluvné vzťahy — [02a-druha-cast-pracovny-pomer-a.md](../02a-druha-cast-pracovny-pomer-a.md)

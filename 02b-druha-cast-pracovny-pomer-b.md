@@ -445,6 +445,12 @@ Osobitné ustanovenia rozširujú pôsobnosť úpravy aj na situácie s cezhrani
 
 ---
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Cdo/60/2019](https://www.nsud.sk/data/att/ed7/512526.7fafe1.pdf) — 27. 5. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Cdo-60-2019.md)
+  > „Právna úprava hromadného prepúšťania vychádza zo základných požiadaviek potreby harmonizácie právneho poriadku Slovenskej republiky s právom Európskej únie, konkrétne zo smernice č. 75/129/EHS a jej novely a zo smernice č. 92/56/EHS. Základným účelom zakotvenia hromadného prepúšťania zamestnancov v Zákonníku práce a v zákone o zamestnanosti nie je len nevyhnutnosť, aby pracovnoprávna úprava odrážala už existujúce spoločenské vzťahy v praxi, ale najmä aby zabezpečila minimálnu ochranu zamestnancov pri uplatnení hromadného prepúšťania zamestnancov zo strany zamestnávateľov v súlade s právom Európskej únie.“
+  *Poznámka:* Uvedené smernice boli kodifikované smernicou Rady 98/59/ES o aproximácii právnych predpisov členských štátov týkajúcich sa hromadného prepúšťania.
+
 ### § 74 — Účasť zástupcov zamestnancov pri skončení pracovného pomeru
 
 > **§ 74**

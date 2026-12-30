@@ -46,6 +46,13 @@ Odsek 10 je transparentnostným pravidlom viazaným na zverejnenú ponuku zamest
 
 ---
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Asan/6/2021](https://obcan.justice.sk/content/public/item/17ae4be6-5d33-421a-b4eb-d9370f120a2b) — 28. 2. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Asan-6-2021.md)
+  > „Situáciu popisovanú sťažovateľkou nemožno ani podľa kasačného súdu poňať ako predzmluvný vzťah podľa § 41 ods. 1 Zákonníka práce. Tento vzťah má totiž charakter … poskytovania pre zamestnanca podstatných informácií týkajúcich sa pracovnoprávneho vzťahu, nie však skúšobného výkonu práce zamestnanca, ako sa mylne domnieva sťažovateľka.“
+- *NS SR* [7Cdo/359/2021](https://obcan.justice.sk/content/public/item/67c99b12-fbb0-4b7c-ada1-1c878c5c7abc) — 31. 10. 2023, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Cdo-359-2021.md)
+  > „Tým, že bol žalobca vylúčený z cirkvi s následným zánikom členstva v cirkvi, prestal spĺňať predpoklad pre uzavretie pracovnej zmluvy na výkon prace kazateľa - duchovenského pracovníka, a pokiaľ by s ním žalovaný nemohol za tohto stavu uzavrieť pracovnú zmluvu na výkon práce kazateľa … § 41 ods. 2 Zákonníka práce … nemohol mu ani prideľovať prácu podľa pracovnej zmluvy, na výkon ktorej stratil predpoklady vyžadované vnútornými predpismi žalovaného.“
+
 ### § 42 — Pracovná zmluva
 
 > **§ 42**

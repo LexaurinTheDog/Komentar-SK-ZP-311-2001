@@ -1,6 +1,6 @@
 # Judikatúra citovaná v komentári (ZP-311-2001)
 
-Tento priečinok obsahuje rozhodnutia citované v komentári — 56 rozhodnutí, 68 citácií pri 50 z 293 komentovaných ustanovení.
+Tento priečinok obsahuje rozhodnutia citované v komentári — 62 rozhodnutí, 76 citácií pri 56 z 293 komentovaných ustanovení.
 
 **Metóda:** Judikatúra pochádza výhradne z miestnych zdrojov (lokálne kópie rozhodnutí Najvyššieho súdu SR a Najvyššieho správneho súdu SR). Citované sú doslovné pasáže z odôvodnenia; pri rozhodnutiach so zverejnenou právnou vetou je uvedená aj tá. Pri každom rozhodnutí je odkaz na znenie predpisu účinné ku dňu rozhodnutia — staršie rozhodnutia mohli vychádzať z odlišného znenia. Platí zásada: radšej neuviesť nič, než uviesť nepriliehavé alebo neisté — ustanovenia bez vhodnej judikatúry v miestnych zdrojoch preto žiadnu citáciu nemajú.
 
@@ -18,21 +18,25 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 56 rozhodnutí,
 | NS SR | [2Cdo/240/2018](NS-SR-2Cdo-240-2018.md) | 31. 7. 2019 | uznesenie | § 240 | [NS-SR-2Cdo-240-2018.md](NS-SR-2Cdo-240-2018.md) |
 | NS SR | [2CdoPr/13/2025](NS-SR-2CdoPr-13-2025.md) | 27. 5. 2026 | rozsudok | § 77 | [NS-SR-2CdoPr-13-2025.md](NS-SR-2CdoPr-13-2025.md) |
 | NS SR | [3Asan/3/2018](NS-SR-3Asan-3-2018.md) | 24. 10. 2018 | rozsudok | § 99 | [NS-SR-3Asan-3-2018.md](NS-SR-3Asan-3-2018.md) |
-| NS SR | [3Cdo/29/2017](NS-SR-3Cdo-29-2017.md) | 22. 3. 2018 | rozsudok | § 64 | [NS-SR-3Cdo-29-2017.md](NS-SR-3Cdo-29-2017.md) |
+| NS SR | [3Cdo/257/2018](NS-SR-3Cdo-257-2018.md) | 23. 5. 2019 | uznesenie | § 36 | [NS-SR-3Cdo-257-2018.md](NS-SR-3Cdo-257-2018.md) |
+| NS SR | [3Cdo/29/2017](NS-SR-3Cdo-29-2017.md) | 22. 3. 2018 | rozsudok | § 64; § 36 | [NS-SR-3Cdo-29-2017.md](NS-SR-3Cdo-29-2017.md) |
 | NS SR | [3CdoPr/1/2024](NS-SR-3CdoPr-1-2024.md) | 9. 10. 2024 | uznesenie | § 142 | [NS-SR-3CdoPr-1-2024.md](NS-SR-3CdoPr-1-2024.md) |
 | NS SR | [3CdoPr/9/2024](NS-SR-3CdoPr-9-2024.md) | 29. 1. 2025 | uznesenie | § 77; § 38 | [NS-SR-3CdoPr-9-2024.md](NS-SR-3CdoPr-9-2024.md) |
 | NS SR | [3Sžfk/23/2019](NS-SR-3Sžfk-23-2019.md) | 15. 10. 2020 | rozsudok | § 58 | [NS-SR-3Sžfk-23-2019.md](NS-SR-3Sžfk-23-2019.md) |
 | NS SR | [3Sžo/26/2015](NS-SR-3Sžo-26-2015.md) | 28. 9. 2016 | rozsudok | § 228a | [NS-SR-3Sžo-26-2015.md](NS-SR-3Sžo-26-2015.md) |
+| NS SR | [4Cdo/60/2019](NS-SR-4Cdo-60-2019.md) | 27. 5. 2020 | rozsudok | § 73 | [NS-SR-4Cdo-60-2019.md](NS-SR-4Cdo-60-2019.md) |
 | NS SR | [4CdoPr/13/2023](NS-SR-4CdoPr-13-2023.md) | 30. 10. 2024 | uznesenie | § 15 | [NS-SR-4CdoPr-13-2023.md](NS-SR-4CdoPr-13-2023.md) |
 | NS SR | [4CdoPr/3/2025](NS-SR-4CdoPr-3-2025.md) | 25. 2. 2026 | rozsudok | § 79; § 134 | [NS-SR-4CdoPr-3-2025.md](NS-SR-4CdoPr-3-2025.md) |
 | NS SR | [5Cdo/10/2019](NS-SR-5Cdo-10-2019.md) | 25. 2. 2021 | uznesenie | § 5 | [NS-SR-5Cdo-10-2019.md](NS-SR-5Cdo-10-2019.md) |
 | NS SR | [5Cdo/377/2014](NS-SR-5Cdo-377-2014.md) | 29. 11. 2016 | rozsudok | § 222; § 76 | [NS-SR-5Cdo-377-2014.md](NS-SR-5Cdo-377-2014.md) |
+| NS SR | [6Asan/3/2019](NS-SR-6Asan-3-2019.md) | 14. 11. 2019 | rozsudok | § 147 | [NS-SR-6Asan-3-2019.md](NS-SR-6Asan-3-2019.md) |
 | NS SR | [6Cdo/121/2018](NS-SR-6Cdo-121-2018.md) | 29. 4. 2020 | rozsudok | § 13 | [NS-SR-6Cdo-121-2018.md](NS-SR-6Cdo-121-2018.md) |
 | NS SR | [6Cdo/138/2016](NS-SR-6Cdo-138-2016.md) | 24. 8. 2017 | rozsudok | § 179; § 187 | [NS-SR-6Cdo-138-2016.md](NS-SR-6Cdo-138-2016.md) |
 | NS SR | [6Cdo/449/2013](NS-SR-6Cdo-449-2013-6106215956-1.md) | 29. 9. 2015 | rozsudok | § 13 | [NS-SR-6Cdo-449-2013-6106215956-1.md](NS-SR-6Cdo-449-2013-6106215956-1.md) |
 | NS SR | [6CdoPr/11/2023](NS-SR-6CdoPr-11-2023.md) | 15. 8. 2024 | uznesenie | § 45 | [NS-SR-6CdoPr-11-2023.md](NS-SR-6CdoPr-11-2023.md) |
 | NS SR | [7Cdo/1033/2015](NS-SR-7Cdo-1033-2015.md) | 27. 4. 2017 | rozsudok | § 70 | [NS-SR-7Cdo-1033-2015.md](NS-SR-7Cdo-1033-2015.md) |
 | NS SR | [7Cdo/271/2022](NS-SR-7Cdo-271-2022.md) | 28. 6. 2023 | rozsudok | § 74; § 237 | [NS-SR-7Cdo-271-2022.md](NS-SR-7Cdo-271-2022.md) |
+| NS SR | [7Cdo/359/2021](NS-SR-7Cdo-359-2021.md) | 31. 10. 2023 | rozsudok | § 41 | [NS-SR-7Cdo-359-2021.md](NS-SR-7Cdo-359-2021.md) |
 | NS SR | [8Cdo/206/2019](NS-SR-8Cdo-206-2019.md) | 22. 7. 2020 | rozsudok | § 182; § 178 | [NS-SR-8Cdo-206-2019.md](NS-SR-8Cdo-206-2019.md) |
 | NS SR | [8Cdo/4/2017](NS-SR-8Cdo-4-2017.md) | 27. 9. 2018 | rozsudok | § 62 | [NS-SR-8Cdo-4-2017.md](NS-SR-8Cdo-4-2017.md) |
 | NS SR | [8CdoPr/1/2026](NS-SR-8CdoPr-1-2026.md) | 26. 5. 2026 | uznesenie | § 79 | [NS-SR-8CdoPr-1-2026.md](NS-SR-8CdoPr-1-2026.md) |
@@ -41,6 +45,7 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 56 rozhodnutí,
 | NS SR | [9Cdo/273/2020](NS-SR-9Cdo-273-2020.md) | 30. 11. 2022 | rozsudok | § 48 | [NS-SR-9Cdo-273-2020.md](NS-SR-9Cdo-273-2020.md) |
 | NS SR | [9CdoPr/4/2024](NS-SR-9CdoPr-4-2024.md) | 26. 11. 2024 | rozsudok | § 46 | [NS-SR-9CdoPr-4-2024.md](NS-SR-9CdoPr-4-2024.md) |
 | NS SR | [9CdoPr/4/2025](NS-SR-9CdoPr-4-2025.md) | 20. 8. 2025 | uznesenie | § 17 | [NS-SR-9CdoPr-4-2025.md](NS-SR-9CdoPr-4-2025.md) |
+| NS SR | [9CdoPr/6/2025](NS-SR-9CdoPr-6-2025.md) | 22. 10. 2025 | uznesenie | § 10 | [NS-SR-9CdoPr-6-2025.md](NS-SR-9CdoPr-6-2025.md) |
 | NS SR | [9CdoPr/8/2025](NS-SR-9CdoPr-8-2025.md) | 19. 11. 2025 | rozsudok | § 43 | [NS-SR-9CdoPr-8-2025.md](NS-SR-9CdoPr-8-2025.md) |
 | NS SR | [9CdoPr/9/2025](NS-SR-9CdoPr-9-2025.md) | 25. 2. 2026 | rozsudok | § 222 | [NS-SR-9CdoPr-9-2025.md](NS-SR-9CdoPr-9-2025.md) |
 | NSS SR | [19SVs/3/2024](NSS-SR-19SVs-3-2024.md) | 9. 12. 2024 | rozsudok | § 195; § 14 | [NSS-SR-19SVs-3-2024.md](NSS-SR-19SVs-3-2024.md) |
@@ -48,7 +53,8 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 56 rozhodnutí,
 | NSS SR | [3Stk/5/2021](NSS-SR-3Stk-5-2021.md) | 29. 3. 2023 | rozsudok | § 226 | [NSS-SR-3Stk-5-2021.md](NSS-SR-3Stk-5-2021.md) |
 | NSS SR | [3Stk/6/2022](NSS-SR-3Stk-6-2022.md) | 23. 11. 2023 | rozsudok | § 42 | [NSS-SR-3Stk-6-2022.md](NSS-SR-3Stk-6-2022.md) |
 | NSS SR | [5Stk/8/2022](NSS-SR-5Stk-8-2022.md) | 27. 10. 2023 | rozsudok | § 85 | [NSS-SR-5Stk-8-2022.md](NSS-SR-5Stk-8-2022.md) |
-| NSS SR | [6Asan/6/2021](NSS-SR-6Asan-6-2021.md) | 28. 2. 2023 | rozsudok | § 45 | [NSS-SR-6Asan-6-2021.md](NSS-SR-6Asan-6-2021.md) |
+| NSS SR | [6Asan/6/2021](NSS-SR-6Asan-6-2021.md) | 28. 2. 2023 | rozsudok | § 45; § 41 | [NSS-SR-6Asan-6-2021.md](NSS-SR-6Asan-6-2021.md) |
+| NSS SR | [6Ssk/132/2022](NSS-SR-6Ssk-132-2022.md) | 30. 8. 2023 | rozsudok | § 39 | [NSS-SR-6Ssk-132-2022.md](NSS-SR-6Ssk-132-2022.md) |
 | NSS SR | [6Ssk/4/2021](NSS-SR-6Ssk-4-2021.md) | 21. 9. 2022 | rozsudok | § 11 | [NSS-SR-6Ssk-4-2021.md](NSS-SR-6Ssk-4-2021.md) |
 | NSS SR | [6Ssk/52/2024](NSS-SR-6Ssk-52-2024.md) | 12. 12. 2024 | rozsudok | § 120 | [NSS-SR-6Ssk-52-2024.md](NSS-SR-6Ssk-52-2024.md) |
 | NSS SR | [6Ssk/55/2022](NSS-SR-6Ssk-55-2022.md) | 28. 2. 2023 | rozsudok | § 9; § 82 | [NSS-SR-6Ssk-55-2022.md](NSS-SR-6Ssk-55-2022.md) |
@@ -73,6 +79,6 @@ Výber citácií z odôvodnení. Číslo strany odkazuje na PDF súdu. Použite�
 | [§ 63](../02b-druha-cast-pracovny-pomer-b.md#jud-sk-127660) | [4Cdo/224/2019](NS-SR-4Cdo-224-2019.md) | 2020-01-29 | [PDF, s. 5](https://www.nsud.sk/data/att/d9b/516367.79d14f.pdf#page=5) |
 | [§ 63](../02b-druha-cast-pracovny-pomer-b.md#jud-sk-142926) | [3Cdo/211/2016](NS-SR-3Cdo-211-2016.md) | 2017-10-26 | [PDF, s. 4](https://www.nsud.sk/data/att/b5a/563028.38c472.pdf#page=4) |
 
-**Ustanovenia bez judikatúry z miestnych zdrojov (95):** § 5a, § 21, § 22, § 38a, § 44a, § 47a, § 49a, § 49b, § 53, § 54, § 54a, § 54c, § 58b, § 59, § 67, § 68, § 69, § 76a, § 81, § 96a, § 96b, § 100, § 104, § 104a, § 105, § 106, § 107, § 112, § 119, § 124, § 130a, § 133, § 135, § 138a, § 138b, § 141, § 141a, § 142a, § 144, § 149, § 152b, § 152c, § 162, § 171, § 172, § 173, § 174, § 175, § 183, § 184, § 186, § 191, § 192, § 193, § 194, § 220, § 223a, § 229, § 230a, § 230b, § 241, § 241a, § 243a, § 245, § 245a, § 246, § 247, § 248, § 249, § 249a, § 250, § 250a, § 250ba, § 251, § 252b, § 252c, § 252d, § 252e, § 252f, § 252g, § 252h, § 252j, § 252k, § 252l, § 252m, § 252n, § 252p, § 252q, § 252r, § 252s, § 252t, § 253, § 254, § 254a, § 255
+**Ustanovenia bez judikatúry z miestnych zdrojov (103):** § 3, § 5a, § 7, § 21, § 22, § 38a, § 44a, § 47a, § 49a, § 49b, § 53, § 54, § 54a, § 54c, § 58b, § 59, § 68, § 69, § 75, § 76a, § 81, § 96a, § 96b, § 100, § 104, § 104a, § 105, § 106, § 107, § 112, § 116, § 119, § 124, § 130a, § 133, § 135, § 138a, § 138b, § 141, § 141a, § 142a, § 144, § 149, § 152b, § 152c, § 162, § 171, § 172, § 173, § 174, § 175, § 181, § 183, § 184, § 185, § 186, § 189, § 191, § 192, § 193, § 194, § 197, § 220, § 221, § 223a, § 229, § 230a, § 230b, § 241, § 241a, § 243a, § 245, § 245a, § 246, § 247, § 248, § 249, § 249a, § 250, § 250a, § 250ba, § 251, § 252b, § 252c, § 252d, § 252e, § 252f, § 252g, § 252h, § 252j, § 252k, § 252l, § 252m, § 252n, § 252p, § 252q, § 252r, § 252s, § 252t, § 253, § 254, § 254a, § 255
 
-Ďalších 144 ustanovení s kandidátmi v miestnom indexe bude preskúmaných v ďalšom kole.
+Ďalších 132 ustanovení s kandidátmi v miestnom indexe bude preskúmaných v ďalšom kole.
