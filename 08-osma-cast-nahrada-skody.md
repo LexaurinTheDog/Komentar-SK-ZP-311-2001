@@ -42,7 +42,7 @@ Napokon zamestnanec má aj samostatnú oznamovaciu povinnosť voči vedúcemu za
 
 - *NS SR* [1Cdo/103/2021](https://obcan.justice.sk/content/public/item/615f1b09-555d-440c-bdaf-d5b908b1cecd) — 25. 10. 2023, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Cdo-103-2021.md)
   > „Vo vzťahu k povinnosti zamestnanca upozorniť svojho nadriadeného na vznik škody alebo bezdôvodného obohatenia je potrebné konštatovať, že ak nebola preukázaná vedomosť žalobcu o nesprávnosti priznania odmeny, teda o možnom bezdôvodnom obohatení na jeho strane (a ani nebolo preukázané samotné bezdôvodné obohatenie), nemožno od neho ani požadovať, aby upozornil na prípadný vznik škody alebo bezdôvodného obohatenia.“
-- *NS SR* [8Cdo/206/2019](https://www.nsud.sk/data/att/ccc/510643.172a59.pdf) — 22. 7. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Cdo-206-2019.md)
+- *NS SR* [8Cdo/206/2019](https://www.nsud.sk/data/att/ccc/510643.172a59.pdf) — 22. 7. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8Cdo-206-2019.md)
   > „V prípade stretu zodpovedností neznámeho páchateľa za protiprávny zásah do majetkových práv zamestnávateľa a zodpovednosti zamestnanca za schodok na zverených hodnotách treba skúmať najmä to, či zamestnanec konanie páchateľa neumožnil (neuľahčil) porušením svojej pracovnej povinnosti napr. tým, že zverené hodnoty riadne nezabezpečil, či sa o ne riadne nestaral. Zamestnanec sa nemôže zbaviť zodpovednosti, ak nesplnením svojich povinností riadne hospodáriť s jemu zverenými prostriedkami a počínať si tak, aby nedochádzalo k poškodeniu majetku zamestnávateľa alebo k jeho zničeniu (§ 178 ods. 1 Zákonníka práce) vznik schodku umožnil.“
 
 ### § 179 — Všeobecná zodpovednosť zamestnanca za škodu
@@ -61,7 +61,7 @@ Odsek 2 rozširuje zodpovednosť zamestnanca aj na škodu spôsobenú úmyselný
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [6Cdo/138/2016](https://www.nsud.sk/data/att/cdd/567896.590f80.pdf) — 24. 8. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Cdo-138-2016.md)
+- *NS SR* [6Cdo/138/2016](https://www.nsud.sk/data/att/cdd/567896.590f80.pdf) — 24. 8. 2017, uznesenie · [karta rozhodnutia](judikatura/NS-SR-6Cdo-138-2016.md)
   > „Pri určení rozsahu náhrady škody, sú súdy vždy povinné, vzhľadom na okolnosti každej konkrétnej veci, prihliadnuť tiež na to, či škoda nebola spôsobená aj porušením povinností zamestnávateľa. Z ustanovenia § 187 ods. 1 Zákonníka práce totiž vyplýva, že ak škodu spôsobil porušením povinností aj zamestnávateľ, zamestnanec uhradí pomernú časť škody podľa miery svojho zavinenia.“
 - *NS SR* [1Cdo/103/2021](https://obcan.justice.sk/content/public/item/615f1b09-555d-440c-bdaf-d5b908b1cecd) — 25. 10. 2023, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Cdo-103-2021.md)
   > „A napokon, prijatie odmeny od zamestnávateľa (hoci by išlo o odmenu nad rámec vopred dohodnutej výšky) nemožno v žiadnom prípade považovať za porušenie povinnosti zamestnanca pri plnení pracovných úloh alebo v priamej súvislosti s ním.“
@@ -116,7 +116,7 @@ Na rozdiel od všeobecnej zodpovednosti podľa § 179, kde zavinenie preukazuje 
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [8Cdo/206/2019](https://www.nsud.sk/data/att/ccc/510643.172a59.pdf) — 22. 7. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Cdo-206-2019.md)
+- *NS SR* [8Cdo/206/2019](https://www.nsud.sk/data/att/ccc/510643.172a59.pdf) — 22. 7. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8Cdo-206-2019.md)
   > „Ak sa má zamestnanec zbaviť zodpovednosti za schodok na zverených hodnotách, je povinný preukázať jednak existenciu skutočností, nasvedčujúcich k tomu, že schodok mohol vzniknúť celkom alebo sčasti bez jeho zavinenia, ako aj príčinnú súvislosť medzi týmito skutočnosťami a vznikom schodku. Jedným z dôvodov, pre ktorý sa zamestnanec môže zbaviť zodpovednosti za schodok je aj skutočnosť, že mu zamestnávateľ nevytvoril vhodné pracovné podmienky na hospodárenie so zverenými hodnotami; v takýchto prípadoch zodpovednosť za vzniknutú škodu alebo jej časť nesie zamestnávateľ.“
   >
   > „Zamestnanec sa nemôže zbaviť zodpovednosti, ak nesplnením svojich povinností riadne hospodáriť s jemu zverenými prostriedkami a počínať si tak, aby nedochádzalo k poškodeniu majetku zamestnávateľa alebo k jeho zničeniu (§ 178 ods. 1 Zákonníka práce) vznik schodku umožnil. Ak je nedbanlivostné porušenie povinnosti hmotne zodpovedným zamestnancom takého rozsahu, že bez neho by k vzniku schodku úmyselným konaním tretej osoby vôbec nemohlo dôjsť, neprichádza do úvahy ani čiastočné zbavenie sa zodpovednosti podľa § 182 ods. 3 Zákonníka práce.“
@@ -340,6 +340,8 @@ Kľúčovým princípom je odsek 6 — zodpovednosť zamestnávateľa je objekt�
   >
   > „Samozrejme, definície v § 8 tohto zákona a v § 195 Zákonníka práce sú si vecne podobné, pretože charakteristiku pracovného úrazu viažu na podobné znaky (náhle poškodenie zdravia vonkajšími vplyvmi pri plnení určitých úloh alebo v priamej súvislosti s nimi); toto prekrývanie nemusí však byť vždy úplne presné“
 
+  **Povaha úrazu a zbavenie zodpovednosti (body 21, 27 až 28 a 31 až 32).** Veľký senát odlíšil posúdenie povahy úrazu od otázky, či sa zamestnávateľ účinne zbavil zodpovednosti. Samotné odmietnutie zodpovednosti zamestnávateľom nepreukazuje splnenie podmienok liberácie. Súd zrušil obidve správne rozhodnutia a vec vrátil Sociálnej poisťovni, aby sama vyhodnotila dôkazy a podľa potreby ich doplnila.
+
 ### § 196 — Liberačné dôvody zamestnávateľa
 
 > **§ 196**
@@ -402,7 +404,9 @@ Odsek 2 ukladá zamestnávateľovi povinnosť prerokovať rozsah svojej zodpoved
 **Judikatúra (z miestnych zdrojov):**
 
 - *NSS SR* [7Sžsk/26/2021](https://obcan.justice.sk/content/public/item/9b2f3022-a9ac-42e2-b1b9-1e5a9563100e) — 27. 4. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Sžsk-26-2021.md)
-  > „K zásadnej zmene došlo prijatím zákona č. 461/2003 Z.z., ktorý nadobudol účinnosť dňa 01. januára 2004, ktorý vo svojej podstate zasiahol aj do právomoci súdu v týchto veciach. Týmto zákonom … bolo (okrem iného) zrušené ustanovenie § 198 ods. 1 písm. a/ až c/ Zákonníka práce a tiež jeho ustanovenia § 199 až 213, takže jediným nárokom upraveným v Zákonníku práce z titulu pracovného úrazu alebo choroby z povolania zostala len vecná škoda“
+  > „K zásadnej zmene došlo prijatím zákona č. 461/2003 Z.z., ktorý nadobudol účinnosť dňa 01. januára 2004, ktorý vo svojej podstate zasiahol aj do právomoci súdu v týchto veciach. Týmto zákonom [bod 27 ustanovenia § 294 zákona č. 461/2003 Z.z. (Zrušovacie ustanovenia)] bolo (okrem iného) zrušené ustanovenie § 198 ods. 1 písm. a/ až c/ Zákonníka práce a tiež jeho ustanovenia § 199 až 213, takže jediným nárokom upraveným v Zákonníku práce z titulu pracovného úrazu alebo choroby z povolania zostala len vecná škoda a ostatné nároky sú upravené v zákone č. 461/2003 Z.z., pričom nároku za stratu na zárobku alebo za stratu na dôchodku zodpovedajú nároky na úrazový príplatok (§ 85 a nasl. zákona č. 461/2003 Z.z.), respektíve nárok na úrazovú rentu (§ 88 a nasl. zákona č. 461/2003 Z.z.).“
+
+  **Rozsah náhrady a rozhodovanie o dávke (body 40 a 43 až 47).** Súd vysvetlil presun časti nárokov do systému sociálneho poistenia. V konaní o bolestnom sa otázka povahy úrazu otvorila po tom, čo sa civilné konanie o jeho určení skončilo čiastočným späťvzatím žaloby. Správne orgány ju posúdili samostatne aj na základe znaleckého posudku. Kasačnú sťažnosť súd zamietol. Na túto vec nadviazal veľký senát v [19SVs/3/2024](judikatura/NSS-SR-19SVs-3-2024.md), body 14 a 21. Odlíšil posúdenie úrazu podľa § 195 Zákonníka práce od posúdenia na účely úrazovej dávky podľa § 8 zákona o sociálnom poistení.
 
 ### § 215 — Zodpovednosť za škodu pri výkone verejnej funkcie
 
@@ -516,7 +520,7 @@ Odsek 6 napokon upravuje osobitný a v praxi frekventovaný prípad — vráteni
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [5Cdo/377/2014](https://www.nsud.sk/data/att/a82/653017.a1d541.pdf) — 29. 11. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Cdo-377-2014.md)
+- *NS SR* [5Cdo/377/2014](https://www.nsud.sk/data/att/a82/653017.a1d541.pdf) — 29. 11. 2016, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Cdo-377-2014.md)
   > „Vzdelanie žalovanej síce môže mať vplyv na posúdenie toho, čo sa v jej prípade bude považovať za obvyklú mieru opatrnosti (ostražitosti či starostlivosti), avšak pre záver o jej dobromyseľnosti nepostačuje len samotné konštatovanie o nedostatočnej úrovni právnického vzdelania, keď to, či žalovaná mohla za daných okolností rozpoznať, že na odstupné v dohodnutej výške nemá nárok, treba usudzovať aj z okolností, ktoré uzatváraniu dohody predchádzali a ktoré môžu objektívne dokazovať, či žalovaná mohla alebo nemohla vedieť, že odstupné v dohodnutej výške jej skutočne (ne)patrí. Dôkazné bremeno v tomto prípade zaťažuje žalobkyňu, ktorej právo na vrátenie neprávom vyplatených súm môže vzniknúť len za predpokladu nedobromyseľnosti zamestnanca (§ 222 ods. 6 Zákonníka práce).“
   *Poznámka:* Žalobkyňou je zamestnávateľ, žalovanou zamestnankyňa, ktorej bolo vyplatené odstupné vo vyššej než zákonnej sume.
 - *NS SR* [9CdoPr/9/2025](https://obcan.justice.sk/content/public/item/603140ee-00ed-4d38-b313-f676c3a5039e) — 25. 2. 2026, rozsudok · [karta rozhodnutia](judikatura/NS-SR-9CdoPr-9-2025.md)

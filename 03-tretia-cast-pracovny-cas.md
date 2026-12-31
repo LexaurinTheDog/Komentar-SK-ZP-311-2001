@@ -503,6 +503,10 @@ Pri dočasnom pridelení zamestnanca k inému zamestnávateľovi (podľa úpravy
 - *NS SR* [3Asan/3/2018](https://obcan.justice.sk/content/public/item/f4385c93-d8e1-4285-9942-06a9f24f8716) — 24. 10. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Asan-3-2018.md)
   > „Tak ako bolo uvedené vyššie (bod 20) z ustanovenia § 99 Zákonníka práce vyplýva pre zamestnávateľa povinnosť evidovať osobitne pracovný čas, prácu nadčas, nočnú prácu atď. a nie dochádzku do zamestnania. Z výplatného lístku daného zamestnanca nie je možné zistiť, či pracovný čas, ktorý je v ňom, dotknutý zamestnanec skutočne odpracoval, prípadne, či neodpracoval viac hodín, ako je tam uvedených. Výplatný lístok zamestnanca nepredstavuje evidenciu jeho pracovného času, práce nadčas prípadne nočnej práce.“
 
+**Spoločná evidencia dvoch zamestnávateľov.** V bode 60 súd zdôraznil povinnosť každého zamestnávateľa samostatne evidovať pracovný čas každého svojho zamestnanca. Odkaz na potrebu objektívneho merania pracovného času nepodporil obranu zamestnávateľa, ktorý viedol evidenciu spoločne s druhým zamestnávateľom.
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 3. 2. 2022, [24S/57/2020](https://obcan.justice.sk/content/public/item/ab94c648-5fa4-4adf-9f4a-31077d69d4f0), ECLI:SK:KSBB:2022:6020200155.2.*
+
 ### § 100 — Dovolenka
 
 > **§ 100**

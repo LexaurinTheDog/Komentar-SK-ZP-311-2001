@@ -22,9 +22,13 @@
 >
 > „Samozrejme, definície v § 8 tohto zákona a v § 195 Zákonníka práce sú si vecne podobné, pretože charakteristiku pracovného úrazu viažu na podobné znaky (náhle poškodenie zdravia vonkajšími vplyvmi pri plnení určitých úloh alebo v priamej súvislosti s nimi); toto prekrývanie nemusí však byť vždy úplne presné“
 
+**Povaha úrazu a zbavenie zodpovednosti (body 21, 27 až 28 a 31 až 32).** Veľký senát odlíšil posúdenie povahy úrazu od otázky, či sa zamestnávateľ účinne zbavil zodpovednosti. Samotné odmietnutie zodpovednosti zamestnávateľom nepreukazuje splnenie podmienok liberácie. Súd zrušil obidve správne rozhodnutia a vec vrátil Sociálnej poisťovni, aby sama vyhodnotila dôkazy a podľa potreby ich doplnila.
+
 **K § 14 — Riešenie sporov:**
 
 > „Podľa § 14 Zákonníka práce spory z pracovnoprávnych vzťahov síce rozhodujú súdy, to však znamená, že súd môže rozhodovať len o tom, či sa úraz považuje za pracovný na účely pracovnoprávnych predpisov. Pretože však pojem pracovného úrazu na účely zákona č. 461/2003 Z. z. nie je viazaný na to, či sa úraz považuje za pracovný podľa Zákonníka práce, a netýka sa len osôb, ktoré sú v pracovnoprávnych vzťahoch podľa Zákonníka práce, súd rozhodujúci v pracovnoprávnych sporoch na základe § 14 Zákonníka práce nemá právomoc rozhodovať o tom, či určitý úraz je pracovným úrazom na účely § 8 zákona č. 461/2003 Z. z.“
+
+**Hranice právomoci (body 14, 21 a 32).** Rozhodnutie pracovnoprávneho súdu o povahe úrazu podľa Zákonníka práce samo osebe neurčuje výsledok dávkového konania. Sociálna poisťovňa musí splnenie podmienok podľa zákona o sociálnom poistení posúdiť samostatne. K skoršiemu prípadu, v ktorom sa civilné konanie o určení pracovného úrazu skončilo bez vecného rozhodnutia, pozri [7Sžsk/26/2021](NSS-SR-7Sžsk-26-2021.md), body 43 a 44.
 
 ## Citované v komentári
 

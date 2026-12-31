@@ -29,6 +29,7 @@ Vyťažených bolo 76 judikatúrnych téz z 62 miestnych rozhodnutí.
 - *NS SR* [3Cdo/257/2018](judikatura/NS-SR-3Cdo-257-2018.md) ([plný text](https://obcan.justice.sk/content/public/item/fdfeb2b9-6f60-4c8c-9d6e-b6bd8092f3f8)) — 23. 5. 2019, uznesenie, citovaná pasáž
   > „Ustanovenie § 36 Zákonníka práce, ktoré zaraďuje lehotu uvedenú v § 77 Zákonníka práce k prekluzívnym lehotám, obsahuje taxatívny výpočet tých právnych vzťahov, pri ktorých zákonodarca zreteľne dáva prednosť záujmu na stabilite vzťahov zamestnanca a zamestnávateľa pred neistotou, s ktorou je spojené spochybnenie podmienok zániku týchto vzťahov. Ak sa právo uplatnilo po uplynutí ustanovenej lehoty, súd prihliadne (musí prihliadnuť) na zánik práva, aj keď to účastník konania nenamietne.“
 - *NS SR* [3Cdo/29/2017](judikatura/NS-SR-3Cdo-29-2017.md) ([plný text](https://obcan.justice.sk/content/public/item/1802b0a9-02d2-4c6a-bdd0-6dc2adeaa12c)) — 22. 3. 2018, rozsudok, citovaná pasáž
+  **Zrušený rozsudok.** Ústavný súd SR nálezom II. ÚS 332/2018 z 11. októbra 2018 (výrok 2, body 32 až 35) rozsudok zrušil a vec vrátil pre nepostúpenie veci veľkému senátu. O plynutí lehoty následne rozhodol veľký senát NS SR rozsudkom sp. zn. 1VCdo/2/2019 z 26. januára 2021 (body 23 až 25). Pri výpovedi z 29. októbra 2012 v štátnozamestnaneckom pomere dočasná pracovná neschopnosť počas výpovednej doby neovplyvnila plynutie dvojmesačnej lehoty na podanie žaloby. Veľký senát dovolanie zamietol.
   > „Základným účelom inštitútu preklúzie je pôsobiť na subjekty právnych vzťahov, aby v primeraných lehotách uplatňovali svoje práva (nároky) a zároveň aj zabrániť tomu, aby ani jedna strana týchto vzťahov nebola vystavená právnej neistote po časovo neprimeranú dobu. Preklúzia znamená zánik práva neuplatnením v zákonom stanovenom čase, ktorý nastáva len v zákonom stanovených prípadoch.“
 
 ### [§ 39 — Predpisy na zaistenie bezpečnosti a ochrany zdravia pri práci](01-prva-cast-vseobecne-ustanovenia.md)
@@ -80,6 +81,7 @@ Vyťažených bolo 76 judikatúrnych téz z 62 miestnych rozhodnutí.
 ### [§ 73 — Hromadné prepúšťanie](02b-druha-cast-pracovny-pomer-b.md)
 
 - *NS SR* [4Cdo/60/2019](judikatura/NS-SR-4Cdo-60-2019.md) ([plný text](https://www.nsud.sk/data/att/ed7/512526.7fafe1.pdf)) — 27. 5. 2020, rozsudok, citovaná pasáž
+  **Zrušený rozsudok.** Ústavný súd SR nálezom IV. ÚS 512/2020 z 20. apríla 2021 (výrok 2, body 62 až 65) rozsudok zrušil a vec vrátil najvyššiemu súdu. Úvahy o hromadnom prepúšťaní v bodoch 28 až 30 citovaného rozsudku neboli rozhodujúce pre posúdenie výpovede. Podľa ústavného súdu samotné porušenie pravidiel hromadného prepúšťania nespôsobuje neplatnosť výpovede.
   > „Právna úprava hromadného prepúšťania vychádza zo základných požiadaviek potreby harmonizácie právneho poriadku Slovenskej republiky s právom Európskej únie, konkrétne zo smernice č. 75/129/EHS a jej novely a zo smernice č. 92/56/EHS. Základným účelom zakotvenia hromadného prepúšťania zamestnancov v Zákonníku práce a v zákone o zamestnanosti nie je len nevyhnutnosť, aby pracovnoprávna úprava odrážala už existujúce spoločenské vzťahy v praxi, ale najmä aby zabezpečila minimálnu ochranu zamestnancov pri uplatnení hromadného prepúšťania zamestnancov zo strany zamestnávateľov v súlade s právom Európskej únie.“
 
 ### [§ 85 — Pracovný čas](03-tretia-cast-pracovny-cas.md)
@@ -133,7 +135,7 @@ Vyťažených bolo 76 judikatúrnych téz z 62 miestnych rozhodnutí.
 
 - *NS SR* [1Cdo/103/2021](judikatura/NS-SR-1Cdo-103-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/615f1b09-555d-440c-bdaf-d5b908b1cecd)) — 25. 10. 2023, rozsudok, citovaná pasáž
   > „Vo vzťahu k povinnosti zamestnanca upozorniť svojho nadriadeného na vznik škody alebo bezdôvodného obohatenia je potrebné konštatovať, že ak nebola preukázaná vedomosť žalobcu o nesprávnosti priznania odmeny, teda o možnom bezdôvodnom obohatení na jeho strane (a ani nebolo preukázané samotné bezdôvodné obohatenie), nemožno od neho ani požadovať, aby upozornil na prípadný vznik škody alebo bezdôvodného obohatenia.“
-- *NS SR* [8Cdo/206/2019](judikatura/NS-SR-8Cdo-206-2019.md) ([plný text](https://www.nsud.sk/data/att/ccc/510643.172a59.pdf)) — 22. 7. 2020, rozsudok, citovaná pasáž
+- *NS SR* [8Cdo/206/2019](judikatura/NS-SR-8Cdo-206-2019.md) ([plný text](https://www.nsud.sk/data/att/ccc/510643.172a59.pdf)) — 22. 7. 2020, uznesenie, citovaná pasáž
   > „V prípade stretu zodpovedností neznámeho páchateľa za protiprávny zásah do majetkových práv zamestnávateľa a zodpovednosti zamestnanca za schodok na zverených hodnotách treba skúmať najmä to, či zamestnanec konanie páchateľa neumožnil (neuľahčil) porušením svojej pracovnej povinnosti napr. tým, že zverené hodnoty riadne nezabezpečil, či sa o ne riadne nestaral. Zamestnanec sa nemôže zbaviť zodpovednosti, ak nesplnením svojich povinností riadne hospodáriť s jemu zverenými prostriedkami a počínať si tak, aby nedochádzalo k poškodeniu majetku zamestnávateľa alebo k jeho zničeniu (§ 178 ods. 1 Zákonníka práce) vznik schodku umožnil.“
 
 ### [§ 187 — Spoluzavinenie a viacero zodpovedných zamestnancov](08-osma-cast-nahrada-skody.md)
@@ -212,7 +214,7 @@ Vyťažených bolo 76 judikatúrnych téz z 62 miestnych rozhodnutí.
   >
   > „Jedným z predpokladov uzavretia dohody o vykonaní práce je vymedzenie práce jej výsledkom. Pojmom „výsledok práce" možno na tieto účely rozumieť záverečný produkt pracovnej aktivity fyzickej osoby, ktorý je kvalitatívne alebo kvantitatívne identifikovateľný (napr. vypracovanie projektu, spísanie podania, zhotovenie istého počtu produktov istej kvality a pod.).“
 - *NSS SR* [3Stk/5/2021](judikatura/NSS-SR-3Stk-5-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/356f7309-0c7b-492c-956f-84436b15d2df)) — 29. 3. 2023, rozsudok, citovaná pasáž
-  > „Pokiaľ ide o porušenie povinnosti podľa § 226 ods. 2 Zákonníka práce, kasačný súd uvádza, že formu dohôd o prácach vykonávaných mimo pracovného pomeru môže zamestnávateľ využívať iba za predpokladu splnenia Zákonníkom práce ustanovených kritérií. Kasačný súd dáva do pozornosti rozsudok Najvyššieho súdu SR 5Asan/4/2016, podľa ktorého … za pracovnú úlohu sa nepovažuje opakujúca sa činnosť, ale iba začatie, plnenie a ukončenie konkrétnej úlohy.“
+  > „Pokiaľ ide o porušenie povinnosti podľa § 226 ods. 2 Zákonníka práce, kasačný súd uvádza, že formu dohôd o prácach vykonávaných mimo pracovného pomeru môže zamestnávateľ využívať iba za predpokladu splnenia Zákonníkom práce ustanovených kritérií. Kasačný súd dáva do pozornosti rozsudok Najvyššieho súdu SR 5Asan/4/2016, podľa ktorého „...za pracovnú úlohu sa nepovažuje opakujúca sa činnosť, ale iba začatie, plnenie a ukončenie konkrétnej úlohy. Dojednané pracovné úlohy nie sú dojednané individuálne, ale druhovo, čo znamená, že neurčujú konkrétnu úlohu, ktorú má zamestnanec vykonať, ale zakladajú svojim charakterom opakujúcu sa činnosť“.“
 
 ### [§ 17 — Neplatnosť právneho úkonu](01-prva-cast-vseobecne-ustanovenia.md)
 
@@ -236,13 +238,13 @@ Vyťažených bolo 76 judikatúrnych téz z 62 miestnych rozhodnutí.
 ### [§ 9 — Konanie za zamestnávateľa a vedúci zamestnanci](01-prva-cast-vseobecne-ustanovenia.md)
 
 - *NSS SR* [6Ssk/55/2022](judikatura/NSS-SR-6Ssk-55-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/2063165a-e476-4213-8ee5-7d255a9cab76)) — 28. 2. 2023, rozsudok, citovaná pasáž
-  > „V mene zamestnávateľa-právnickej osoby sú oprávnení robiť právne úkony v … pracovnoprávnych vzťahoch okrem štatutárnych orgánov aj ďalší vedúci jednotlivých organizačných útvarov, ktorí sú oprávnení v mene zamestnávateľa uskutočňovať právne úkony len v rozsahu svojho funkčného oprávnenia stanoveného organizačnými predpismi.“
+  > „V mene zamestnávateľa-právnickej osoby sú oprávnení robiť právne úkony v pracovnoprávnych vzťahoch okrem štatutárnych orgánov aj ďalší vedúci jednotlivých organizačných útvarov, ktorí sú oprávnení v mene zamestnávateľa uskutočňovať právne úkony len v rozsahu svojho funkčného oprávnenia stanoveného organizačnými predpismi.“
   >
   > „Pojem „vedúci zamestnanec" podľa § 9 Zákonníka práce má síce kogentnú povahu, ale zamestnávateľ má podstatný vplyv na určenie okruhu vedúcich zamestnancov tým, že sám určuje svoju organizačnú štruktúru vo svojich vnútorných predpisoch.“
   >
   > „Vedúci zamestnanec má v pracovnom práve osobitné právne postavenie. Ako fyzická osoba plní nielen úlohy zamestnanca, ale aj úlohy zamestnávateľa. Ich pracovná pozícia je určitým „medzistupňom" medzi právnym statusom zamestnávateľa a právnym statusom zamestnanca.“
 - *NS SR* [2Cdo/180/2021](judikatura/NS-SR-2Cdo-180-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/707ab96e-5d08-41b8-9458-441c818d4497)) — 29. 6. 2022, rozsudok, citovaná pasáž
-  > „Riadenie a organizácia práce zamestnancov patrí k základným právam zamestnávateľa, ktoré mu vyplývajú z pracovnoprávnych vzťahov. Okrem iného je zamestnávateľ oprávnený riadiť a organizovať prácu zamestnancov a k tomuto účelu im vydávať záväzné pokyny … Týmito pokynmi zamestnávateľ stanovuje svoje vnútorné usporiadanie, vnútornú organizačnú štruktúru, organizáciu a kompetencie jednotlivých útvarov, právomoc a podriadenosť jednotlivých organizačných celkov a pod.“
+  > „Riadenie a organizácia práce zamestnancov patrí k základným právam zamestnávateľa, ktoré mu vyplývajú z pracovnoprávnych vzťahov. Okrem iného je zamestnávateľ oprávnený riadiť a organizovať prácu zamestnancov a k tomuto účelu im vydávať záväzné pokyny (§ 9 ods. 3 Zákonníka práce). Týmito pokynmi zamestnávateľ stanovuje svoje vnútorné usporiadanie, vnútornú organizačnú štruktúru, organizáciu a kompetencie jednotlivých útvarov, právomoc a podriadenosť jednotlivých organizačných celkov a pod.“
   >
   > „Pre posúdenie povahy tohto riadiaceho aktu je rozhodujúci jeho obsah; ak je týmto aktom vymedzovaná vnútorná štruktúra zamestnávateľa, ide - bez ohľadu na názov - o záväzný pokyn v zmysle ustanovenia § 9 ods. 3 Zákonníka práce.“
 
@@ -254,19 +256,21 @@ Vyťažených bolo 76 judikatúrnych téz z 62 miestnych rozhodnutí.
 ### [§ 38 — Doručovanie](01-prva-cast-vseobecne-ustanovenia.md)
 
 - *NS SR* [3CdoPr/9/2024](judikatura/NS-SR-3CdoPr-9-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/c6da277a-1959-4cc7-bf5e-4548c4dbe951)) — 29. 1. 2025, uznesenie, citovaná pasáž
-  > „Z rozhodnutia najvyššieho súdu sp. zn. 3Cdo/218/2007 vyplýva, že … Právne dôsledky doručenia podľa § 38 ods. 1 ZP práce v spojení s § 70 ZP vo vzťahu k zamestnancovi nastávajú okamihom osobného prevzatia písomnosti … zamestnancom, a to bez ohľadu na uskutočnený spôsob doručovania (realizovaný osobne zamestnávateľom alebo prostredníctvom poštového podniku). … Ustanovenie § 38 sa z hľadiska vecnej pôsobnosti vzťahuje len na písomné právne úkony alebo na písomné faktické úkony, nie na ústne prejavy účastníka pracovnoprávnych vzťahov. Právna perfektnosť právneho úkonu pri doručovaní vzniká, len čo sa úkon dostane do sféry dispozície druhého účastníka.“
+  > „Z rozhodnutia najvyššieho súdu sp. zn. 3Cdo/218/2007 vyplýva, že „Právne dôsledky doručenia podľa § 38 ods. 1 ZP práce v spojení s § 70 ZP vo vzťahu k zamestnancovi nastávajú okamihom osobného prevzatia písomnosti, (t. j. „do vlastných rúk") zamestnancom, a to bez ohľadu na uskutočnený spôsob doručovania (realizovaný osobne zamestnávateľom alebo prostredníctvom poštového podniku).".“
+  >
+  > „Ustanovenie § 38 sa z hľadiska vecnej pôsobnosti vzťahuje len na písomné právne úkony alebo na písomné faktické úkony, nie na ústne prejavy účastníka pracovnoprávnych vzťahov. Právna perfektnosť právneho úkonu pri doručovaní vzniká, len čo sa úkon dostane do sféry dispozície druhého účastníka.“
 
 ### [§ 13 — Rovnaké zaobchádzanie, ochrana súkromia a ochrana pred prenasledovaním](01-prva-cast-vseobecne-ustanovenia.md)
 
-- *NS SR* [6Cdo/121/2018](judikatura/NS-SR-6Cdo-121-2018.md) ([plný text](https://www.nsud.sk/data/att/6f3/513765.27131e.pdf)) — 29. 4. 2020, rozsudok, citovaná pasáž
+- *NS SR* [6Cdo/121/2018](judikatura/NS-SR-6Cdo-121-2018.md) ([plný text](https://www.nsud.sk/data/att/6f3/513765.27131e.pdf)) — 29. 4. 2020, uznesenie, citovaná pasáž
   > „Zo záverov vyššie označeného judikátu najvyššieho súdu totiž vyplýva, že jedným z predpokladov diskriminačného konania a porušenia povinnosti zamestnávateľa zaobchádzať so zamestnancami v súlade so zásadou rovnakého zaobchádzania v oblasti odmeňovania je, že výlučným dôvodom nevyplatenia odmien zamestnancovi je skutočnosť, že zamestnanec podal na zamestnávateľa sťažnosť.“
-- *NS SR* [6Cdo/449/2013](judikatura/NS-SR-6Cdo-449-2013-6106215956-1.md) ([plný text](https://www.nsud.sk/data/att/692/611895.b5f3bd.pdf)) — 29. 9. 2015, rozsudok, citovaná pasáž
+- *NS SR* [6Cdo/449/2013](judikatura/NS-SR-6Cdo-449-2013-6106215956-1.md) ([plný text](https://www.nsud.sk/data/att/692/611895.b5f3bd.pdf)) — 29. 9. 2015, uznesenie, citovaná pasáž
   > „Dovolací súd, vychádzajúc z vyššie uvedeného, dospel k záveru, že odvolací súd mal platnosť výpovede pre rozpor s dobrými mravmi skúmať najmä z týchto hľadísk a že pokiaľ tak neurobil nemohol na vec ani správne aplikovať ustanovenie Čl. 2 a § 13 ods. 3 Zákonníka práce. Odvolací súd mal na základe výsledkov vykonaného dokazovania (aj z hľadiska postupnosti úkonov a ich časového sledu) ustáliť, či žalovaná v procese dania výpovede (ne)konala za účelom, aby mohla voči žalobcovi uplatniť výpovedný dôvod podľa § 63 ods. 1 písm. d/ bod 2. Zákonníka práce a podľa toho vyvodiť záver, či forma správania sa žalovanej ňou použitá (ne)vykazuje znaky zneužitia práva a či výpoveď z pracovného pomeru ako výsledok takéhoto konania, hoci naoko súladná s objektívnym právom, (ne)môže byť považovaná za právny úkon urobený v súlade s dobrými mravmi alebo nie a teda za právny úkon, ktorému (ne)možno poskytnúť ochranu.“
 
 ### [§ 198 — Rozsah náhrady pri pracovnom úraze a chorobe z povolania](08-osma-cast-nahrada-skody.md)
 
 - *NSS SR* [7Sžsk/26/2021](judikatura/NSS-SR-7Sžsk-26-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/9b2f3022-a9ac-42e2-b1b9-1e5a9563100e)) — 27. 4. 2022, rozsudok, citovaná pasáž
-  > „K zásadnej zmene došlo prijatím zákona č. 461/2003 Z.z., ktorý nadobudol účinnosť dňa 01. januára 2004, ktorý vo svojej podstate zasiahol aj do právomoci súdu v týchto veciach. Týmto zákonom … bolo (okrem iného) zrušené ustanovenie § 198 ods. 1 písm. a/ až c/ Zákonníka práce a tiež jeho ustanovenia § 199 až 213, takže jediným nárokom upraveným v Zákonníku práce z titulu pracovného úrazu alebo choroby z povolania zostala len vecná škoda“
+  > „K zásadnej zmene došlo prijatím zákona č. 461/2003 Z.z., ktorý nadobudol účinnosť dňa 01. januára 2004, ktorý vo svojej podstate zasiahol aj do právomoci súdu v týchto veciach. Týmto zákonom [bod 27 ustanovenia § 294 zákona č. 461/2003 Z.z. (Zrušovacie ustanovenia)] bolo (okrem iného) zrušené ustanovenie § 198 ods. 1 písm. a/ až c/ Zákonníka práce a tiež jeho ustanovenia § 199 až 213, takže jediným nárokom upraveným v Zákonníku práce z titulu pracovného úrazu alebo choroby z povolania zostala len vecná škoda a ostatné nároky sú upravené v zákone č. 461/2003 Z.z., pričom nároku za stratu na zárobku alebo za stratu na dôchodku zodpovedajú nároky na úrazový príplatok (§ 85 a nasl. zákona č. 461/2003 Z.z.), respektíve nárok na úrazovú rentu (§ 88 a nasl. zákona č. 461/2003 Z.z.).“
 
 ### [§ 14 — Riešenie sporov](01-prva-cast-vseobecne-ustanovenia.md)
 
@@ -288,6 +292,9 @@ Vyťažených bolo 76 judikatúrnych téz z 62 miestnych rozhodnutí.
 ### [§ 64 — Zákaz výpovede](02b-druha-cast-pracovny-pomer-b.md)
 
 - *NS SR* [3Cdo/29/2017](judikatura/NS-SR-3Cdo-29-2017.md) ([plný text](https://obcan.justice.sk/content/public/item/1802b0a9-02d2-4c6a-bdd0-6dc2adeaa12c)) — 22. 3. 2018, rozsudok, citovaná pasáž
+
+  **Zrušené rozhodnutie.** ÚS SR, II. ÚS 332/2018 z 11. októbra 2018, výrok 2, zrušil citované rozhodnutie a vec vrátil na ďalšie konanie. Dôvodom zrušenia bolo nepostúpenie veci veľkému senátu pri rozdielnych právnych názoroch (body 28 až 32 nálezu). NS SR následne vec postúpil uznesením sp. zn. 3Cdo/257/2018 z 23. mája 2019 (bod 39). Veľký senát rozsudkom sp. zn. 1VCdo/2/2019 z 26. januára 2021 dovolanie zamietol. Pri výpovedi z roku 2012 v štátnozamestnaneckom pomere dospel k záveru, že práceneschopnosť počas výpovednej doby neovplyvnila plynutie prekluzívnej lehoty (body 23 až 25). Pri použití tohto záveru treba rozlíšiť predĺženie pracovného pomeru a lehotu na podanie žaloby a overiť časové znenie § 77.
+
   > „Skutočnosť, že sa zamestnanec nachádza v ochrannej dobe, môže mať právne následky len z hľadiska výpovednej doby (§ 64 ods. 2 Zákonníka práce), nie však z hľadiska prekluzívnej lehoty v zmysle § 77 Zákonníka práce. Účelom právnej úpravy ochrannej doby je chrániť zamestnanca pred nepriaznivými dopadmi určitých okolností a situácií, v ktorých sa nachádza (napríklad vtedy, keď je uznaný dočasne za práceneschopného pre ním nevyvolanú chorobu alebo úraz, keď je uvoľnený na výkon dobrovoľnej vojenskej prípravy, resp. keď je zamestnankyňa na materskej dovolenke). Účelom ochrannej doby rozhodne nie je vytvoriť zamestnancovi širší časový priestor na podanie žaloby o určenie neplatnosti skončenia pracovného pomeru.“
 
 ### [§ 11 — Pojem zamestnanca a spôsobilosť fyzickej osoby byť zamestnancom](01-prva-cast-vseobecne-ustanovenia.md)
@@ -337,14 +344,14 @@ Vyťažených bolo 76 judikatúrnych téz z 62 miestnych rozhodnutí.
 
 ### [§ 182 — Zodpovednosť za schodok na zverených hodnotách](08-osma-cast-nahrada-skody.md)
 
-- *NS SR* [8Cdo/206/2019](judikatura/NS-SR-8Cdo-206-2019.md) ([plný text](https://www.nsud.sk/data/att/ccc/510643.172a59.pdf)) — 22. 7. 2020, rozsudok, citovaná pasáž
+- *NS SR* [8Cdo/206/2019](judikatura/NS-SR-8Cdo-206-2019.md) ([plný text](https://www.nsud.sk/data/att/ccc/510643.172a59.pdf)) — 22. 7. 2020, uznesenie, citovaná pasáž
   > „Ak sa má zamestnanec zbaviť zodpovednosti za schodok na zverených hodnotách, je povinný preukázať jednak existenciu skutočností, nasvedčujúcich k tomu, že schodok mohol vzniknúť celkom alebo sčasti bez jeho zavinenia, ako aj príčinnú súvislosť medzi týmito skutočnosťami a vznikom schodku. Jedným z dôvodov, pre ktorý sa zamestnanec môže zbaviť zodpovednosti za schodok je aj skutočnosť, že mu zamestnávateľ nevytvoril vhodné pracovné podmienky na hospodárenie so zverenými hodnotami; v takýchto prípadoch zodpovednosť za vzniknutú škodu alebo jej časť nesie zamestnávateľ.“
   >
   > „Zamestnanec sa nemôže zbaviť zodpovednosti, ak nesplnením svojich povinností riadne hospodáriť s jemu zverenými prostriedkami a počínať si tak, aby nedochádzalo k poškodeniu majetku zamestnávateľa alebo k jeho zničeniu (§ 178 ods. 1 Zákonníka práce) vznik schodku umožnil. Ak je nedbanlivostné porušenie povinnosti hmotne zodpovedným zamestnancom takého rozsahu, že bez neho by k vzniku schodku úmyselným konaním tretej osoby vôbec nemohlo dôjsť, neprichádza do úvahy ani čiastočné zbavenie sa zodpovednosti podľa § 182 ods. 3 Zákonníka práce.“
 
 ### [§ 222 — Bezdôvodné obohatenie](08-osma-cast-nahrada-skody.md)
 
-- *NS SR* [5Cdo/377/2014](judikatura/NS-SR-5Cdo-377-2014.md) ([plný text](https://www.nsud.sk/data/att/a82/653017.a1d541.pdf)) — 29. 11. 2016, rozsudok, citovaná pasáž
+- *NS SR* [5Cdo/377/2014](judikatura/NS-SR-5Cdo-377-2014.md) ([plný text](https://www.nsud.sk/data/att/a82/653017.a1d541.pdf)) — 29. 11. 2016, uznesenie, citovaná pasáž
   > „Vzdelanie žalovanej síce môže mať vplyv na posúdenie toho, čo sa v jej prípade bude považovať za obvyklú mieru opatrnosti (ostražitosti či starostlivosti), avšak pre záver o jej dobromyseľnosti nepostačuje len samotné konštatovanie o nedostatočnej úrovni právnického vzdelania, keď to, či žalovaná mohla za daných okolností rozpoznať, že na odstupné v dohodnutej výške nemá nárok, treba usudzovať aj z okolností, ktoré uzatváraniu dohody predchádzali a ktoré môžu objektívne dokazovať, či žalovaná mohla alebo nemohla vedieť, že odstupné v dohodnutej výške jej skutočne (ne)patrí. Dôkazné bremeno v tomto prípade zaťažuje žalobkyňu, ktorej právo na vrátenie neprávom vyplatených súm môže vzniknúť len za predpokladu nedobromyseľnosti zamestnanca (§ 222 ods. 6 Zákonníka práce).“
 - *NS SR* [9CdoPr/9/2025](judikatura/NS-SR-9CdoPr-9-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/603140ee-00ed-4d38-b313-f676c3a5039e)) — 25. 2. 2026, rozsudok, citovaná pasáž
   > „Akékoľvek stabilizačné dojednania strán sporu pred uzatvorením dohody, pokiaľ neboli urobené písomne, sú v tomto smere neplatné pre nedostatok formy (§ 17 ods. 2 ZP, § 155 ods. 1 ZP). Zamestnancovi nemôže byť na škodu, že s ním zamestnávateľ neuzavrel kvalifikačnú dohodu skôr. Nemožno uvažovať ani o nároku z bezdôvodného obohatenia (§ 222 ods. 2 ZP v spojení s § 1 ods. 4 ZP), lebo zamestnancovi nemôže byť na ujmu neplatnosť právneho úkonu, ak túto sám nespôsobil (§ 17 ods. 3 prvá veta ZP), v takých prípadoch má dokonca nárok na náhradu škody, ak mu bola v dôsledku neplatnosti právneho úkonu spôsobená.“
@@ -363,7 +370,7 @@ Vyťažených bolo 76 judikatúrnych téz z 62 miestnych rozhodnutí.
 
 ### [§ 179 — Všeobecná zodpovednosť zamestnanca za škodu](08-osma-cast-nahrada-skody.md)
 
-- *NS SR* [6Cdo/138/2016](judikatura/NS-SR-6Cdo-138-2016.md) ([plný text](https://www.nsud.sk/data/att/cdd/567896.590f80.pdf)) — 24. 8. 2017, rozsudok, citovaná pasáž
+- *NS SR* [6Cdo/138/2016](judikatura/NS-SR-6Cdo-138-2016.md) ([plný text](https://www.nsud.sk/data/att/cdd/567896.590f80.pdf)) — 24. 8. 2017, uznesenie, citovaná pasáž
   > „Pri určení rozsahu náhrady škody, sú súdy vždy povinné, vzhľadom na okolnosti každej konkrétnej veci, prihliadnuť tiež na to, či škoda nebola spôsobená aj porušením povinností zamestnávateľa. Z ustanovenia § 187 ods. 1 Zákonníka práce totiž vyplýva, že ak škodu spôsobil porušením povinností aj zamestnávateľ, zamestnanec uhradí pomernú časť škody podľa miery svojho zavinenia.“
 - *NS SR* [1Cdo/103/2021](judikatura/NS-SR-1Cdo-103-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/615f1b09-555d-440c-bdaf-d5b908b1cecd)) — 25. 10. 2023, rozsudok, citovaná pasáž
   > „A napokon, prijatie odmeny od zamestnávateľa (hoci by išlo o odmenu nad rámec vopred dohodnutej výšky) nemožno v žiadnom prípade považovať za porušenie povinnosti zamestnanca pri plnení pracovných úloh alebo v priamej súvislosti s ním.“
@@ -375,7 +382,7 @@ Vyťažených bolo 76 judikatúrnych téz z 62 miestnych rozhodnutí.
 
 ### [§ 76 — Odstupné](02b-druha-cast-pracovny-pomer-b.md)
 
-- *NS SR* [5Cdo/377/2014](judikatura/NS-SR-5Cdo-377-2014.md) ([plný text](https://www.nsud.sk/data/att/a82/653017.a1d541.pdf)) — 29. 11. 2016, rozsudok, citovaná pasáž
+- *NS SR* [5Cdo/377/2014](judikatura/NS-SR-5Cdo-377-2014.md) ([plný text](https://www.nsud.sk/data/att/a82/653017.a1d541.pdf)) — 29. 11. 2016, uznesenie, citovaná pasáž
   > „V zmysle vyššie uvedených teoretických úvah dovolací súd rovnako ako súd odvolací dospel k záveru, že ustanovenie § 76 ods. 1 Zákonníka práce bolo a je ustanovením kogentného charakteru. Je tomu tak preto, že toto ustanovenie je bezpochyby prejavom verejného záujmu na ochrane zamestnanca v situácii, kedy prichádza o prácu nie z vlastnej viny, ale z dôvodov, ktoré nastali na strane zamestnávateľa (§ 63 ods. l písm. a/ a b/ Zákonníka práce).“
   >
   > „Citované ustanovenie zakotvuje práva zamestnanca na odstupné v minimálnom rozsahu, ktoré v zákonom stanovených prípadoch musí zamestnávateľ svojmu zamestnancovi vždy poskytnúť.“

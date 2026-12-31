@@ -174,8 +174,12 @@ Odsek 8 rieši situáciu, keď zamestnanec svojvoľne prestane počas výpovedne
 
 - <a name="jud-sk-127660"></a>*NS SR* [4Cdo/224/2019](https://www.nsud.sk/data/att/d9b/516367.79d14f.pdf#page=5) — 2020-01-29, PDF, s. 5 · [karta rozhodnutia](judikatura/NS-SR-4Cdo-224-2019.md) · Historická citácia, [znenie ku dňu rozhodnutia](https://static.slov-lex.sk/static/SK/ZZ/2001/311/20200101.html#paragraf-63) sa líši od znenia v komentári.
   > „Ponuka inej vhodnej práce v zmysle § 63 ods. 2 Zákonníka práce je však hmotnoprávnou podmienkou platnosti výpovede danej zamestnávateľom, čo znamená, že z hľadiska času sa musí uskutočniť ešte pred tým, než zamestnávateľ dá zamestnancovi výpoveď.“
+
+  **Obsadenie miesta medzi organizačnou zmenou a výpoveďou.** V bode 9.5 súd použil záver rozhodnutia 2 M Cdo 2/2010, ktorý citoval v bode 9.4. Ak zamestnávateľ vedel o zániku pracovného miesta a vhodné voľné miesto obsadil iným zamestnancom bez ponuky nadbytočnej zamestnankyni, nemohol sa podľa senátu úspešne dovolávať jeho následnej obsadenosti ku dňu výpovede. V bode 11.4 nadviazal na rozhodnutie 3 Cdo 234/2018 a vysvetlil, že dočasná pracovná neschopnosť sama osebe povinnosť ponúknuť vhodnú prácu nevylučovala. Potrebnú prípravu mohla zamestnankyňa absolvovať po jej skončení. Dovolanie zamestnávateľa súd odmietol. [Body 9.3–9.5, 11.4–12, s. 4–7](https://www.nsud.sk/data/att/d9b/516367.79d14f.pdf#page=4)
 - <a name="jud-sk-142926"></a>*NS SR* [3Cdo/211/2016](https://www.nsud.sk/data/att/b5a/563028.38c472.pdf#page=4) — 2017-10-26, PDF, s. 4 · [karta rozhodnutia](judikatura/NS-SR-3Cdo-211-2016.md) · Historická citácia, [znenie ku dňu rozhodnutia](https://static.slov-lex.sk/static/SK/ZZ/2001/311/20170601.html#paragraf-63) sa líši od znenia v komentári.
   > „Ďalšou hmotnoprávnou podmienkou platnosti skončenia pracovného pomeru z uvedeného dôvodu je splnenie tzv. ponukovej povinnosti vyplývajúcej pre zamestnávateľa z § 63 ods. 2 Zákonníka práce, ktorý stanovuje tzv. ponukovú povinnosť zamestnávateľa.“
+
+  **Voľné miesto a akceptačný list.** Pri výpovedi pre nadbytočnosť sa dovolací súd zaoberal tým, či zamestnávateľ ešte disponoval vhodným miestom. V bode 14.1 súd vychádzal z rozhodnutia 3 MCdo 14/2010 (R 26/2011). Akceptačný list vyjadroval úmysel v budúcnosti zamestnať inú osobu. Samotný list miesto neobsadil pracovnou zmluvou. Senát preto odmietol záver odvolacieho súdu, že pre zaslanie listu už neprichádzala do úvahy ponuková povinnosť. Poukázal pritom na zdravotný stav, schopnosti a podľa možnosti aj kvalifikáciu zamestnanca. [Body 14–14.3, s. 4–5](https://www.nsud.sk/data/att/b5a/563028.38c472.pdf#page=4)
 
 **Výklad:**
 
@@ -228,8 +232,15 @@ Odsek 3 vymedzuje výnimky, kedy sa zákaz výpovede v ochrannej dobe neuplatní
 **Judikatúra (z miestnych zdrojov):**
 
 - *NS SR* [3Cdo/29/2017](https://obcan.justice.sk/content/public/item/1802b0a9-02d2-4c6a-bdd0-6dc2adeaa12c) — 22. 3. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Cdo-29-2017.md)
+
+  **Zrušené rozhodnutie.** ÚS SR, II. ÚS 332/2018 z 11. októbra 2018, výrok 2, zrušil citované rozhodnutie a vec vrátil na ďalšie konanie. Dôvodom zrušenia bolo nepostúpenie veci veľkému senátu pri rozdielnych právnych názoroch (body 28 až 32 nálezu). NS SR následne vec postúpil uznesením sp. zn. 3Cdo/257/2018 z 23. mája 2019 (bod 39). Veľký senát rozsudkom sp. zn. 1VCdo/2/2019 z 26. januára 2021 dovolanie zamietol. Pri výpovedi z roku 2012 v štátnozamestnaneckom pomere dospel k záveru, že práceneschopnosť počas výpovednej doby neovplyvnila plynutie prekluzívnej lehoty (body 23 až 25). Pri použití tohto záveru treba rozlíšiť predĺženie pracovného pomeru a lehotu na podanie žaloby a overiť časové znenie § 77.
+
   > „Skutočnosť, že sa zamestnanec nachádza v ochrannej dobe, môže mať právne následky len z hľadiska výpovednej doby (§ 64 ods. 2 Zákonníka práce), nie však z hľadiska prekluzívnej lehoty v zmysle § 77 Zákonníka práce. Účelom právnej úpravy ochrannej doby je chrániť zamestnanca pred nepriaznivými dopadmi určitých okolností a situácií, v ktorých sa nachádza (napríklad vtedy, keď je uznaný dočasne za práceneschopného pre ním nevyvolanú chorobu alebo úraz, keď je uvoľnený na výkon dobrovoľnej vojenskej prípravy, resp. keď je zamestnankyňa na materskej dovolenke). Účelom ochrannej doby rozhodne nie je vytvoriť zamestnancovi širší časový priestor na podanie žaloby o určenie neplatnosti skončenia pracovného pomeru.“
   *Poznámka:* Vzťah ochrannej doby k lehote podľa § 77 upravuje dnes výslovne § 77 druhá a tretia veta (osobitná lehota pri predĺžení z dôvodu ochrannej doby podľa § 64 ods. 1 písm. a)); záver o lehote preto treba čítať s týmto znením.
+
+**Koniec pracovného pomeru a začiatok lehoty na žalobu.** Pri výklade skoršieho znenia § 77 senát 7 C rozlíšil dĺžku lehoty od okamihu, od ktorého plynie. Ak sa skončenie pracovného pomeru posunulo na koniec ochrannej doby, podľa tohto názoru sa posunul aj začiatok lehoty na podanie žaloby. Jej dĺžka zostala dva mesiace. Súd túto úvahu uviedol pre úplnosť, dovolanie odmietol. Odlišný výklad veľkého senátu a osobitnú úpravu účinnú od 1. novembra 2022 treba porovnať pri § 77.
+
+*NS SR, uznesenie z 12. decembra 2018, [7Cdo/66/2017](https://obcan.justice.sk/content/public/item/963e15f5-9f0c-4827-ab81-f301164908d8), ECLI:SK:NSSR:2018:6713209683.1, výrok a body 18 až 20 a 22.*
 
 ### § 66 — Výpoveď zamestnancovi so zdravotným postihnutím
 
@@ -448,6 +459,7 @@ Osobitné ustanovenia rozširujú pôsobnosť úpravy aj na situácie s cezhrani
 **Judikatúra (z miestnych zdrojov):**
 
 - *NS SR* [4Cdo/60/2019](https://www.nsud.sk/data/att/ed7/512526.7fafe1.pdf) — 27. 5. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Cdo-60-2019.md)
+  **Zrušený rozsudok.** Ústavný súd SR nálezom IV. ÚS 512/2020 z 20. apríla 2021 (výrok 2, body 62 až 65) rozsudok zrušil a vec vrátil najvyššiemu súdu. Úvahy o hromadnom prepúšťaní v bodoch 28 až 30 citovaného rozsudku neboli rozhodujúce pre posúdenie výpovede. Podľa ústavného súdu samotné porušenie pravidiel hromadného prepúšťania nespôsobuje neplatnosť výpovede.
   > „Právna úprava hromadného prepúšťania vychádza zo základných požiadaviek potreby harmonizácie právneho poriadku Slovenskej republiky s právom Európskej únie, konkrétne zo smernice č. 75/129/EHS a jej novely a zo smernice č. 92/56/EHS. Základným účelom zakotvenia hromadného prepúšťania zamestnancov v Zákonníku práce a v zákone o zamestnanosti nie je len nevyhnutnosť, aby pracovnoprávna úprava odrážala už existujúce spoločenské vzťahy v praxi, ale najmä aby zabezpečila minimálnu ochranu zamestnancov pri uplatnení hromadného prepúšťania zamestnancov zo strany zamestnávateľov v súlade s právom Európskej únie.“
   *Poznámka:* Uvedené smernice boli kodifikované smernicou Rady 98/59/ES o aproximácii právnych predpisov členských štátov týkajúcich sa hromadného prepúšťania.
 
@@ -475,6 +487,22 @@ Prerokovanie je potrebné odlíšiť od súhlasu — zástupcovia zamestnancov n
   > „Z rozhodnutia najvyššieho súdu sp. zn. 1Cdo/72/2006 vyplýva záver, že ustanovenie § 74 Zákonníka práce určuje povinnosť zamestnávateľa vopred prerokovať s príslušným odborovým orgánom (ako zástupcom zamestnancov) výpoveď, ako hmotnoprávnu podmienku platnosti takéhoto právneho úkonu zo strany zamestnávateľa a nesplnenie tejto podmienky spôsobuje v zmysle ustanovenia § 17 ods. 2 Zákonníka práce jeho neplatnosť. Účinky splnenia tejto povinnosti zamestnávateľa nastanú len vtedy, ak žiadosť zamestnávateľa o prerokovanie skončenia pracovného pomeru alebo priložený návrh výpovede k žiadosti o prerokovanie adresovanej príslušnému odborovému orgánu obsahoval náležitosti určené ustanovením § 61 ods. 2 Zákonníka práce, to znamená, že dôvod výpovede musel byť vymedzený tak, aby ho nebolo možné zameniť s iným dôvodom, keďže tento nemožno dodatočne meniť.“
   >
   > „Z uvedeného možno vyvodiť, že účinky splnenia povinnosti zamestnávateľa vopred prerokovať so zástupcami zamestnancov výpoveď v zmysle § 74 ZP nastanú bez ohľadu na prejav vôle zástupcov zamestnancov, ktorým je uvedeným ustanovením poskytnutá iba možnosť vyjadriť sa k výpovedi toho ktorého zamestnanca v rámci zabezpečenia ochrany ich práv“
+
+**Čo sa má prerokovať.** Pri výpovedi pre nadbytočnosť treba odlíšiť informáciu o vývoji zamestnanosti od žiadosti o prerokovanie konkrétnej výpovede. V spore o list z 23. septembra 2014 súdy skúmali, či z podkladov bolo možné nezameniteľne určiť skutkový dôvod výpovede (§ 61 ods. 2). List potrebné údaje neobsahoval a nebol k nemu pripojený ani návrh výpovede, z ktorého by ich bolo možné zistiť. Najvyšší súd nezistil tvrdený odklon od ustálenej praxe a dovolanie odmietol. Z tejto kombinácie nedostatkov nemožno vyvodiť bezvýhradnú povinnosť vždy priložiť osobitný návrh výpovede.
+
+*NS SR, uznesenie z 27. augusta 2020, [5Cdo/95/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=123730), ECLI:SK:NSSR:2020:1315213706.3, výrok a body 10.1 až 12.*
+
+**Čo preukazuje zápisnica.** V ďalšej veci bola o telefonickom rokovaní vyhotovená zápisnica. Členovia kuratória však nemali k dispozícii listinu o výpovedi a podľa skutkových zistení mohli iba vziať na vedomie zámer zamestnávateľa. Najvyšší súd potvrdil záver o nesplnení hmotnoprávnej podmienky platnosti výpovede a dovolanie zamietol. Pri porovnaní s iným prípadom preto treba skúmať aj podklady dostupné účastníkom rokovania. Samotná forma telefonického spojenia nevystihuje dôvod rozhodnutia.
+
+*NS SR, rozsudok z 25. februára 2021, [5Cdo/65/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=124742), ECLI:SK:NSSR:2021:7615204951.1, výrok a body 29 až 34.*
+
+**Ako ďaleko siaha zodpovednosť zamestnávateľa.** V prípade žiadosti zo 7. mája 2015 považoval najvyšší súd povinnosť zamestnávateľa za splnenú. Zdôraznil včasnosť a dostatočnú určitosť žiadosti. Ak zamestnávateľ svoju povinnosť splnil, nemôže ovplyvniť spôsob ani výsledok rokovania zástupcov zamestnancov. Odvolací súd preto nemohol vyvodiť neplatnosť výpovede len zo svojich výhrad k postupu zástupcov. Najvyšší súd jeho rozsudok zrušil a vec mu vrátil. Osobitný režim pri výpovedi danej samotnému zástupcovi zamestnancov pozri pri § 240 ods. 9 a 10.
+
+*NS SR, uznesenie z 19. júna 2019, [8Cdo/92/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=130482), ECLI:SK:NSSR:2019:7115219570.1, výrok a body 43 až 47.*
+
+**Preukázané prerokovanie a písomná žiadosť.** Pri preskúmaní rozsudku 7Cdo/271/2022 ústavný súd rozlíšil absenciu písomnej žiadosti od absencie samotného prerokovania. V posudzovanom prípade zástupkyňa zamestnancov poznala konkrétny dôvod výpovede a mala reálnu možnosť vyjadriť sa k nemu. Za týchto okolností ústavný súd nezistil namietaný odklon od judikatúry a sťažnosť odmietol ako zjavne neopodstatnenú. Tento záver sa týka preukázaného prerokovania. Pri zisťovaní, či nastala zákonná fikcia prerokovania po márnom uplynutí lehoty, treba osobitne skúmať doručenie písomnej žiadosti, na ktoré § 74 viaže začiatok lehoty.
+
+*ÚS SR, uznesenie z 10. januára 2024 [III. ÚS 1/2024-23](https://www.ustavnysud.sk/docDownload/c4a400b6-6267-4c5d-b431-079c285d3f03), ECLI:SK:USSR:2024:3.US.1.2024.1, výrok a body 16 a 19.*
 
 ### § 75 — Pracovný posudok a potvrdenie o zamestnaní
 
@@ -554,7 +582,7 @@ Odstupné je splatné v najbližšom výplatnom termíne po skončení pracovné
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [5Cdo/377/2014](https://www.nsud.sk/data/att/a82/653017.a1d541.pdf) — 29. 11. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Cdo-377-2014.md)
+- *NS SR* [5Cdo/377/2014](https://www.nsud.sk/data/att/a82/653017.a1d541.pdf) — 29. 11. 2016, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Cdo-377-2014.md)
   > „V zmysle vyššie uvedených teoretických úvah dovolací súd rovnako ako súd odvolací dospel k záveru, že ustanovenie § 76 ods. 1 Zákonníka práce bolo a je ustanovením kogentného charakteru. Je tomu tak preto, že toto ustanovenie je bezpochyby prejavom verejného záujmu na ochrane zamestnanca v situácii, kedy prichádza o prácu nie z vlastnej viny, ale z dôvodov, ktoré nastali na strane zamestnávateľa (§ 63 ods. l písm. a/ a b/ Zákonníka práce).“
   >
   > „Citované ustanovenie zakotvuje práva zamestnanca na odstupné v minimálnom rozsahu, ktoré v zákonom stanovených prípadoch musí zamestnávateľ svojmu zamestnancovi vždy poskytnúť.“
@@ -612,6 +640,24 @@ Osobitné pravidlo sa uplatní pri predĺžení trvania pracovného pomeru podľ
   > „Ustanovenie § 77 Zákonníka práce sa však vzťahuje len na vymenované prípady, t. j. ak ku skončeniu pracovného pomeru malo dôjsť niektorým zo spôsobov vypočítaných v § 59 ods. 1 Zákonníka práce, (ak ide o skončenie pracovného pomeru dohodou, výpoveďou, okamžitým skončením, skončením v skúšobnej dobe). Z ustanovenia § 77 Zákonníka práce totiž vyplýva, že ak zamestnanec alebo zamestnávateľ chce dosiahnuť, aby nenastali právne účinky vyplývajúce zo skončenia pracovného pomeru niektorým z týchto vypočítaných spôsobov, musí v lehote dvoch mesiacov podať na súde žalobu na určenie, že právny úkon smerujúci k skončeniu pracovného pomeru je neplatný.“
   >
   > „Z uvedeného teda jednoznačne vyplýva, že naliehavý právny záujem je daný z povahy veci v konaní o neplatné skončenie pracovného pomeru.“
+
+  **Predmet žaloby (body 37 až 39 a 48).** Žalobca napadol platnosť okamžitého skončenia pracovného pomeru. Pri takejto žalobe podľa § 77 nemusel osobitne tvrdiť ani preukazovať naliehavý právny záujem. Súd preto nepovažoval námietku neprípustnosti žaloby za dôvodnú. Tento záver sa viaže na osobitnú žalobu proti skončeniu pracovného pomeru spôsobom uvedeným v § 59 ods. 1.
+
+**Prečo rozhodoval veľký senát.** Ústavný súd zrušil rozsudok najvyššieho súdu z 22. marca 2018 uvedený pri § 64 a vec mu vrátil. Porušenie práva na súdnu ochranu spočívalo v tom, že senát pri rozpore v judikatúre nepostúpil vec veľkému senátu. Zrušujúci nález teda sám neurčil deň uplynutia lehoty. Senát 3 C následne vec postúpil veľkému senátu občianskoprávneho kolégia.
+
+*ÚS SR, nález z 11. októbra 2018 [II. ÚS 332/2018-35](https://www.ustavnysud.sk/docDownload/d61436a9-43a1-4751-975d-5a5202c80dbf), ECLI:SK:USSR:2018:2.US.332.2018.2, výroky 1 a 2 a body 31 a 32.*
+
+*NS SR, uznesenie z 23. mája 2019, [3Cdo/257/2018](https://obcan.justice.sk/content/public/item/fdfeb2b9-6f60-4c8c-9d6e-b6bd8092f3f8), ECLI:SK:NSSR:2019:6713221014.1, výrok a bod 39.*
+
+**Výpočet podľa skoršieho znenia.** V spore štátneho zamestnanca, ktorému bola daná výpoveď 29. októbra 2012, veľký senát použil § 120 zákona č. 400/2009 Z. z. v spojení s vtedajším § 77. Dočasná pracovná neschopnosť, ktorá vznikla počas výpovednej doby, podľa neho neovplyvnila plynutie prekluzívnej lehoty. Tá začala plynúť 1. januára 2013 a uplynula 28. februára 2013. Žaloba z 11. decembra 2013 tak bola oneskorená. Veľký senát dovolanie zamietol.
+
+**Časová hranica výkladu.** Od 1. novembra 2022 upravuje § 77 účinky predĺženia pracovného pomeru výslovne. Pri posúdení podľa prvej vety sa na predĺženie podľa § 64 ods. 2 spravidla neprihliada. Ak sa však pracovný pomer predlžuje podľa § 64 ods. 2 z dôvodu ochrannej doby podľa § 64 ods. 1 písm. a), pri žalobe zamestnanca o neplatnosť skončenia pracovného pomeru výpoveďou treba určiť dva dátumy. Dva mesiace sa počítajú odo dňa uplynutia posledného dňa ochrannej doby. Najneskôr však možno právo uplatniť do šiestich mesiacov odo dňa, keď sa mal pracovný pomer skončiť bez ochrannej doby.
+
+*NS SR, veľký senát, rozsudok z 26. januára 2021, [1VCdo/2/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=124593), ECLI:SK:NSSR:2021:6713221014.1, výrok a body 22 až 25.*
+
+**Ústavný prieskum rozsudku veľkého senátu.** Ústavný súd upozornil na stručnosť odôvodnenia, no prihliadol aj na to, že veľký senát zotrval na výklade podľa R 119/1999. Pri skoršom výklade zdôraznil právnu istotu, keďže dĺžka práceneschopnosti je neistá. Pri druhom výklade išlo o zvýšenú ochranu zamestnanca ako slabšej strany. Obe východiská považoval za ústavne prijateľné. Odmietnutie sťažnosti ako zjavne neopodstatnenej preto nemožno čítať ako záver, že ústava pripúšťala jediný spôsob výpočtu lehoty.
+
+*ÚS SR, uznesenie z 19. októbra 2022 [I. ÚS 545/2022-20](https://www.ustavnysud.sk/docDownload/06f91925-818e-4d62-b4cc-7c0ad3f3a740), ECLI:SK:USSR:2022:1.US.545.2022.1, výrok a body 16 až 23.*
 
 ### § 78 — Neplatné skončenie pracovného pomeru zamestnancom
 
@@ -671,6 +717,42 @@ Ak naopak zamestnanec netrvá na ďalšom zamestnávaní, nastupuje obdobná fik
 - *NS SR* [8CdoPr/1/2026](https://obcan.justice.sk/content/public/item/f4aed3ca-c842-4353-a4af-c659f2cbdeed) — 26. 5. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8CdoPr-1-2026.md)
   > „Dovolací súd poukazuje na to, že právny záver, ktorý urobili súdy v zmysle § 79 ods.1 Zákonníka práce, že: „nemožno od zamestnávateľa spravodlivo požadovať, aby zamestnanca naďalej zamestnával“ musí vyplývať z konkrétnych skutkových okolností. Tieto skutkové okolnosti majú výrazne individuálny charakter.“
 
+**Náhrada za čas nad dvanásť mesiacov a starobný dôchodok.** Pri rozhodovaní o žiadosti zamestnávateľa podľa odseku 2 treba podľa ústavného súdu vychádzať z konkrétneho dôvodu neplatného skončenia pracovného pomeru a skúmať, prečo zamestnávateľ neumožnil zamestnancovi pokračovať v práci. Samotné poberanie starobného dôchodku popri mzde nebráni zamestnávateľovi ďalej prideľovať prácu a zamestnanca pri rozhodovaní o náhrade mzdy bezdôvodne nezvýhodňuje. Ústavný súd odmietol prístup, ktorý vopred vylúčil význam pomerov zamestnávateľa. Napadnutý rozsudok najvyššieho súdu z 26. marca 2019 zrušil a vec mu vrátil na nové rozhodnutie o dovolaní. Výšku náhrady tým sám neurčil.
+
+*ÚS SR, nález z 19. novembra 2019 [I. ÚS 331/2019-46](https://www.ustavnysud.sk/docDownload/e9e41b6c-72d5-4055-b125-881ca8781529), ECLI:SK:USSR:2019:1.US.331.2019.2, výroky 1 a 2 a body 45 až 51 a 54.*
+
+**Rozhodnutie po vrátení veci.** Najvyšší súd po náleze I. ÚS 331/2019 posúdil dovolanie zamestnanca ako prípustné a dôvodné. Zrušil rozsudky odvolacieho aj prvostupňového súdu. Súdu prvej inštancie uložil znovu posúdiť nárok za čas nad dvanásť mesiacov a prihliadnuť na to, že poberanie starobného dôchodku samo osebe zamestnanca nedôvodne nezvýhodňuje. Pri čítaní uznesenia treba odlíšiť opis pôvodného rozhodovania pred nálezom od vlastných záverov dovolacieho súdu v bodoch 29 až 31.
+
+*NS SR, uznesenie z 25. novembra 2021, [3Cdo/2/2020](https://obcan.justice.sk/content/public/item/4ce8c6a2-a403-428c-877d-a4842e5c9705), ECLI:SK:NSSR:2021:1409205891.2, výrok a body 23, 24 a 27 až 31.*
+
+**Odlišné skutkové okolnosti a rozsah dovolacieho prieskumu.** V inom spore zamestnanec požiadal o starobný dôchodok až po výpovedi. Pri posúdení náhrady za čas nad dvanásť mesiacov nižšie súdy zohľadnili aj vyplatenie odstupného a odchodného a to, že sa zamestnanec nesnažil inak zamestnať. Dovolacia otázka sa sústredila na dôchodkový vek, poberanie dôchodku a absenciu príjmu z práce. Najvyšší súd vysvetlil, prečo rozhodnutie odvolacieho súdu nezáviselo len od takto vymedzenej otázky, a dovolanie odmietol. Ústavný súd v tomto postupe nezistil svojvôľu ani formalizmus a sťažnosť odmietol. Z procesného výsledku nemožno vyvodiť, že poberanie dôchodku samo osebe odôvodňuje zníženie náhrady.
+
+**Časová pôsobnosť.** V porovnávaných sporoch išlo o výpovede z januára 2009 a júla 2008. Vtedy § 79 ods. 2 upravoval možnosť zníženia alebo nepriznania náhrady na žiadosť zamestnávateľa pri prekročení dvanástich mesiacov. Hranicu 36 mesiacov uvedenú v znení k 1. septembru 2026 vtedajšie znenia neobsahovali. Pri použití týchto rozhodnutí preto treba osobitne overiť rozhodné znenie zákona.
+
+*NS SR, uznesenie z 29. januára 2025, [3CdoPr/6/2024](https://obcan.justice.sk/content/public/item/e725330c-7881-4447-90a6-497d9cc6fc16), ECLI:SK:NSSR:2025:1208224838.5, výrok I a body 31 až 37.*
+
+*ÚS SR, uznesenie zo 17. júla 2025 [III. ÚS 410/2025-55](https://www.ustavnysud.sk/docDownload/21cbc49c-0b86-4c07-8be2-c30572e3edd0), ECLI:SK:USSR:2025:3.US.410.2025.1, výrok a body 2 a 14 až 18.*
+
+**Náhrada mzdy a vymeriavací základ na nemocenské.** V spore o nemocenské najvyšší správny súd odlíšil mzdu za vykonanú prácu od náhrady mzdy z neplatného skončenia pracovného pomeru. Za rok 2018 zamestnankyňa u zamestnávateľa prácu nevykonávala. Pri určení vymeriavacieho základu podľa § 139a zákona č. 461/2003 Z. z. preto súd odmietol vychádzať z nevyplatenej mzdy podľa platového dekrétu. Rozhodujúce bolo, za ktoré mesiace bola náhrada skutočne vyplatená. Súd prihliadol aj na dobrovoľné plnenie zamestnávateľa a kasačnú sťažnosť zamietol.
+
+*NSS SR, rozsudok z 15. augusta 2025, [7Ssk/26/2025](https://obcan.justice.sk/content/public/item/04240237-7391-46cd-b9ac-1ef9ff8e93cc), ECLI:SK:NSSSR:2025:8023200141.1, výrok I a body 2, 15 až 18 a 27.*
+
+**Priradenie plnenia ku konkrétnym mesiacom.** Ústavný súd pri preskúmaní tohto rozsudku rozlíšil náhradu vyplatenú dobrovoľne za október 2013 až september 2014 a súdom priznanú náhradu za október 2014 až marec 2015. Ani jedno plnenie nepripadalo na rozhodujúci rok 2018. Sťažnosť odmietol ako zjavne neopodstatnenú. Predmetom prieskumu bol výpočet dávky sociálneho poistenia, preto z výsledku nemožno vyvodiť všeobecné časové obmedzenie náhrady mzdy na osemnásť mesiacov.
+
+*ÚS SR, uznesenie z 28. januára 2026 [II. ÚS 50/2026-19](https://www.ustavnysud.sk/docDownload/8d1e3b7d-d029-4afb-81fc-604957f5f834), ECLI:SK:USSR:2026:2.US.50.2026.1, výrok a body 21 až 26 a 30.*
+
+**Neplatnosť okamžitého skončenia a ďalšie zamestnávanie (ods. 1).** Súd prvej inštancie vyslovil neplatnosť okamžitého skončenia pre nedostatky pri doručovaní. Zároveň určil, že pracovný pomer sa skončí právoplatnosťou rozsudku. Nárok na náhradu mzdy vylúčil na samostatné konanie. Každý z týchto výrokov tak mal iný predmet.
+
+V dovolaní zamestnanec vychádzal zo straty dôvery medzi ním a bezprostredným nadriadeným. Podľa najvyššieho súdu však zistenia presahovali ich osobný vzťah. Preukázané vyhrážanie a zastrašovanie na pracovisku zakladali konkrétne bezpečnostné riziko aj pri posudzovaní možnosti práce na inom pracovisku toho istého zamestnávateľa. Najvyšší súd dovolanie odmietol. Z jeho odôvodnenia nemožno vyvodiť, že by na skončenie pracovného pomeru postačovalo samotné vyhlásenie zamestnávateľa o strate dôvery.
+
+*NS SR, uznesenie z 26. mája 2026, [8CdoPr/1/2026](https://obcan.justice.sk/content/public/item/f4aed3ca-c842-4353-a4af-c659f2cbdeed), ECLI:SK:NSSR:2026:7123212422.1, výrok a body 1 až 2, 7 a 9 až 11.*
+
+**Žiadosť o zníženie náhrady a možnosť pokračovať v práci (ods. 2).** V spore vodiča zamestnávateľ namietal okrem iného neplatnosť dokladov potrebných na výkon práce. Podľa zistení nižších súdov mal zamestnanec pri oznámení, že trvá na ďalšom zamestnávaní, potrebné doklady. Zamestnávateľ ho nevyzval na ich predloženie ani na nástup do práce a neumožnil mu pokračovať v práci. Nižšie súdy dôvody na zníženie náhrady za čas nad dvanásť mesiacov nezistili. Najvyšší súd odlíšil nesúhlas s týmto hodnotením od vymedzenia právnej otázky a konkrétneho odklonu od ustálenej praxe. Dovolanie odmietol.
+
+**Časová poznámka k bodu 28.** Pri porovnaní so staršou judikatúrou treba zohľadniť, že výslovný pokyn prihliadať najmä na zamestnanie inde, druh práce, dosiahnutý zárobok alebo dôvod nezapojenia do práce už nové znenie odseku 2 neobsahovalo. Zmenu zaviedol čl. I bod 56 zákona č. 348/2007 Z. z. s účinnosťou podľa čl. VII od 1. septembra 2007. Rok 2008 uvedený pri tejto zmene v bode 28 uznesenia sa s vyhláseným znením novely nezhoduje.
+
+*NS SR, uznesenie z 23. apríla 2024, [6CdoPr/6/2023](https://obcan.justice.sk/content/public/item/84152bdb-00e5-4405-a449-ceaee49e8bea), ECLI:SK:NSSR:2024:2519202266.1, výrok a body 26 až 28 a 31.*
+
 ### § 80 — Neplatná dohoda o skončení pracovného pomeru
 
 > **§ 80**
@@ -709,6 +791,10 @@ Osobitnú pozornosť si zasluhuje povinnosť dodržiavať liečebný režim poč
 Povinnosť mlčanlivosti (písm. f)) chráni oprávnené záujmy zamestnávateľa pred šírením citlivých informácií získaných pri výkone práce, výslovne sa však nevzťahuje na oznamovanie kriminality alebo inej protispoločenskej činnosti — táto výnimka zosúlaďuje pracovnoprávnu úpravu s ochranou oznamovateľov (whistleblowerov). Napokon oznamovacia povinnosť ohľadom zmien osobných údajov (písm. g)) umožňuje zamestnávateľovi plniť si vlastné evidenčné a odvodové povinnosti voči orgánom verejnej správy a zdravotným poisťovniam.
 
 ---
+
+**Ochrana zvereného majetku pri expedícii.** Trestný súd spojil povinnosť podľa písm. e) s konkrétnou pracovnou náplňou a smernicami o vydávaní tovaru po zaplatení. Zamestnankyňa svojimi úkonmi rozhodovala o expedícii, a preto mala reálnu možnosť chrániť zverený majetok. Súd tento záver použil pri posudzovaní povinnosti podľa § 237 Trestného zákona.
+
+*Krajský súd v Bratislave, rozsudok zo dňa 11. 1. 2018, [4To/99/2017](https://obcan.justice.sk/content/public/item/209d5748-9da1-4018-9c10-a7fa37e55820), ECLI:SK:KSBA:2018:1316010886.1.*
 
 ### § 82 — Základné povinnosti vedúcich zamestnancov
 

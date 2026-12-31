@@ -51,6 +51,10 @@ Odsek 2 upravuje spôsob dohodnutia mzdových podmienok — buď kolektívnou zm
 
 Odsek 3 vymedzuje obsahovú náplň mzdových podmienok — formy odmeňovania, výšku základnej zložky mzdy a ďalšie zložky plnení vrátane podmienok ich poskytovania. Základná zložka mzdy sa viaže buď na odpracovaný čas (časová mzda), alebo na dosiahnutý výkon (úkolová mzda), čo sú dve tradičné formy odmeňovania, na ktoré môžu nadväzovať ďalšie mzdové zložky (napr. osobné ohodnotenie, prémie, odmeny).
 
+**Odkaz na provízny poriadok.** Súd v bode 56 rozlíšil dohodu o konkrétnych mzdových podmienkach a odkaz na interný predpis. V jednej zmluve sa odkaz na kolektívnu zmluvu týkal výplatného termínu a zvýhodnení, nie sporných zložiek odmeny. V druhej bol odkaz na provízny poriadok, ktorý súčasťou kolektívnej zmluvy nebol. Námietku zamestnávateľa súd vyhodnotil ako nedôvodnú.
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 3. 2. 2022, [24S/57/2020](https://obcan.justice.sk/content/public/item/ab94c648-5fa4-4adf-9f4a-31077d69d4f0), ECLI:SK:KSBB:2022:6020200155.2.*
+
 ### § 119a — Odmeňovanie za rovnakú prácu alebo za prácu rovnakej hodnoty
 
 > **§ 119a**
@@ -110,6 +114,10 @@ Odseky 7 a 8 sú technické — upravujú zaokrúhľovanie vypočítaných súm 
 - *NSS SR* [6Ssk/52/2024](https://obcan.justice.sk/content/public/item/198b8fd4-b4f4-494e-80e4-6cf512f464ba) — 12. 12. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-52-2024.md)
   > „V prejednávanej veci preto bolo pre posúdenie skutočného stavu veci rozhodným platné znenie pracovných zmlúv dotknutých zamestnancov, ktoré dávalo žalobcovi (zamestnávateľovi) moc (rozumej oprávnenie) vyžadovať od zamestnancov výkon činnosti zodpovedajúcej vyššiemu stupňu náročnosti práce.“
   *Poznámka:* Pasáž sa týka priradenia stupňa náročnosti pracovnému miestu podľa druhu práce dohodnutého v pracovnej zmluve (§ 120 ods. 3).
+
+**Kategórie zamestnancov a stupne náročnosti.** Podľa bodu 57 kolektívna zmluva rozdelila zamestnancov do kategórií, chýbala však dohoda s odborovou organizáciou o ich konkrétnom odmeňovaní. Súd preto vychádzal z povinnosti určiť stupeň podľa najnáročnejšej požadovanej činnosti. Zamestnávateľ nespochybnil zistenie o mzde nižšej než príslušný minimálny mzdový nárok.
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 3. 2. 2022, [24S/57/2020](https://obcan.justice.sk/content/public/item/ab94c648-5fa4-4adf-9f4a-31077d69d4f0), ECLI:SK:KSBB:2022:6020200155.2.*
 
 ### § 121 — Mzda za prácu nadčas
 
@@ -528,6 +536,20 @@ Odsek 8 upravuje odvodenie priemerného mesačného čistého zárobku (použív
 
 - *NS SR* [4CdoPr/3/2025](https://obcan.justice.sk/content/public/item/37435143-92a9-4853-94f8-8d0488ce825f) — 25. 2. 2026, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4CdoPr-3-2025.md)
   > „Najvyšší súd je názoru, že odvolací súd správne vychádzal zo skutočnosti, že práve oznámenie zamestnanca, že trvá na ďalšom zamestnávaní je determinantom rozhodujúceho obdobia v zmysle § 134 ods. 2 Zákonníka práce.“
+
+**Ktorý štvrťrok je rozhodujúci pri oznámení zamestnanca (§ 79 ods. 1).** Oznámenie, že zamestnanec trvá na ďalšom zamestnávaní, bolo zamestnávateľke doručené 2. septembra 2019. Priemerný zárobok sa preto zisťoval v treťom štvrťroku z údajov za druhý štvrťrok 2019. Zamestnanec si síce uplatnil náhradu až od 1. decembra 2019, tento dátum však podľa najvyššieho súdu neposunul rozhodujúce obdobie na tretí štvrťrok. Súd neprijal ani argument založený na predpokladanom uplynutí výpovednej doby a dovolanie zamestnávateľky zamietol.
+
+*NS SR, rozsudok z 25. februára 2026, [4CdoPr/3/2025](https://obcan.justice.sk/content/public/item/37435143-92a9-4853-94f8-8d0488ce825f), ECLI:SK:NSSR:2026:3519203566.1, výrok a body 3, 25, 30, 34, 35, 37 a 38.*
+
+**Náhrada za viac štvrťrokov a hranice ústavného prieskumu.** Od otázky, ktorý okamih určuje východiskové obdobie, treba odlíšiť otázku, či možno s rovnakou sumou počítať počas celého sporného obdobia. Podľa opisu v bode 6 uznesenia ústavného súdu najvyšší súd požadoval zisťovanie zárobku za jednotlivé štvrťroky a použitie výsledku v nasledujúcom štvrťroku. Pri nedostatku odpracovaného času išlo o pravdepodobný zárobok. Ústavný súd skúmal najmä námietku, že vec mala byť postúpená veľkému senátu. Skoršie rozhodnutia označené sťažovateľom priamo neriešili voľbu medzi jednou sumou a výpočtom po štvrťrokoch. Ústavný súd preto nezistil namietaný odklon a sťažnosť odmietol ako zjavne neopodstatnenú. O konečnej výške náhrady nerozhodoval.
+
+**Pozor na znenie odseku 3.** Bod 6 pri opise veci uvádza 21 dní. Pri výpočte za obdobie od marca 2012 do marca 2014 treba overiť dobové znenie. V porovnaných zneniach pre toto obdobie sa uvádzalo 22 dní alebo 170 hodín. Hranica 21 dní alebo 168 hodín je v znení účinnom od 1. mája 2018.
+
+*ÚS SR, uznesenie z 31. marca 2026 [III. ÚS 218/2026-15](https://www.ustavnysud.sk/docDownload/53a3741c-14b1-41d6-896c-e709e0775b2a), ECLI:SK:USSR:2026:3.US.218.2026.1, výrok a body 6, 7, 16 až 19 a 22.*
+
+**Doplatok náhrady za dovolenku.** V bode 58 súd odmietol námietku proti doplatku náhrady vypočítanej z priemerného zárobku zodpovedajúceho minimálnemu mzdovému nároku. Zamestnávateľ ju založil na rovnakom predpoklade ako námietku proti doplatku mzdy, že nebol povinný určiť stupeň náročnosti práce. Tento predpoklad súd odmietol už v bode 57.
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 3. 2. 2022, [24S/57/2020](https://obcan.justice.sk/content/public/item/ab94c648-5fa4-4adf-9f4a-31077d69d4f0), ECLI:SK:KSBB:2022:6020200155.2.*
 
 ### § 135 — Prechodné ustanovenie k zisťovaniu priemerného zárobku
 

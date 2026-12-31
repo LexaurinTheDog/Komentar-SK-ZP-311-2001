@@ -25,6 +25,10 @@
 - <a name="jud-sk-163386"></a>*NS SR* [6Cdo/449/2013](https://www.nsud.sk/data/att/692/611895.b5f3bd.pdf#page=11) — 2015-09-29, PDF, s. 11 · [karta rozhodnutia](judikatura/NS-SR-6Cdo-449-2013.md)
   > „Za nesprávny, odporujúci ustanoveniu § 1 ods. 4 Zákonníka práce treba považovať aj právny názor odvolacieho súdu, podľa ktorého právny úkon vyplývajúci z pracovnoprávnych vzťahov urobený v rozpore s dobrými mravmi nie je neplatný, keďže Zákonník práce takýto právny úkon nepostihuje neplatnosťou.“
 
+  **Subsidiárne použitie § 39 Občianskeho zákonníka.** V spore o výpoveď z 11. septembra 2006 najvyšší súd považoval postup zamestnávateľa pri využití inštitútu vymenovania a odvolania za zneužitie práva. V bode 6 sa súd odvolal na § 1 ods. 4 a vysvetlil, že § 17 Zákonníka práce sám osebe nevylučuje použitie všeobecných ustanovení Občianskeho zákonníka tam, kde daný prípad Zákonník práce priamo nerieši. Výpoveď preto posúdil ako neplatnú pre rozpor s dobrými mravmi. **Časová súvislosť.** V deň výpovede, 11. septembra 2006, mal § 1 iba tri odseky a odkaz na Občiansky zákonník obsahoval odsek 2. Odkaz na odsek 4 v citácii zachováva označenie použité súdom v roku 2015. [S. 10–11, najmä bod 6 na s. 11](https://www.nsud.sk/data/att/692/611895.b5f3bd.pdf#page=10)
+
+  Historická citácia. [Znenie ku dňu rozhodnutia](https://static.slov-lex.sk/static/SK/ZZ/2001/311/20150901.html#paragraf-1) sa líši od znenia komentára v odsekoch 1 a 2. [Slov-Lex k 11. 9. 2006](https://www.slov-lex.sk/static/SK/ZZ/2001/311/20060701.html)
+
 **Výklad:**
 
 Ustanovenie § 1 je kľúčové pre celé pracovné právo, pretože definuje jeho predmet úpravy prostredníctvom pojmu závislej práce. Odsek 2 stanovuje tri definičné znaky závislej práce: vzťah nadriadenosti a podriadenosti, osobný výkon práce zamestnancom a výkon podľa pokynov zamestnávateľa v jeho mene. Tieto znaky slúžia ako kritérium na odlíšenie pracovnoprávneho vzťahu od iných zmluvných vzťahov, najmä od občianskoprávnych a obchodnoprávnych zmlúv o dielo alebo príkazných zmlúv.
@@ -34,6 +38,14 @@ Odsek 3 obsahuje výslovný zákaz tzv. "švarcsystému" — obchádzania pracov
 Odsek 4 zakotvuje subsidiárnu pôsobnosť Občianskeho zákonníka na pracovnoprávne vzťahy, pokiaľ Zákonník práce v prvej časti neustanovuje inak — ide o všeobecné ustanovenia (napr. o právnych úkonoch, premlčaní, zodpovednosti), ktoré dopĺňajú špecifickú úpravu pracovného práva tam, kde táto chýba.
 
 Odsek 6 vyjadruje jednu zo základných zásad pracovného práva — zásadu "výhodnosti" (priaznivosti) v prospech zamestnanca. Účastníci pracovnoprávneho vzťahu sa môžu od zákona odchýliť len v prospech zamestnanca, nie v jeho neprospech, pokiaľ zákon výslovne odchýlenie nezakazuje alebo z povahy ustanovenia nevyplýva jeho kogentnosť.
+
+**Závislá práca na dohodu podľa úpravy z roku 2011.** Pri skladových prácach vykonávaných podľa potreby súdy spojili výnimku podľa vtedajšieho § 1 ods. 3 s podmienkami konkrétnej dohody podľa § 223 ods. 1. Na použitie dohody o vykonaní práce nestačil súhlas zmluvných strán. Opakované činnosti v sklade nemali v dohode určený výsledok práce.
+
+*NS SR, rozsudok zo dňa 11. 6. 2013, [3Sžo/4/2013](https://www.nsud.sk/ws/opendata.php?getDecision&id=174915), ECLI:SK:NSSR:2013:7012200313.1.*
+
+**Subsidiárne posúdenie určitosti.** V bode 55 správny súd použil cez § 1 ods. 4 na dohodu o mieste výkonu práce § 37 ods. 1 Občianskeho zákonníka. Po závere o neplatnosti dojednania posúdil splnenie povinnosti dohodnúť miesto výkonu práce podľa § 43 ods. 1 písm. b).
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 3. 2. 2022, [24S/57/2020](https://obcan.justice.sk/content/public/item/ab94c648-5fa4-4adf-9f4a-31077d69d4f0), ECLI:SK:KSBB:2022:6020200155.2.*
 
 ### § 2 — Pôsobnosť na osobitné vzťahy štátnej služby, verejnej funkcie a športu
 
@@ -248,15 +260,19 @@ Odsek 3 definuje pojem vedúceho zamestnanca ako zamestnanca oprávneného uklad
 **Judikatúra (z miestnych zdrojov):**
 
 - *NSS SR* [6Ssk/55/2022](https://obcan.justice.sk/content/public/item/2063165a-e476-4213-8ee5-7d255a9cab76) — 28. 2. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-55-2022.md)
-  > „V mene zamestnávateľa-právnickej osoby sú oprávnení robiť právne úkony v … pracovnoprávnych vzťahoch okrem štatutárnych orgánov aj ďalší vedúci jednotlivých organizačných útvarov, ktorí sú oprávnení v mene zamestnávateľa uskutočňovať právne úkony len v rozsahu svojho funkčného oprávnenia stanoveného organizačnými predpismi.“
+  > „V mene zamestnávateľa-právnickej osoby sú oprávnení robiť právne úkony v pracovnoprávnych vzťahoch okrem štatutárnych orgánov aj ďalší vedúci jednotlivých organizačných útvarov, ktorí sú oprávnení v mene zamestnávateľa uskutočňovať právne úkony len v rozsahu svojho funkčného oprávnenia stanoveného organizačnými predpismi.“
   >
   > „Pojem „vedúci zamestnanec" podľa § 9 Zákonníka práce má síce kogentnú povahu, ale zamestnávateľ má podstatný vplyv na určenie okruhu vedúcich zamestnancov tým, že sám určuje svoju organizačnú štruktúru vo svojich vnútorných predpisoch.“
   >
   > „Vedúci zamestnanec má v pracovnom práve osobitné právne postavenie. Ako fyzická osoba plní nielen úlohy zamestnanca, ale aj úlohy zamestnávateľa. Ich pracovná pozícia je určitým „medzistupňom" medzi právnym statusom zamestnávateľa a právnym statusom zamestnanca.“
+
+  **Kedy ide o vedúceho zamestnanca (body 41 až 45).** Pri vyšetrovanom pracovnom úraze súd skúmal, kto sústavne organizoval a kontroloval prácu skupiny a mohol jej členom dávať záväzné pokyny. Tieto právomoci vedúceho skupiny vyplývali aj z technického protokolu. Samotné jednorazové oprávnenie zastaviť prácu pri vzniku určitej situácie by nestačilo. Kasačný súd rozsudok správneho súdu zrušil a vec mu vrátil.
 - *NS SR* [2Cdo/180/2021](https://obcan.justice.sk/content/public/item/707ab96e-5d08-41b8-9458-441c818d4497) — 29. 6. 2022, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Cdo-180-2021.md)
-  > „Riadenie a organizácia práce zamestnancov patrí k základným právam zamestnávateľa, ktoré mu vyplývajú z pracovnoprávnych vzťahov. Okrem iného je zamestnávateľ oprávnený riadiť a organizovať prácu zamestnancov a k tomuto účelu im vydávať záväzné pokyny … Týmito pokynmi zamestnávateľ stanovuje svoje vnútorné usporiadanie, vnútornú organizačnú štruktúru, organizáciu a kompetencie jednotlivých útvarov, právomoc a podriadenosť jednotlivých organizačných celkov a pod.“
+  > „Riadenie a organizácia práce zamestnancov patrí k základným právam zamestnávateľa, ktoré mu vyplývajú z pracovnoprávnych vzťahov. Okrem iného je zamestnávateľ oprávnený riadiť a organizovať prácu zamestnancov a k tomuto účelu im vydávať záväzné pokyny (§ 9 ods. 3 Zákonníka práce). Týmito pokynmi zamestnávateľ stanovuje svoje vnútorné usporiadanie, vnútornú organizačnú štruktúru, organizáciu a kompetencie jednotlivých útvarov, právomoc a podriadenosť jednotlivých organizačných celkov a pod.“
   >
   > „Pre posúdenie povahy tohto riadiaceho aktu je rozhodujúci jeho obsah; ak je týmto aktom vymedzovaná vnútorná štruktúra zamestnávateľa, ide - bez ohľadu na názov - o záväzný pokyn v zmysle ustanovenia § 9 ods. 3 Zákonníka práce.“
+
+  **Kto rozhoduje o organizačnej zmene (body 44.2 až 47).** V bode 45 súd preberá úvahy z rozsudku 4 Cdo 139/2021 a v bode 46 sa s nimi výslovne stotožňuje. Pri posúdení právomoci konateľov vychádzal z obsahu opatrenia. Vnútornú organizáciu práce posudzoval podľa § 9 Zákonníka práce. Námietka, že na prijatie zmeny bol potrebný súhlas väčšiny konateľov podľa pravidiel obchodného vedenia spoločnosti, neuspela.
   *Poznámka:* Ide o závery iného senátu najvyššieho súdu (sp. zn. 4Cdo/139/2021), s ktorými sa senát rozhodujúci vec výslovne stotožnil.
 
 ### § 10 — Účinky prekročenia oprávnenia konať za zamestnávateľa
@@ -310,6 +326,8 @@ Odseky 4 a 5 upravujú prísny zákaz detskej práce s taxatívne vymedzenými v
 
 - *NSS SR* [8Sfk/20/2025](https://obcan.justice.sk/content/public/item/284210d2-5ead-4d68-a816-985218452097) — 28. 10. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-8Sfk-20-2025.md)
   > „Zákonník práce za zamestnanca považuje každú fyzickú osobu, ktorá vykonáva závislú prácu v pracovnoprávnych vzťahoch, vrátane dohôd o prácach vykonávaných mimo pracovného pomeru (§ 1 ods. 3, ods. 5 Zákonníka práce), ktoré sa podľa Zákonníka práce majú uzatvárať len výnimočne, a to na zabezpečenie potrieb zamestnávateľa (§ 223 ods. 1 Zákonníka práce). V porovnaní s pracovným pomerom, v prípade dohôd o prácach vykonávaných mimo pracovného pomeru ide o kvalitatívne odlišný pracovnoprávny vzťah, ktorý má voči pracovnému pomeru doplnkový charakter. Uzavretím dohody nevzniká pracovný pomer, zakladá sa však pracovnoprávny vzťah.“
+
+  **Zastupovanie pred správnym súdom (body 15 až 22).** Pri výnimke z povinného zastúpenia advokátom súd uznal aj pracovnoprávny vzťah založený dohodou o pracovnej činnosti. Samotné nepreukázanie registrácie v Sociálnej poisťovni podľa súdu nemenilo postavenie zamestnanca na účely § 49 ods. 1 SSP. Uznesenie o odmietnutí žaloby zrušil. Po vrátení veci mal správny súd preveriť, či vzťah trvá aj v čase ďalšieho konania a rozhodovania. Žalobca musí počas celého konania zabezpečiť, aby zaňho konal zamestnanec s vysokoškolským právnickým vzdelaním druhého stupňa.
 - *NSS SR* [6Ssk/4/2021](https://obcan.justice.sk/content/public/item/d5738a7e-b0ab-4590-ab48-b791a51229e8) — 21. 9. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-4-2021.md)
   > „Najvyšší správny súd uvádza, že kľúčovou skutočnosťou, potrebnou na to, aby fyzická osoba nadobudla status zamestnanca je predovšetkým existencia (pracovno)právneho vzťahu, ktorý však vzniká najskôr uzatvorením pracovnej zmluvy alebo dohody o práci vykonávanej mimo pracovného pomeru (teda aj dohody o pracovnej činnosti podľa § 228a zákona č. 311/2001 Z. z.), ak zákon č. 311/2001 Z. z. alebo osobitný predpis neustanovuje inak. Tomu potom zodpovedá definícia zamestnanca obsiahnutá v § 11 ods. 1 zákona č. 311/2001 Z. z., podľa ktorej zamestnancom je fyzická osoba, ktorá v pracovnoprávnych vzťahoch, a ak to ustanovuje osobitný predpis, aj v obdobných pracovných vzťahoch vykonáva pre zamestnávateľa závislú prácu.“
 
@@ -377,9 +395,9 @@ Odseky 7 až 9 upravujú mechanizmus ochrany práv zamestnanca — právo podať
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [6Cdo/121/2018](https://www.nsud.sk/data/att/6f3/513765.27131e.pdf) — 29. 4. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Cdo-121-2018.md)
+- *NS SR* [6Cdo/121/2018](https://www.nsud.sk/data/att/6f3/513765.27131e.pdf) — 29. 4. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-6Cdo-121-2018.md)
   > „Zo záverov vyššie označeného judikátu najvyššieho súdu totiž vyplýva, že jedným z predpokladov diskriminačného konania a porušenia povinnosti zamestnávateľa zaobchádzať so zamestnancami v súlade so zásadou rovnakého zaobchádzania v oblasti odmeňovania je, že výlučným dôvodom nevyplatenia odmien zamestnancovi je skutočnosť, že zamestnanec podal na zamestnávateľa sťažnosť.“
-- *NS SR* [6Cdo/449/2013](https://www.nsud.sk/data/att/692/611895.b5f3bd.pdf) — 29. 9. 2015, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Cdo-449-2013-6106215956-1.md)
+- *NS SR* [6Cdo/449/2013](https://www.nsud.sk/data/att/692/611895.b5f3bd.pdf) — 29. 9. 2015, uznesenie · [karta rozhodnutia](judikatura/NS-SR-6Cdo-449-2013-6106215956-1.md)
   > „Dovolací súd, vychádzajúc z vyššie uvedeného, dospel k záveru, že odvolací súd mal platnosť výpovede pre rozpor s dobrými mravmi skúmať najmä z týchto hľadísk a že pokiaľ tak neurobil nemohol na vec ani správne aplikovať ustanovenie Čl. 2 a § 13 ods. 3 Zákonníka práce. Odvolací súd mal na základe výsledkov vykonaného dokazovania (aj z hľadiska postupnosti úkonov a ich časového sledu) ustáliť, či žalovaná v procese dania výpovede (ne)konala za účelom, aby mohla voči žalobcovi uplatniť výpovedný dôvod podľa § 63 ods. 1 písm. d/ bod 2. Zákonníka práce a podľa toho vyvodiť záver, či forma správania sa žalovanej ňou použitá (ne)vykazuje znaky zneužitia práva a či výpoveď z pracovného pomeru ako výsledok takéhoto konania, hoci naoko súladná s objektívnym právom, (ne)môže byť považovaná za právny úkon urobený v súlade s dobrými mravmi alebo nie a teda za právny úkon, ktorému (ne)možno poskytnúť ochranu.“
   *Poznámka:* Rozhodnutie sa týka § 13 ods. 3 Zákonníka práce v znení účinnom v čase rozhodovania (výkon práv v súlade s dobrými mravmi, zákaz zneužitia práv).
 
@@ -397,6 +415,8 @@ Ustanovenie zakotvuje výlučnú právomoc súdov na rozhodovanie individuálnyc
 
 - *NSS SR* [19SVs/3/2024](https://obcan.justice.sk/content/public/item/18a0bb25-b70f-45d2-ae97-74c2ce010ab9) — 9. 12. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-19SVs-3-2024.md)
   > „Podľa § 14 Zákonníka práce spory z pracovnoprávnych vzťahov síce rozhodujú súdy, to však znamená, že súd môže rozhodovať len o tom, či sa úraz považuje za pracovný na účely pracovnoprávnych predpisov. Pretože však pojem pracovného úrazu na účely zákona č. 461/2003 Z. z. nie je viazaný na to, či sa úraz považuje za pracovný podľa Zákonníka práce, a netýka sa len osôb, ktoré sú v pracovnoprávnych vzťahoch podľa Zákonníka práce, súd rozhodujúci v pracovnoprávnych sporoch na základe § 14 Zákonníka práce nemá právomoc rozhodovať o tom, či určitý úraz je pracovným úrazom na účely § 8 zákona č. 461/2003 Z. z.“
+
+  **Hranice právomoci (body 14, 21 a 32).** Rozhodnutie pracovnoprávneho súdu o povahe úrazu podľa Zákonníka práce samo osebe neurčuje výsledok dávkového konania. Sociálna poisťovňa musí splnenie podmienok podľa zákona o sociálnom poistení posúdiť samostatne. K skoršiemu prípadu, v ktorom sa civilné konanie o určení pracovného úrazu skončilo bez vecného rozhodnutia, pozri [7Sžsk/26/2021](judikatura/NSS-SR-7Sžsk-26-2021.md), body 43 a 44.
 - *NSS SR* [7Ssk/50/2023](https://obcan.justice.sk/content/public/item/9e901f78-c76f-4327-8a0b-d61ef2465fa5) — 29. 1. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-50-2023.md)
   > „Takouto liberáciou však nemôže byť len samotný prejav (vyhlásenie) zamestnávateľa, že odmieta zodpovednosť za pracovný úraz. Naopak, zamestnávateľ musí preukázať zákonné podmienky takejto liberácie. Pretože tie sú pre pracovnoprávne vzťahy upravené práve v Zákonníku práce a zákon č. 461/2003 Z.z. na ne len odkazuje, patrí o samotnej liberácii rozhodovať súdu v zmysle § 14 Zákonníka práce, takže tu ide o pravú predbežnú otázku zmysle § 198 ods. 1 zákona č. 461/2003 Z.z.“
 
@@ -704,7 +724,12 @@ Táto taxatívnosť má zásadný praktický význam — vo všetkých ostatnýc
 - *NS SR* [3Cdo/257/2018](https://obcan.justice.sk/content/public/item/fdfeb2b9-6f60-4c8c-9d6e-b6bd8092f3f8) — 23. 5. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Cdo-257-2018.md)
   > „Ustanovenie § 36 Zákonníka práce, ktoré zaraďuje lehotu uvedenú v § 77 Zákonníka práce k prekluzívnym lehotám, obsahuje taxatívny výpočet tých právnych vzťahov, pri ktorých zákonodarca zreteľne dáva prednosť záujmu na stabilite vzťahov zamestnanca a zamestnávateľa pred neistotou, s ktorou je spojené spochybnenie podmienok zániku týchto vzťahov. Ak sa právo uplatnilo po uplynutí ustanovenej lehoty, súd prihliadne (musí prihliadnuť) na zánik práva, aj keď to účastník konania nenamietne.“
 - *NS SR* [3Cdo/29/2017](https://obcan.justice.sk/content/public/item/1802b0a9-02d2-4c6a-bdd0-6dc2adeaa12c) — 22. 3. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Cdo-29-2017.md)
+  **Zrušený rozsudok.** Ústavný súd SR nálezom II. ÚS 332/2018 z 11. októbra 2018 (výrok 2, body 32 až 35) rozsudok zrušil a vec vrátil pre nepostúpenie veci veľkému senátu. O plynutí lehoty následne rozhodol veľký senát NS SR rozsudkom sp. zn. 1VCdo/2/2019 z 26. januára 2021 (body 23 až 25). Pri výpovedi z 29. októbra 2012 v štátnozamestnaneckom pomere dočasná pracovná neschopnosť počas výpovednej doby neovplyvnila plynutie dvojmesačnej lehoty na podanie žaloby. Veľký senát dovolanie zamietol.
   > „Základným účelom inštitútu preklúzie je pôsobiť na subjekty právnych vzťahov, aby v primeraných lehotách uplatňovali svoje práva (nároky) a zároveň aj zabrániť tomu, aby ani jedna strana týchto vzťahov nebola vystavená právnej neistote po časovo neprimeranú dobu. Preklúzia znamená zánik práva neuplatnením v zákonom stanovenom čase, ktorý nastáva len v zákonom stanovených prípadoch.“
+
+**Zánik práva a predbežná otázka (§ 77).** Pri výpovedi z 27. júla 2015 vyšli súdy nižších inštancií z toho, že po márnom uplynutí lehoty na podanie žaloby podľa § 77 už nemožno platnosť výpovede skúmať ani ako predbežnú otázku. Tento následok podľa nich nemožno obísť ani námietkou absolútnej neplatnosti. Najvyšší súd ich úvahy zhrnul v bode 31 a v bode 31.1 doplnil odkazy na doktrínu a judikatúru. Pri hodnotení dosahu rozsudku treba prihliadať na procesný výsledok. Dovolateľ riadne nevymedzil právnu otázku podľa § 421 ods. 1 písm. b) CSP, preto v tejto časti dovolanie nebolo prípustné. V prípustnom rozsahu námietky podľa § 420 písm. f) CSP súd nezistil jej dôvodnosť a dovolanie ako celok zamietol.
+
+*NS SR, rozsudok z 27. mája 2026, [2CdoPr/13/2025](https://obcan.justice.sk/content/public/item/bfe8761f-fdda-4e8e-8d07-748bf5b275eb), ECLI:SK:NSSR:2026:1323200431.1, výrok a body 31 až 33.*
 
 ### § 37 — Počítanie času
 
@@ -741,7 +766,11 @@ Odsek 3 upravuje symetrickú, avšak menej formalizovanú úpravu doručovania p
 **Judikatúra (z miestnych zdrojov):**
 
 - *NS SR* [3CdoPr/9/2024](https://obcan.justice.sk/content/public/item/c6da277a-1959-4cc7-bf5e-4548c4dbe951) — 29. 1. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3CdoPr-9-2024.md)
-  > „Z rozhodnutia najvyššieho súdu sp. zn. 3Cdo/218/2007 vyplýva, že … Právne dôsledky doručenia podľa § 38 ods. 1 ZP práce v spojení s § 70 ZP vo vzťahu k zamestnancovi nastávajú okamihom osobného prevzatia písomnosti … zamestnancom, a to bez ohľadu na uskutočnený spôsob doručovania (realizovaný osobne zamestnávateľom alebo prostredníctvom poštového podniku). … Ustanovenie § 38 sa z hľadiska vecnej pôsobnosti vzťahuje len na písomné právne úkony alebo na písomné faktické úkony, nie na ústne prejavy účastníka pracovnoprávnych vzťahov. Právna perfektnosť právneho úkonu pri doručovaní vzniká, len čo sa úkon dostane do sféry dispozície druhého účastníka.“
+  > „Z rozhodnutia najvyššieho súdu sp. zn. 3Cdo/218/2007 vyplýva, že „Právne dôsledky doručenia podľa § 38 ods. 1 ZP práce v spojení s § 70 ZP vo vzťahu k zamestnancovi nastávajú okamihom osobného prevzatia písomnosti, (t. j. „do vlastných rúk") zamestnancom, a to bez ohľadu na uskutočnený spôsob doručovania (realizovaný osobne zamestnávateľom alebo prostredníctvom poštového podniku).".“
+  >
+  > „Ustanovenie § 38 sa z hľadiska vecnej pôsobnosti vzťahuje len na písomné právne úkony alebo na písomné faktické úkony, nie na ústne prejavy účastníka pracovnoprávnych vzťahov. Právna perfektnosť právneho úkonu pri doručovaní vzniká, len čo sa úkon dostane do sféry dispozície druhého účastníka.“
+
+  **Prevzatie zásielky (body 31.1 až 34, 44.3 a 48).** Bod 31.1 reprodukuje rozhodnutie 3Cdo/218/2007. Osobné prevzatie zásielky môže podľa bodu 33.1 zhojiť chýbajúcu poznámku „do vlastných rúk“. Pošta však listinu o okamžitom skončení pracovného pomeru iba zanechala v domovej schránke. Zamestnávateľ nepreukázal osobné prevzatie zamestnancom. Súd preto súhlasil so záverom o neplatnosti okamžitého skončenia pracovného pomeru. Za týchto okolností by odpoveď na otázku, kto znáša následky pochybenia pošty, výsledok nezmenila. Dovolací súd dovolanie odmietol.
 
 ### § 38a — Forma poskytovania informácií
 
