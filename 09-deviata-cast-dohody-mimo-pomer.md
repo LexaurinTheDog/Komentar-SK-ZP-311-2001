@@ -43,6 +43,10 @@ Odsek 4 chráni mladistvých zamestnancov osobitnou podmienkou neohrozenia ich z
   >
   > „Ako už bolo spomenuté, dohody o prácach vykonávaných mimo pracovného pomeru v zmysle § 223 zákonníka práce majú byť ojedinelým spôsobom, akým zamestnávateľ reaguje na potrebu pracovnej sily. Navyše v citovanom ustanovení zákonodarca zdôrazňuje, že dohody slúžia na zabezpečenie „svojich“ potrieb a plnenie „svojich“ úloh zamestnávateľa. Preto spravidla nie je legitímny dôvod na to, aby zamestnávateľ dočasne prideľoval zamestnancov na základe dohôd o prácach vykonávaných mimo pracovného pomeru k užívateľskému zamestnávateľovi.“
 
+**Skladové práce podľa potreby.** V dohode z februára 2011 zamestnávateľ opísal opakované činnosti v sklade bez toho, aby určil výsledok pracovnej úlohy. Krajský súd vysvetlil, že za týchto okolností neboli splnené podmienky dohody o vykonaní práce. Najvyšší súd tento záver prijal. Pri použití vtedajšieho § 223 ods. 1 bolo potrebné odlíšiť prácu vymedzenú výsledkom od príležitostnej činnosti vymedzenej druhom práce.
+
+*NS SR, rozsudok zo dňa 11. 6. 2013, [3Sžo/4/2013](https://www.nsud.sk/ws/opendata.php?getDecision&id=174915), ECLI:SK:NSSR:2013:7012200313.1.*
+
 ### § 223a — Minimálna predvídateľnosť práce
 
 > **§ 223a**
@@ -160,7 +164,9 @@ Napokon odsek 5 rieši osobitnú situáciu smrti zamestnanca pred splnením úlo
   >
   > „Jedným z predpokladov uzavretia dohody o vykonaní práce je vymedzenie práce jej výsledkom. Pojmom „výsledok práce" možno na tieto účely rozumieť záverečný produkt pracovnej aktivity fyzickej osoby, ktorý je kvalitatívne alebo kvantitatívne identifikovateľný (napr. vypracovanie projektu, spísanie podania, zhotovenie istého počtu produktov istej kvality a pod.).“
 - *NSS SR* [3Stk/5/2021](https://obcan.justice.sk/content/public/item/356f7309-0c7b-492c-956f-84436b15d2df) — 29. 3. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-3Stk-5-2021.md)
-  > „Pokiaľ ide o porušenie povinnosti podľa § 226 ods. 2 Zákonníka práce, kasačný súd uvádza, že formu dohôd o prácach vykonávaných mimo pracovného pomeru môže zamestnávateľ využívať iba za predpokladu splnenia Zákonníkom práce ustanovených kritérií. Kasačný súd dáva do pozornosti rozsudok Najvyššieho súdu SR 5Asan/4/2016, podľa ktorého … za pracovnú úlohu sa nepovažuje opakujúca sa činnosť, ale iba začatie, plnenie a ukončenie konkrétnej úlohy.“
+  > „Pokiaľ ide o porušenie povinnosti podľa § 226 ods. 2 Zákonníka práce, kasačný súd uvádza, že formu dohôd o prácach vykonávaných mimo pracovného pomeru môže zamestnávateľ využívať iba za predpokladu splnenia Zákonníkom práce ustanovených kritérií. Kasačný súd dáva do pozornosti rozsudok Najvyššieho súdu SR 5Asan/4/2016, podľa ktorého „...za pracovnú úlohu sa nepovažuje opakujúca sa činnosť, ale iba začatie, plnenie a ukončenie konkrétnej úlohy. Dojednané pracovné úlohy nie sú dojednané individuálne, ale druhovo, čo znamená, že neurčujú konkrétnu úlohu, ktorú má zamestnanec vykonať, ale zakladajú svojim charakterom opakujúcu sa činnosť“.“
+
+  **Vymedzenie úlohy (body 34 a 39).** Kasačný súd odkázal na rozsudok 5Asan/4/2016. Pri posúdení dohody treba z jej obsahu zistiť, akú konkrétnu úlohu má zamestnanec začať, plniť a ukončiť. Druhové označenie opakujúcej sa činnosti takúto úlohu nevymedzuje. Kasačnú sťažnosť súd zamietol.
 
 ### § 227 — Dohoda o brigádnickej práci študentov — vymedzenie okruhu osôb a rozsahu práce
 

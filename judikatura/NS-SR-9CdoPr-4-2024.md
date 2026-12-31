@@ -16,6 +16,8 @@
 
 > „Pracovný pomer môže vzniknúť i fakticky, nakoľko nedostatok písomnej formy pracovnej zmluvy nemá vplyv na jej platnosť, avšak v každom prípade, musí byť tento deň identifikovateľný z obsahu pracovného pomeru, napr. začiatkom vykonávania závislej práce zamestnanca pre zamestnávateľa, na ktorej sa obe strany dohodli.“
 
+**Vznik pracovného pomeru a dôkaz o jeho obsahu (body 19 a 21.3 až 27).** Citovanú úvahu súd zopakoval v bode 23.1 po zrušení rozsudku 9Cdo/85/2021. Ústavný súd v náleze II. ÚS 505/2023 (body 18 až 21) vytkol opomenutie dovolacieho dôvodu podľa § 420 písm. f) CSP. Otázku existencie závislej práce ponechal otvorenú. Po vrátení veci najvyšší súd preskúmal aj procesnú námietku. Pri hodnotení opakovane uzatváraných zmlúv o dielo prihliadol na vymedzenie prác, ich nepravidelnosť a fakturáciu podľa odsúhlasených záznamov. V zistenom vzťahu nenašiel znaky pracovného pomeru a dovolanie zamietol.
+
 ## Citované v komentári
 
 - § 46 — Vznik pracovného pomeru — [02a-druha-cast-pracovny-pomer-a.md](../02a-druha-cast-pracovny-pomer-a.md)

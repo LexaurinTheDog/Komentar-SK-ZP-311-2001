@@ -111,6 +111,14 @@ Odsek 3 rieši prípad zániku účinnosti kolektívnej zmluvy, na ktorú pracov
   >
   > „V reakcii na dovolacie argumenty žalovanej preto dovolací súd uvádza, že zásada zmluvnej voľnosti vyplýva z čl. 2 Základných zásad Zákonníka práce. Výslovným zvýraznením zásady zmluvnej voľnosti len na strane zamestnávateľa zákonodarca zvýraznil, že v uplatnení uvedenej zásady pracovnoprávnych vzťahov dominuje zamestnávateľ pri výbere zamestnancov, určovaní podmienok a spôsobu uplatnenia tohto práva. Uvedené zvýraznenie však nič nemení na právnej povahe zásady zmluvnej voľnosti ktorú predstavuje zmluvná autonómia nielen na strane zamestnávateľa, ale aj na strane zamestnanca.“
 
+**Samotný názov pracovnej pozície.** V zmluvách z roku 2010 boli uvedené pracovné pozície obchodného riaditeľa a skladníka. Chýbala stručná charakteristika dohodnutého druhu práce. Krajský súd vysvetlil, že povinnosť dohodnúť zákonné náležitosti zaťažovala zamestnávateľa aj pri súhlase zamestnanca s takýmto znením zmluvy. Najvyšší súd sa s týmto odôvodnením stotožnil.
+
+*NS SR, rozsudok zo dňa 11. 6. 2013, [3Sžo/4/2013](https://www.nsud.sk/ws/opendata.php?getDecision&id=174915), ECLI:SK:NSSR:2013:7012200313.1.*
+
+**Miesto práce pri väzbe na jednu prevádzku.** V bode 55 súd porovnal územie celého kraja uvedené v zmluvách s prácou viazanou na konkrétne pracovisko v Lučenci. Pri uzavretí zmlúv nebola predvídateľná pravidelná potreba výkonu práce v celom kraji. Súd preto v tomto prípade považoval dojednanie za neurčité a podstatnú náležitosť za nedohodnutú.
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 3. 2. 2022, [24S/57/2020](https://obcan.justice.sk/content/public/item/ab94c648-5fa4-4adf-9f4a-31077d69d4f0), ECLI:SK:KSBB:2022:6020200155.2.*
+
 ### § 44 — Ďalší obsah pracovnej zmluvy
 
 > **§ 44**
@@ -211,6 +219,8 @@ Toto pravidlo má zásadný praktický význam — od tohto dňa začínajú ply
 
 - *NS SR* [9CdoPr/4/2024](https://obcan.justice.sk/content/public/item/eea4ada8-9913-434f-86b3-e46a0340feeb) — 26. 11. 2024, rozsudok · [karta rozhodnutia](judikatura/NS-SR-9CdoPr-4-2024.md)
   > „Pracovný pomer môže vzniknúť i fakticky, nakoľko nedostatok písomnej formy pracovnej zmluvy nemá vplyv na jej platnosť, avšak v každom prípade, musí byť tento deň identifikovateľný z obsahu pracovného pomeru, napr. začiatkom vykonávania závislej práce zamestnanca pre zamestnávateľa, na ktorej sa obe strany dohodli.“
+
+  **Vznik pracovného pomeru a dôkaz o jeho obsahu (body 19 a 21.3 až 27).** Citovanú úvahu súd zopakoval v bode 23.1 po zrušení rozsudku 9Cdo/85/2021. Ústavný súd v náleze II. ÚS 505/2023 (body 18 až 21) vytkol opomenutie dovolacieho dôvodu podľa § 420 písm. f) CSP. Otázku existencie závislej práce ponechal otvorenú. Po vrátení veci najvyšší súd preskúmal aj procesnú námietku. Pri hodnotení opakovane uzatváraných zmlúv o dielo prihliadol na vymedzenie prác, ich nepravidelnosť a fakturáciu podľa odsúhlasených záznamov. V zistenom vzťahu nenašiel znaky pracovného pomeru a dovolanie zamietol.
 
 ### § 47 — Povinnosti vyplývajúce z pracovného pomeru
 
@@ -524,6 +534,10 @@ Odseky 4 a 6 taxatívne vymedzujú okolnosti, za ktorých zamestnanec nie je pov
 Ustanovenie potvrdzuje základnú zásadu zmluvnej záväznosti — obsah už uzatvorenej pracovnej zmluvy možno zmeniť výlučne dohodou oboch strán, teda ani zamestnávateľ, ani zamestnanec nemôžu podstatné náležitosti zmluvy jednostranne meniť. Výnimky z tejto zásady (napríklad jednostranné preradenie na inú prácu za zákonom stanovených podmienok) upravujú osobitné ustanovenia, ako § 55. Zmena musí mať písomnú formu a zamestnávateľ musí odovzdať zamestnancovi jedno vyhotovenie — rovnaká formálna požiadavka ako pri pôvodnej pracovnej zmluve podľa § 42, ktorá zabezpečuje preukázateľnosť dohodnutého obsahu pracovnoprávneho vzťahu v jeho aktuálnom znení.
 
 ---
+
+**Poverenie ako dohoda o zmene druhu práce.** Správny súd v bode 59 neprijal tvrdenie, že vedenie pracoviska a zastupovanie vedúceho iba spresňovali náplň práce referenta. Poverenia však označovali strany, novú činnosť, osobitnú odmenu a dátum a niesli podpisy oboch strán. Podľa obsahu už predstavovali dohodu o zmene. Práve nesprávne posúdenie tejto otázky viedlo k zrušeniu protokolu v znení dodatku.
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 3. 2. 2022, [24S/57/2020](https://obcan.justice.sk/content/public/item/ab94c648-5fa4-4adf-9f4a-31077d69d4f0), ECLI:SK:KSBB:2022:6020200155.2.*
 
 ### § 54a — Zmena pracovných podmienok a podmienok zamestnávania z dôvodu výkonu práce v inom štáte
 

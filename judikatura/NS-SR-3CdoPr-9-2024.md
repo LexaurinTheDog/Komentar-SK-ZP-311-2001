@@ -18,9 +18,15 @@
 >
 > „Z uvedeného teda jednoznačne vyplýva, že naliehavý právny záujem je daný z povahy veci v konaní o neplatné skončenie pracovného pomeru.“
 
+**Predmet žaloby (body 37 až 39 a 48).** Žalobca napadol platnosť okamžitého skončenia pracovného pomeru. Pri takejto žalobe podľa § 77 nemusel osobitne tvrdiť ani preukazovať naliehavý právny záujem. Súd preto nepovažoval námietku neprípustnosti žaloby za dôvodnú. Tento záver sa viaže na osobitnú žalobu proti skončeniu pracovného pomeru spôsobom uvedeným v § 59 ods. 1.
+
 **K § 38 — Doručovanie:**
 
-> „Z rozhodnutia najvyššieho súdu sp. zn. 3Cdo/218/2007 vyplýva, že … Právne dôsledky doručenia podľa § 38 ods. 1 ZP práce v spojení s § 70 ZP vo vzťahu k zamestnancovi nastávajú okamihom osobného prevzatia písomnosti … zamestnancom, a to bez ohľadu na uskutočnený spôsob doručovania (realizovaný osobne zamestnávateľom alebo prostredníctvom poštového podniku). … Ustanovenie § 38 sa z hľadiska vecnej pôsobnosti vzťahuje len na písomné právne úkony alebo na písomné faktické úkony, nie na ústne prejavy účastníka pracovnoprávnych vzťahov. Právna perfektnosť právneho úkonu pri doručovaní vzniká, len čo sa úkon dostane do sféry dispozície druhého účastníka.“
+> „Z rozhodnutia najvyššieho súdu sp. zn. 3Cdo/218/2007 vyplýva, že „Právne dôsledky doručenia podľa § 38 ods. 1 ZP práce v spojení s § 70 ZP vo vzťahu k zamestnancovi nastávajú okamihom osobného prevzatia písomnosti, (t. j. „do vlastných rúk") zamestnancom, a to bez ohľadu na uskutočnený spôsob doručovania (realizovaný osobne zamestnávateľom alebo prostredníctvom poštového podniku).".“
+>
+> „Ustanovenie § 38 sa z hľadiska vecnej pôsobnosti vzťahuje len na písomné právne úkony alebo na písomné faktické úkony, nie na ústne prejavy účastníka pracovnoprávnych vzťahov. Právna perfektnosť právneho úkonu pri doručovaní vzniká, len čo sa úkon dostane do sféry dispozície druhého účastníka.“
+
+**Prevzatie zásielky (body 31.1 až 34, 44.3 a 48).** Bod 31.1 reprodukuje rozhodnutie 3Cdo/218/2007. Osobné prevzatie zásielky môže podľa bodu 33.1 zhojiť chýbajúcu poznámku „do vlastných rúk“. Pošta však listinu o okamžitom skončení pracovného pomeru iba zanechala v domovej schránke. Zamestnávateľ nepreukázal osobné prevzatie zamestnancom. Súd preto súhlasil so záverom o neplatnosti okamžitého skončenia pracovného pomeru. Za týchto okolností by odpoveď na otázku, kto znáša následky pochybenia pošty, výsledok nezmenila. Dovolací súd dovolanie odmietol.
 
 ## Citované v komentári
 

@@ -353,6 +353,12 @@ Odsek 11 rozširuje väčšinu vyššie uvedených záruk (okrem samotného zapo
   > „Dovolací súd poznamenáva, že zákon pripúšťa možnosť nahradiť nedostatok predchádzajúceho súhlasu zástupcov zamestnancov s výpoveďou alebo okamžitým skončením pracovného pomeru rozhodnutím súdu. Táto možnosť prichádza do úvahy vtedy, ak zástupcovia zamestnancov odmietli udeliť súhlas a ak sú ostatné podmienky uvedených zrušovacích prejavov splnené a súd v spore o určenie ich neplatnosti zistí, že od zamestnávateľa nemožno spravodlivo požadovať, aby zamestnanca naďalej zamestnával. V takomto prípade je výpoveď alebo okamžité skončenie pracovného pomeru platné. Dovolací súd uvádza, že § 240 ods. 9 Zákonníka práce, nestanovuje povinnosť aplikácie tohto ustanovenia len pre konkrétny dôvod výpovede, ale ustanovuje možnosť aplikácie tohto ustanovenia všeobecne na ktorýkoľvek výpovedný dôvod uvedený v § 63 ods. 1 Zákonníka práce.“
   *Poznámka:* Pravidlo o nahradení súhlasu zástupcov zamestnancov rozhodnutím súdu je v aktuálnom znení upravené v § 240 ods. 10.
 
+**Súhlas s výpoveďou a skutkové vymedzenie dôvodu (ods. 9 a 10).** Pri výpovedi danej zástupcovi zamestnancov ústavný súd akceptoval prednosť osobitného režimu súhlasu pred všeobecným prerokovaním podľa § 74. Zvýšená ochrana zástupcu však vyžaduje, aby aj zo žiadosti o súhlas bolo nezameniteľne zrejmé, čo sa mu kladie za vinu. Žiadosť z 10. februára 2017 odkazovala na porušenie zákazu inej zárobkovej činnosti. Chýbal opis činnosti, najmä pre koho, akú prácu a odkedy mal zamestnanec vykonávať.
+
+Pri odmietnutí súhlasu treba odlíšiť splnenie ostatných podmienok platnosti výpovede od otázky, či od zamestnávateľa možno spravodlivo požadovať ďalšie zamestnávanie. Keďže v tejto veci nebola splnená už požiadavka na obsah žiadosti, súdy nemuseli riešiť druhú otázku. Ústavný súd sťažnosti zamestnávateľky nevyhovel.
+
+*ÚS SR, nález z 24. septembra 2025 [II. ÚS 324/2025-163](https://www.ustavnysud.sk/docDownload/04de2ac9-573f-4b51-b043-bcbbe305e80d), ECLI:SK:USSR:2025:2.US.324.2025.2, výrok a body 28 až 33.*
+
 ### § 241 — Právo na nadnárodné informácie a na prerokovanie
 
 > **§ 241**

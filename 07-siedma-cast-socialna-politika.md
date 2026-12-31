@@ -61,6 +61,10 @@ Odseky 3 až 5 upravujú finančnú stránku: minimálnu výšku príspevku zame
 
 Odsek 6 taxatívne vymenúva situácie, v ktorých zamestnávateľ namiesto stravovania poskytne finančný príspevok — nemožnosť zabezpečiť stravovanie z prevádzkových dôvodov, zdravotná kontraindikácia potvrdená špecializovaným lekárom, alebo výkon domáckej práce či telepráce bez zabezpečeného stravovacieho zariadenia. Odsek 7 zavádza právo voľby zamestnanca medzi stravovacou poukážkou a finančným príspevkom u zamestnávateľa, ktorý nemá vlastné či cudzie stravovacie zariadenie, s viazanosťou voľby na 12 mesiacov a možnosťou zamestnávateľa upraviť podrobnosti vo vnútornom predpise. Odsek 8 stanovuje spôsob výpočtu sumy finančného príspevku odvodenej od príspevku poskytovaného iným zamestnancom, prípadne od minimálnej hodnoty poukážky. Odsek 9 dáva zamestnávateľovi možnosť po prerokovaní so zástupcami zamestnancov rozšíriť podmienky stravovania nad rámec zákonného minima (napríklad počas dovolenky, pri práci mimo rozvrhu zmien, alebo rozšírením okruhu oprávnených osôb).
 
+**Námietka proti zisteniu, že zamestnávateľ nezabezpečil stravovanie.** Pri preskúmaní pokuty za porušenia z rokov 2010 a 2011 súdy považovali samotný nesúhlas so zistením správneho orgánu za nedostatočný. Zamestnávateľ mal konkretizovať, v čom spočíva nezákonnosť rozhodnutia. Z rozsudku preto nemožno vyvodiť všeobecné pravidlo, že poskytnutie stravovania možno preukázať iba jedným druhom dokladu.
+
+*NS SR, rozsudok zo dňa 11. 6. 2013, [3Sžo/4/2013](https://www.nsud.sk/ws/opendata.php?getDecision&id=174915), ECLI:SK:NSSR:2013:7012200313.1.*
+
 ### § 152a — Rekreácia zamestnancov
 
 > **§ 152a**

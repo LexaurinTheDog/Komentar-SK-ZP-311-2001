@@ -20,6 +20,8 @@
 
 > „Zákonník práce za zamestnanca považuje každú fyzickú osobu, ktorá vykonáva závislú prácu v pracovnoprávnych vzťahoch, vrátane dohôd o prácach vykonávaných mimo pracovného pomeru (§ 1 ods. 3, ods. 5 Zákonníka práce), ktoré sa podľa Zákonníka práce majú uzatvárať len výnimočne, a to na zabezpečenie potrieb zamestnávateľa (§ 223 ods. 1 Zákonníka práce). V porovnaní s pracovným pomerom, v prípade dohôd o prácach vykonávaných mimo pracovného pomeru ide o kvalitatívne odlišný pracovnoprávny vzťah, ktorý má voči pracovnému pomeru doplnkový charakter. Uzavretím dohody nevzniká pracovný pomer, zakladá sa však pracovnoprávny vzťah.“
 
+**Zastupovanie pred správnym súdom (body 15 až 22).** Pri výnimke z povinného zastúpenia advokátom súd uznal aj pracovnoprávny vzťah založený dohodou o pracovnej činnosti. Samotné nepreukázanie registrácie v Sociálnej poisťovni podľa súdu nemenilo postavenie zamestnanca na účely § 49 ods. 1 SSP. Uznesenie o odmietnutí žaloby zrušil. Po vrátení veci mal správny súd preveriť, či vzťah trvá aj v čase ďalšieho konania a rozhodovania. Žalobca musí počas celého konania zabezpečiť, aby zaňho konal zamestnanec s vysokoškolským právnickým vzdelaním druhého stupňa.
+
 ## Citované v komentári
 
 - § 11 — Pojem zamestnanca a spôsobilosť fyzickej osoby byť zamestnancom — [01-prva-cast-vseobecne-ustanovenia.md](../01-prva-cast-vseobecne-ustanovenia.md)
